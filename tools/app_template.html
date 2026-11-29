@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<title>ThessTaste</title>
+<style>
+:root{
+  --bg:#0f1115;--bg2:#171a21;--card:#1d212a;--card2:#252a35;--line:#2d3340;
+  --tx:#eef1f6;--tx2:#a3abba;--tx3:#6f7889;
+  --acc:#ff7a45;--acc2:#ffb347;--ok:#2ecc8f;--star:#ffc531;--err:#ff5d6c;
+  --r:18px;--sh:0 8px 30px rgba(0,0,0,.35);
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+[data-theme=light]{
+  --bg:#f5f6fa;--bg2:#ffffff;--card:#ffffff;--card2:#f0f2f7;--line:#e3e6ee;
+  --tx:#141821;--tx2:#5a6375;--tx3:#8a93a5;--sh:0 6px 24px rgba(20,24,33,.08);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+.app{max-width:1280px;margin:0 auto;padding:0 16px calc(90px + var(--safe-b))}
+header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg) 70%,transparent);padding:14px 0 10px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 6px 18px rgba(255,122,69,.35)}
+.brand h1{font-size:20px;margin:0;letter-spacing:.2px}
+.brand small{color:var(--tx3);display:block;font-size:12px;margin-top:-2px}
+.brand .sp{flex:1}
+.iconbtn{border:1px solid var(--line);background:var(--card);border-radius:12px;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;font-size:18px}
+.search{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:599px){.search .sbox{flex:1 1 0}.search select{flex:1 1 100%;max-width:none}.search .gps{flex:none}}
+.search .sbox{flex:1;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 12px}
+.search input{flex:1;border:0;background:transparent;outline:0;height:44px}
+.search .gpsTxt{display:none}@media(min-width:600px){.search .gpsTxt{display:inline}}
+.search select{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 10px;height:46px;max-width:44%}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;cursor:pointer;white-space:nowrap;font-size:14px}
+.chip b{font-weight:600;color:var(--tx3);margin-left:4px;font-size:12px}
+.chip.on{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:#1b1206}
+.chip.on b{color:#3b2410}
+.sub{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--tx2);font-size:13px;padding:6px 0 2px}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
+.seg button{border:0;background:transparent;padding:6px 10px;border-radius:9px;cursor:pointer;color:var(--tx2);font-size:13px}
+.seg button.on{background:var(--card2);color:var(--tx)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin-top:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;box-shadow:var(--sh);transition:transform .15s}
+.card:active{transform:scale(.985)}
+.thumb{height:130px;position:relative;display:grid;place-items:center;font-size:54px;background-size:cover;background-position:center}
+.thumb .badge{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:4px 9px;font-size:12px;backdrop-filter:blur(6px)}
+.thumb .fav{position:absolute;top:8px;right:10px;font-size:22px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
+.cbody{padding:12px 14px 14px}
+.cbody h3{margin:0 0 3px;font-size:16.5px;line-height:1.25}
+.meta{color:var(--tx2);font-size:13px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dot{opacity:.5}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:9px;gap:8px}
+.mini{font-size:12.5px;color:var(--tx2)}
+.mini.ok{color:var(--ok)}
+.gstar{font-size:12.5px;color:var(--tx2)}
+.stars{display:inline-flex;gap:1px;font-size:15px;color:var(--star);letter-spacing:0}
+.gps{border:1px solid var(--line);background:var(--card);border-radius:14px;height:46px;padding:0 12px;cursor:pointer;white-space:nowrap;font-weight:600}
+.gps.on{background:linear-gradient(135deg,#2ecc8f,#1aa3a3);color:#04140e;border-color:transparent}
+.dist{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600;backdrop-filter:blur(6px)}
+.nearbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:color-mix(in srgb,var(--ok) 12%,transparent);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);border-radius:14px;padding:9px 12px;margin-top:10px;font-size:13.5px}
+.nearbar select{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px 8px}
+.empty{text-align:center;color:var(--tx3);padding:60px 10px}
+nav.bottom{position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--bg2) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:var(--safe-b)}
+nav.bottom .in{display:flex;max-width:560px;width:100%}
+nav.bottom button{flex:1;border:0;background:transparent;padding:9px 0 10px;cursor:pointer;color:var(--tx3);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px}
+nav.bottom button span{font-size:21px}
+nav.bottom button.on{color:var(--acc)}
+.fab{position:fixed;right:18px;bottom:calc(78px + var(--safe-b));z-index:31;width:56px;height:56px;border-radius:18px;border:0;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1b1206;font-size:28px;box-shadow:0 10px 26px rgba(255,122,69,.45);cursor:pointer}
+/* sheet */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.ov.show{display:flex;animation:fade .2s}
+@keyframes fade{from{opacity:0}}
+.sheet{background:var(--bg2);width:100%;max-width:720px;max-height:94vh;overflow:auto;border-radius:24px 24px 0 0;padding:0 0 calc(24px + var(--safe-b));animation:up .25s ease}
+@media(min-width:760px){.ov{align-items:center}.sheet{border-radius:24px;max-height:90vh}}
+@keyframes up{from{transform:translateY(40px);opacity:.5}}
+.hero{height:210px;position:relative;display:grid;place-items:center;font-size:84px;background-size:cover;background-position:center}
+.hero .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;font-size:18px;cursor:pointer}
+.hero .nav2{position:absolute;bottom:10px;right:12px;display:flex;gap:6px}
+.hero .nav2 button{border:0;background:rgba(0,0,0,.5);color:#fff;border-radius:10px;padding:5px 10px;cursor:pointer}
+.pad{padding:16px 18px 0}
+.pad h2{margin:0;font-size:22px}
+.desc{color:var(--tx2);margin:8px 0 0}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tag{background:var(--card2);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--tx2)}
+.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.act{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 4px;text-align:center;cursor:pointer;text-decoration:none;font-size:12.5px;display:flex;flex-direction:column;gap:3px;align-items:center}
+.act span{font-size:22px}
+.act.main{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1b1206;border-color:transparent;font-weight:600}
+.act.dis{opacity:.35;pointer-events:none}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:14px}
+.box h4{margin:0 0 10px;font-size:14px;color:var(--tx2);font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.info{display:flex;gap:10px;align-items:flex-start;padding:6px 0;color:var(--tx);font-size:14px}
+.info i{font-style:normal;width:22px;text-align:center}
+.rate{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.rstars{display:inline-flex;gap:4px;touch-action:none;user-select:none}
+.rs{position:relative;width:36px;height:36px;font-size:34px;line-height:36px;color:var(--line);cursor:pointer}
+.rs .f{position:absolute;inset:0;overflow:hidden;color:var(--star);pointer-events:none}
+.rval{font-size:22px;font-weight:700;min-width:44px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:520px){.stats{grid-template-columns:repeat(4,1fr)}}
+.st{background:var(--card2);border-radius:12px;padding:10px}
+.st b{display:block;font-size:19px}
+.st small{color:var(--tx2);font-size:12px}
+.visit{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);gap:8px}
+.visit:first-child{border-top:0}
+.visit .l small{color:var(--tx2);display:block}
+.del{border:0;background:transparent;color:var(--tx3);cursor:pointer;font-size:16px;padding:6px}
+.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:600;cursor:pointer;background:var(--card2);color:var(--tx)}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1b1206}
+.btn.bad{background:color-mix(in srgb,var(--err) 18%,transparent);color:var(--err)}
+.btn.full{width:100%}
+.form{display:grid;gap:10px}
+.form label{font-size:12.5px;color:var(--tx2);display:grid;gap:4px}
+.form input,.form select,.form textarea{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;outline:0;width:100%}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--acc)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photos{display:flex;gap:8px;overflow-x:auto;margin-top:6px}
+.photos .ph{flex:none;width:84px;height:84px;border-radius:12px;background-size:cover;background-position:center;position:relative}
+.photos .ph button{position:absolute;top:2px;right:2px;border:0;border-radius:50%;width:22px;height:22px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;cursor:pointer}
+.addph{flex:none;width:84px;height:84px;border-radius:12px;border:2px dashed var(--line);display:grid;place-items:center;font-size:26px;cursor:pointer;color:var(--tx3)}
+.list .li{display:flex;gap:12px;align-items:center;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;cursor:pointer}
+.li .em{font-size:28px;width:44px;height:44px;border-radius:12px;background:var(--card2);display:grid;place-items:center;flex:none;background-size:cover;background-position:center}
+.li .t{flex:1;min-width:0}
+.li .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .t small{color:var(--tx2)}
+.sec h2{font-size:20px;margin:18px 0 10px}
+.toast{position:fixed;left:50%;bottom:calc(150px + var(--safe-b));transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:99;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
+.toast.show{opacity:1}
+.bar{height:8px;border-radius:6px;background:var(--card2);overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.credit{color:var(--tx3);font-size:12px;text-align:center;margin:24px 0 8px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top" id="hdr">
+    <div class="brand">
+      <div class="logo">🍽️</div>
+      <div><h1>ThessTaste</h1><small id="subtitle">Τα μαγαζιά μου στη Θεσσαλονίκη</small></div>
+      <div class="sp"></div>
+      <button class="iconbtn" id="themeBtn" title="Θέμα">🌓</button>
+    </div>
+    <div class="search">
+      <div class="sbox">🔎<input id="q" placeholder="Αναζήτηση: όνομα, περιοχή, φαγητό…" autocomplete="off"></div>
+      <button class="gps" id="gpsBtn" title="Κοντά μου με GPS">📍<span class="gpsTxt"> Κοντά μου</span></button>
+      <select id="sort" title="Ταξινόμηση">
+        <option value="az">Α→Ω</option>
+        <option value="mine">⭐ Δική μου</option>
+        <option value="google">Google ⭐</option>
+        <option value="visits">Πιο συχνά</option>
+        <option value="recent">Πρόσφατα</option>
+        <option value="near">📍 Απόσταση</option>
+      </select>
+    </div>
+    <div class="chips" id="cats"></div>
+    <div class="sub">
+      <div class="seg" id="regionSeg">
+        <button data-r="Θεσσαλονίκη" class="on">Θεσσαλονίκη</button>
+        <button data-r="Εκτός πόλης">Εκτός πόλης</button>
+        <button data-r="all">Όλα</button>
+      </div>
+      <div class="seg" id="flagSeg">
+        <button data-f="all" class="on">Όλα</button>
+        <button data-f="visited">✔ Έχω πάει</button>
+        <button data-f="never">Δεν έχω πάει</button>
+        <button data-f="fav">❤</button>
+      </div>
+      <span id="count"></span>
+    </div>
+  </header>
+
+  <main id="vHome"><div id="nearbar"></div><div class="grid" id="grid"></div></main>
+  <main id="vVisits" class="hide sec"></main>
+  <main id="vStats" class="hide sec"></main>
+  <main id="vSettings" class="hide sec"></main>
+</div>
+
+<button class="fab" id="fab" title="Νέο μαγαζί">＋</button>
+<nav class="bottom"><div class="in">
+  <button data-v="vHome" class="on"><span>🏠</span>Μαγαζιά</button>
+  <button data-v="vVisits"><span>🗓️</span>Επισκέψεις</button>
+  <button data-v="vStats"><span>📊</span>Στατιστικά</button>
+  <button data-v="vSettings"><span>⚙️</span>Ρυθμίσεις</button>
+</div></nav>
+
+<div class="ov" id="ov"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+<input type="file" id="filePhoto" accept="image/*" multiple class="hide">
+<input type="file" id="fileImport" accept=".json,application/json" class="hide">
+
+<script>
+"use strict";
+const APP_VERSION="__VERSION__";
+const SEED=/*__SEED__*/null;
+
+/* ---------- storage ---------- */
+const LS="thesstaste_v1";
+const DEF={custom:[],edits:{},hidden:[],ratings:{},visits:{},fav:[],theme:"auto",region:"Θεσσαλονίκη"};
+let U;
+try{U=Object.assign({},DEF,JSON.parse(localStorage.getItem(LS)||"{}"))}catch(e){U=Object.assign({},DEF)}
+function save(){try{localStorage.setItem(LS,JSON.stringify(U))}catch(e){toast("⚠️ Δεν αποθηκεύτηκε: "+e.message)}}
+
+/* photos in IndexedDB */
+let idb;
+function idbOpen(){return new Promise(r=>{try{const q=indexedDB.open("thesstaste_photos",1);q.onupgradeneeded=()=>q.result.createObjectStore("p");q.onsuccess=()=>{idb=q.result;r()};q.onerror=()=>r()}catch(e){r()}})}
+function idbGet(k){return new Promise(r=>{if(!idb)return r(null);const t=idb.transaction("p").objectStore("p").get(k);t.onsuccess=()=>r(t.result||null);t.onerror=()=>r(null)})}
+function idbSet(k,v){return new Promise(r=>{if(!idb)return r();const t=idb.transaction("p","readwrite");t.objectStore("p").put(v,k);t.oncomplete=r;t.onerror=r})}
+function idbAll(){return new Promise(r=>{if(!idb)return r({});const out={};const c=idb.transaction("p").objectStore("p").openCursor();c.onsuccess=e=>{const cur=e.target.result;if(cur){out[cur.key]=cur.value;cur.continue()}else r(out)};c.onerror=()=>r(out)})}
+const photoCache={};
+
+/* ---------- data ---------- */
+const CATS=SEED.categories;
+const catById=Object.fromEntries(CATS.map(c=>[c.id,c]));
+function allShops(){
+  const base=SEED.shops.filter(s=>!U.hidden.includes(s.id)).map(s=>Object.assign({},s,U.edits[s.id]||{}));
+  return base.concat(U.custom.map(s=>Object.assign({custom:true},s)));
+}
+let SHOPS=allShops();
+function refresh(){SHOPS=allShops();render()}
+const byId=id=>SHOPS.find(s=>s.id===id);
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ς/g,"σ");
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("show"),2200)}
+const today=()=>new Date().toISOString().slice(0,10);
+function fmtDate(d){if(!d)return"";const [y,m,dd]=d.split("-");return `${dd}/${m}/${y}`}
+function daysAgo(d){const n=Math.round((new Date(today())-new Date(d))/864e5);return n<=0?"σήμερα":n===1?"χθες":n<30?`πριν ${n} ημέρες`:n<365?`πριν ${Math.round(n/30)} μήνες`:`πριν ${(n/365).toFixed(1).replace(".",",")} χρόνια`}
+const money=v=>(Math.round((+v||0)*100)/100).toLocaleString("el-GR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
+function starsHTML(v){let h="";for(let i=1;i<=5;i++){h+=v>=i?"★":v>=i-.5?'<span style="position:relative;display:inline-block"><span style="color:var(--line)">★</span><span style="position:absolute;left:0;top:0;width:50%;overflow:hidden">★</span></span>':'<span style="color:var(--line)">★</span>'}return `<span class="stars">${h}</span>`}
+function visitsOf(id){return (U.visits[id]||[]).slice().sort((a,b)=>b.date.localeCompare(a.date))}
+function vstats(id){const v=visitsOf(id);const tot=v.reduce((a,x)=>a+(+x.amount||0),0);const ppl=v.reduce((a,x)=>a+(+x.people||0),0);return{n:v.length,last:v[0]?.date,total:tot,people:ppl,perP:ppl?tot/ppl:0,avg:v.length?tot/v.length:0}}
+function gRating(s){if(!s.google_rating)return 0;return parseFloat(String(s.google_rating).replace(",","."))||0}
+function navUrl(s){if(s.lat&&s.lng)return `https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}`;return s.maps_url||`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([s.name,s.address,s.area].filter(Boolean).join(", "))}`}
+function telUrl(p){return "tel:"+String(p).replace(/[^\d+]/g,"")}
+function igUrl(h){return "https://www.instagram.com/"+String(h).replace(/^@/,"")+"/"}
+function bgFor(s){const c=s.category;const g={street:"#ff7a45,#ffb347",restaurant:"#5b8cff,#8f6bff",taverna:"#2ecc8f,#1aa3a3",sweets:"#ff6fa8,#ffb3d1",cafe:"#a77b4f,#d9a066",bakery:"#e8a33d,#f7d36b",nightlife:"#8f3cff,#ff3cac",pool:"#1fb6ff,#7fe3ff",fun:"#ffb703,#fb5607",shop:"#6c757d,#adb5bd"}[c]||"#555,#888";return `linear-gradient(135deg,${g})`}
+function fmtDist(km){return km<1?Math.round(km*1000/10)*10+" μ":(km<10?km.toFixed(1).replace(".",","):Math.round(km))+" km"}
+function etaTxt(km){const walk=km*1.25/4.8*60,drive=km*1.35/28*60+2;return km<=2.5?`🚶 ${Math.max(1,Math.round(walk))}'`:`🚗 ${Math.max(1,Math.round(drive))}'`}
+function shopKm(s){return st.me&&s.lat?distKm(st.me[0],st.me[1],s.lat,s.lng):null}
+function navGo(s,mode){
+  const dest=s.lat?`${s.lat},${s.lng}`:encodeURIComponent([s.name,s.address,s.area].filter(Boolean).join(", "));
+  if(window.Android&&s.lat){location.href=`google.navigation:q=${s.lat},${s.lng}&mode=${mode==="walking"?"w":"d"}`;return}
+  window.open(`https://www.google.com/maps/dir/?api=1&destination=${dest}&travelmode=${mode}&dir_action=navigate`,"_blank");
+}
+function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180;const h=Math.sin(t(c-a)/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(t(d-b)/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+
+/* ---------- state ---------- */
+let st={cat:"all",region:U.region||"Θεσσαλονίκη",flag:"all",q:"",sort:"az",view:"vHome",me:null,gps:false,radius:0,acc:null};
+
+/* ---------- theme ---------- */
+function applyTheme(){const t=U.theme==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):U.theme;document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="light"?"#f5f6fa":"#0f1115"}
+$("#themeBtn").onclick=()=>{U.theme=U.theme==="dark"?"light":U.theme==="light"?"auto":"dark";save();applyTheme();toast("Θέμα: "+({dark:"Σκούρο",light:"Φωτεινό",auto:"Αυτόματο"})[U.theme])};
+
+/* ---------- filters ---------- */
+function filtered(){
+  const q=norm(st.q);
+  let L=SHOPS.filter(s=>{
+    if(st.cat!=="all"&&s.category!==st.cat)return false;
+    if(st.region!=="all"&&s.region!==st.region&&!(st.region==="Θεσσαλονίκη"&&s.custom&&!s.region))return false;
+    const n=(U.visits[s.id]||[]).length;
+    if(st.flag==="visited"&&!n)return false;
+    if(st.flag==="never"&&n)return false;
+    if(st.flag==="fav"&&!U.fav.includes(s.id))return false;
+    if(st.gps&&st.radius&&st.me){const k=shopKm(s);if(k===null||k>st.radius)return false}
+    if(q&&!norm([s.name,s.area,s.address,s.description,(s.tags||[]).join(" "),s.google_category,catById[s.category]?.name].join(" ")).includes(q))return false;
+    return true;});
+  const S={
+    az:(a,b)=>a.name.localeCompare(b.name,"el"),
+    mine:(a,b)=>(U.ratings[b.id]||0)-(U.ratings[a.id]||0)||a.name.localeCompare(b.name,"el"),
+    google:(a,b)=>gRating(b)-gRating(a),
+    visits:(a,b)=>(U.visits[b.id]||[]).length-(U.visits[a.id]||[]).length,
+    recent:(a,b)=>(vstats(b.id).last||"").localeCompare(vstats(a.id).last||""),
+    near:(a,b)=>{if(!st.me)return 0;const da=shopKm(a)??1e9,db=shopKm(b)??1e9;return da-db}
+  };
+  return L.sort(st.gps&&st.me?S.near:(S[st.sort]||S.az));
+}
+function renderCats(){
+  const base=SHOPS.filter(s=>st.region==="all"||s.region===st.region||(s.custom&&!s.region));
+  const cnt={};base.forEach(s=>cnt[s.category]=(cnt[s.category]||0)+1);
+  let h=`<button class="chip ${st.cat==="all"?"on":""}" data-c="all">Όλα<b>${base.length}</b></button>`;
+  CATS.forEach(c=>{if(cnt[c.id])h+=`<button class="chip ${st.cat===c.id?"on":""}" data-c="${c.id}">${c.icon} ${esc(c.name)}<b>${cnt[c.id]}</b></button>`});
+  $("#cats").innerHTML=h;
+  $("#cats").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{st.cat=b.dataset.c;render()});
+}
+function cardHTML(s){
+  const c=catById[s.category]||{icon:"📍",name:""};const vs=vstats(s.id);const my=U.ratings[s.id];
+  const ph=photoCache[s.id]?.[0];
+  return `<div class="card" data-id="${esc(s.id)}">
+   <div class="thumb" style="background:${ph?`url(${ph}) center/cover`:bgFor(s)}">${ph?"":c.icon}
+     <span class="badge">${c.icon} ${esc(c.name.split(" ")[0])}</span>${U.fav.includes(s.id)?'<span class="fav">❤️</span>':""}${(k=>k===null?"":`<span class="dist">📍 ${fmtDist(k)} · ${etaTxt(k)}</span>`)(shopKm(s))}</div>
+   <div class="cbody"><h3>${esc(s.name)}</h3>
+     <div class="meta">${esc(s.area||"")}${s.google_rating?`<span class="dot">•</span><span class="gstar">G ★ ${esc(String(s.google_rating).split(" ")[0])}</span>`:""}</div>
+     <div class="row">${my?starsHTML(my):'<span class="mini">Χωρίς βαθμολογία</span>'}
+       <span class="mini ${vs.n?"ok":""}">${vs.n?`✔ ${vs.n}× · ${daysAgo(vs.last)}`:"Δεν έχω πάει"}</span></div>
+   </div></div>`;
+}
+function renderHome(){
+  renderCats();
+  const L=filtered();$("#count").textContent=`${L.length} μαγαζιά`;
+  const nb=$("#nearbar");
+  if(st.gps){const n=L[0];const k=n?shopKm(n):null;
+    nb.innerHTML=`<div class="nearbar">${st.me?`📍 Η θέση μου${st.acc?` (±${Math.round(st.acc)} μ)`:""}`:"📡 Αναζήτηση GPS…"}
+     <span>Ακτίνα <select id="radSel">${[[0,"όλα"],[.5,"500 μ"],[1,"1 km"],[2,"2 km"],[5,"5 km"],[10,"10 km"],[30,"30 km"]].map(([v,t])=>`<option value="${v}" ${st.radius==v?"selected":""}>${t}</option>`).join("")}</select></span>
+     ${n&&k!==null?`<span>· Πιο κοντά: <b>${esc(n.name)}</b> ${fmtDist(k)}</span><button class="btn pri" style="padding:6px 12px" id="goNear">🧭 Πάμε</button>`:""}</div>`;
+    $("#radSel").onchange=e=>{st.radius=+e.target.value;renderHome()};
+    if($("#goNear"))$("#goNear").onclick=()=>navGo(n,k<=2.5?"walking":"driving");
+  }else nb.innerHTML="";
+  $("#grid").innerHTML=L.length?L.map(cardHTML).join(""):`<div class="empty">Δεν βρέθηκαν μαγαζιά 🤷<br><br><button class="btn pri" onclick="openEdit()">＋ Πρόσθεσε μαγαζί</button></div>`;
+  $("#grid").querySelectorAll(".card").forEach(e=>e.onclick=()=>openShop(e.dataset.id));
+}
+
+/* ---------- views ---------- */
+function setView(v){st.view=v;["vHome","vVisits","vStats","vSettings"].forEach(x=>$("#"+x).classList.toggle("hide",x!==v));
+  document.querySelectorAll("nav.bottom button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  $("#hdr").querySelectorAll(".search,.chips,.sub").forEach(e=>e.classList.toggle("hide",v!=="vHome"));
+  $("#subtitle").textContent={vHome:"Τα μαγαζιά μου στη Θεσσαλονίκη",vVisits:"Ημερολόγιο επισκέψεων",vStats:"Στατιστικά",vSettings:"Ρυθμίσεις"}[v];
+  render();scrollTo(0,0)}
+document.querySelectorAll("nav.bottom button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
+function render(){if(st.view==="vHome")renderHome();else if(st.view==="vVisits")renderVisits();else if(st.view==="vStats")renderStats();else renderSettings()}
+
+function renderVisits(){
+  const all=[];Object.entries(U.visits).forEach(([id,arr])=>{const s=byId(id);if(s)arr.forEach(v=>all.push({s,v}))});
+  all.sort((a,b)=>b.v.date.localeCompare(a.v.date));
+  let h=`<h2>🗓️ Όλες οι επισκέψεις (${all.length})</h2>`;
+  if(!all.length)h+=`<div class="empty">Δεν έχεις καταγράψει επισκέψεις ακόμα.<br>Άνοιξε ένα μαγαζί και πάτα «＋ Επίσκεψη».</div>`;
+  h+=`<div class="list">`+all.map(({s,v})=>{const c=catById[s.category]||{icon:"📍"};const ph=photoCache[s.id]?.[0];
+    return `<div class="li" data-id="${esc(s.id)}"><div class="em" style="${ph?`background-image:url(${ph})`:""}">${ph?"":c.icon}</div><div class="t"><b>${esc(s.name)}</b><small>${fmtDate(v.date)} · ${v.people||1} άτομα · ${money(v.amount)}${v.note?" · "+esc(v.note):""}</small></div></div>`}).join("")+`</div>`;
+  $("#vVisits").innerHTML=h;$("#vVisits").querySelectorAll(".li").forEach(e=>e.onclick=()=>openShop(e.dataset.id));
+}
+function renderStats(){
+  const all=[];Object.entries(U.visits).forEach(([id,arr])=>{const s=byId(id);if(s)arr.forEach(v=>all.push({s,v}))});
+  const tot=all.reduce((a,x)=>a+(+x.v.amount||0),0),ppl=all.reduce((a,x)=>a+(+x.v.people||0),0);
+  const shopsV=new Set(all.map(x=>x.s.id)).size;const rated=Object.keys(U.ratings).length;
+  const per={};all.forEach(({s,v})=>{per[s.id]=per[s.id]||{s,n:0,t:0};per[s.id].n++;per[s.id].t+=+v.amount||0});
+  const top=Object.values(per).sort((a,b)=>b.n-a.n).slice(0,10);const mx=top[0]?.n||1;
+  const months={};all.forEach(({v})=>{const k=v.date.slice(0,7);months[k]=(months[k]||0)+(+v.amount||0)});
+  const mk=Object.keys(months).sort().slice(-12);const mm=Math.max(1,...mk.map(k=>months[k]));
+  const topR=SHOPS.filter(s=>U.ratings[s.id]).sort((a,b)=>U.ratings[b.id]-U.ratings[a.id]).slice(0,10);
+  const catSp={};all.forEach(({s,v})=>{catSp[s.category]=(catSp[s.category]||0)+(+v.amount||0)});
+  let h=`<h2>📊 Σύνοψη</h2><div class="stats">
+   <div class="st"><b>${all.length}</b><small>Επισκέψεις</small></div><div class="st"><b>${shopsV}</b><small>Μαγαζιά που πήγα</small></div>
+   <div class="st"><b>${money(tot)}</b><small>Σύνολο εξόδων</small></div><div class="st"><b>${money(ppl?tot/ppl:0)}</b><small>Μ.Ο. ανά άτομο</small></div>
+   <div class="st"><b>${SHOPS.length}</b><small>Μαγαζιά στη βάση</small></div><div class="st"><b>${rated}</b><small>Βαθμολογημένα</small></div>
+   <div class="st"><b>${U.fav.length}</b><small>Αγαπημένα</small></div><div class="st"><b>${money(all.length?tot/all.length:0)}</b><small>Μ.Ο. ανά επίσκεψη</small></div></div>`;
+  h+=`<div class="box"><h4>Πιο συχνά</h4>${top.length?top.map(x=>`<div style="margin:8px 0;cursor:pointer" onclick="openShop('${esc(x.s.id)}')"><div class="row" style="margin:0"><span>${esc(x.s.name)}</span><span class="mini">${x.n}× · ${money(x.t)}</span></div><div class="bar"><i style="width:${x.n/mx*100}%"></i></div></div>`).join(""):'<span class="mini">—</span>'}</div>`;
+  h+=`<div class="box"><h4>Έξοδα ανά μήνα</h4>${mk.length?mk.map(k=>`<div style="margin:8px 0"><div class="row" style="margin:0"><span>${k.slice(5)}/${k.slice(0,4)}</span><span class="mini">${money(months[k])}</span></div><div class="bar"><i style="width:${months[k]/mm*100}%"></i></div></div>`).join(""):'<span class="mini">—</span>'}</div>`;
+  h+=`<div class="box"><h4>Έξοδα ανά κατηγορία</h4>${Object.keys(catSp).length?Object.entries(catSp).sort((a,b)=>b[1]-a[1]).map(([c,v])=>`<div class="row" style="margin:6px 0"><span>${catById[c]?.icon||""} ${esc(catById[c]?.name||c)}</span><span class="mini">${money(v)}</span></div>`).join(""):'<span class="mini">—</span>'}</div>`;
+  h+=`<div class="box"><h4>Η δική μου κορυφή ⭐</h4>${topR.length?topR.map(s=>`<div class="row" style="margin:6px 0;cursor:pointer" onclick="openShop('${esc(s.id)}')"><span>${esc(s.name)}</span>${starsHTML(U.ratings[s.id])}</div>`).join(""):'<span class="mini">—</span>'}</div>`;
+  $("#vStats").innerHTML=h;
+}
+function renderSettings(){
+  const hiddenN=U.hidden.length;
+  $("#vSettings").innerHTML=`<h2>⚙️ Ρυθμίσεις</h2>
+  <div class="box"><h4>Μαγαζιά</h4>
+    <button class="btn pri full" onclick="openEdit()">＋ Πρόσθεσε νέο μαγαζί χειροκίνητα</button>
+    <p class="mini">Δικά σου μαγαζιά: <b>${U.custom.length}</b> · Κρυμμένα: <b>${hiddenN}</b> ${hiddenN?`<button class="btn" style="padding:4px 10px;margin-left:6px" onclick="U.hidden=[];save();refresh();toast('Εμφανίστηκαν ξανά')">Επαναφορά</button>`:""}</p>
+    ${U.custom.length?`<div class="list">${U.custom.map(s=>`<div class="li" onclick="openShop('${esc(s.id)}')"><div class="em">${catById[s.category]?.icon||"📍"}</div><div class="t"><b>${esc(s.name)}</b><small>${esc(s.area||"")}</small></div><span>✏️</span></div>`).join("")}</div>`:""}
+  </div>
+  <div class="box"><h4>Εμφάνιση</h4>
+    <div class="form"><label>Θέμα<select id="selTheme"><option value="auto">Αυτόματο (όπως η συσκευή)</option><option value="dark">Σκούρο</option><option value="light">Φωτεινό</option></select></label>
+    <label>Προεπιλεγμένη περιοχή<select id="selRegion"><option>Θεσσαλονίκη</option><option>Εκτός πόλης</option><option value="all">Όλα</option></select></label></div>
+  </div>
+  <div class="box"><h4>Backup & Επαναφορά</h4>
+    <p class="mini">Σώζει βαθμολογίες, επισκέψεις, αγαπημένα, δικά σου μαγαζιά, αλλαγές και φωτογραφίες σε ένα αρχείο .json.</p>
+    <div class="two"><button class="btn pri" onclick="exportData()">⬇️ Export backup</button><button class="btn" onclick="$('#fileImport').click()">⬆️ Import backup</button></div>
+    <div style="margin-top:10px"><button class="btn bad full" onclick="resetAll()">🗑️ Διαγραφή όλων των δικών μου δεδομένων</button></div>
+  </div>
+  <div class="box"><h4>Σχετικά</h4>
+    <div class="info"><i>🍽️</i><div><b>ThessTaste</b> v${APP_VERSION}<br><span class="mini">Βάση: ${SEED.shops.length} μαγαζιά · ενημέρωση ${fmtDate(SEED.updated)}</span></div></div>
+    <div class="info"><i>👨‍💻</i><div>Developer: <b>Nikolaos K. Paridis (aka nikkpap)</b><br><span class="mini">ALU DEV TEAM</span></div></div>
+  </div>
+  <div class="credit">Made with ❤️ in Thessaloniki</div>`;
+  $("#selTheme").value=U.theme;$("#selTheme").onchange=e=>{U.theme=e.target.value;save();applyTheme()};
+  $("#selRegion").value=U.region||"Θεσσαλονίκη";$("#selRegion").onchange=e=>{U.region=e.target.value;st.region=U.region;save();syncSeg()};
+}
+
+/* ---------- shop sheet ---------- */
+function openSheet(html){$("#sheet").innerHTML=html;$("#ov").classList.add("show");document.body.style.overflow="hidden";$("#sheet").scrollTop=0}
+function closeSheet(){$("#ov").classList.remove("show");document.body.style.overflow="";render()}
+$("#ov").onclick=e=>{if(e.target.id==="ov")closeSheet()};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#ov").classList.contains("show"))closeSheet()});
+window.__back=()=>{if($("#ov").classList.contains("show")){closeSheet();return true}if(st.view!=="vHome"){setView("vHome");return true}return false};
+
+let curId=null,phIdx=0;
+async function openShop(id){
+  const s=byId(id);if(!s)return;curId=id;phIdx=0;
+  if(!photoCache[id])photoCache[id]=(await idbGet(id))||[];
+  drawShop();
+}
+function drawShop(){
+  const s=byId(curId);if(!s)return closeSheet();
+  const c=catById[s.category]||{icon:"📍",name:"—"};const vs=vstats(s.id);const my=U.ratings[s.id]||0;const ph=photoCache[s.id]||[];
+  const deliv=(s.delivery||[]).map(d=>({efood:["🛵 efood","https://www.e-food.gr/search?q="],wolt:["🛵 Wolt","https://wolt.com/el/grc/thessaloniki/search?q="],box:["🛵 Box","https://box.gr/search?q="]})[d]).filter(Boolean);
+  const hero=ph.length?`background:url(${ph[phIdx%ph.length]}) center/cover`:`background:${bgFor(s)}`;
+  openSheet(`
+  <div class="hero" style="${hero}">${ph.length?"":c.icon}<button class="x" onclick="closeSheet()">✕</button>
+   ${ph.length>1?`<div class="nav2"><button onclick="phIdx=(phIdx+${ph.length-1})%${ph.length};drawShop()">‹</button><button>${phIdx%ph.length+1}/${ph.length}</button><button onclick="phIdx=(phIdx+1)%${ph.length};drawShop()">›</button></div>`:""}</div>
+  <div class="pad">
+   <div class="meta">${c.icon} ${esc(c.name)}${s.google_category?` <span class="dot">•</span> ${esc(s.google_category)}`:""}</div>
+   <h2>${esc(s.name)} ${U.fav.includes(s.id)?"❤️":""}</h2>
+   ${s.description?`<p class="desc">${esc(s.description)}</p>`:""}
+   ${(s.tags||[]).length?`<div class="tags">${s.tags.map(t=>`<span class="tag">#${esc(t)}</span>`).join("")}</div>`:""}
+   <div class="actions">
+     <button class="act main" onclick="navGo(byId(curId),(shopKm(byId(curId))??9)<=2.5?'walking':'driving')"><span>🧭</span>Πλοήγηση</button>
+     <a class="act ${s.phone?"":"dis"}" href="${s.phone?esc(telUrl(s.phone)):"#"}"><span>📞</span>Κλήση</a>
+     <button class="act" onclick="toggleFav()"><span>${U.fav.includes(s.id)?"💔":"❤️"}</span>${U.fav.includes(s.id)?"Αφαίρεση":"Αγαπημένο"}</button>
+     <button class="act" onclick="shareShop()"><span>📤</span>Κοινοποίηση</button>
+   </div>
+   ${(k=>k===null?(s.lat?`<div class="box"><button class="btn full" onclick="startGps(true)">📍 Δείξε απόσταση από εμένα</button></div>`:""):`<div class="box"><h4>Απόσταση από εμένα</h4><div class="row" style="margin:0"><b style="font-size:22px">📍 ${fmtDist(k)}</b><span class="mini">🚶 ~${Math.max(1,Math.round(k*1.25/4.8*60))}' · 🚗 ~${Math.max(1,Math.round(k*1.35/28*60+2))}'</span></div>
+     <div class="two" style="margin-top:10px"><button class="btn" onclick="navGo(byId(curId),'walking')">🚶 Με τα πόδια</button><button class="btn" onclick="navGo(byId(curId),'driving')">🚗 Με αυτοκίνητο</button></div></div>`)(shopKm(s))}
+   <div class="box"><h4>Η βαθμολογία μου</h4>
+     <div class="rate"><div class="rstars" id="rstars">${[1,2,3,4,5].map(i=>`<div class="rs" data-i="${i}">★<div class="f" style="width:${my>=i?100:my>=i-.5?50:0}%">★</div></div>`).join("")}</div>
+     <div class="rval" id="rval">${my?String(my).replace(".",","):"—"}</div>${my?`<button class="btn" style="padding:6px 10px" onclick="setRating(0)">Καθαρισμός</button>`:""}</div>
+     <div class="mini" style="margin-top:6px">Πάτα στο αριστερό μισό του αστεριού για μισό (π.χ. 4,5).</div>
+   </div>
+   <div class="box"><h4>Οι επισκέψεις μου</h4>
+     <div class="stats">
+      <div class="st"><b>${vs.n}</b><small>φορές έχω πάει</small></div>
+      <div class="st"><b>${vs.last?fmtDate(vs.last):"—"}</b><small>${vs.last?"τελευταία · "+daysAgo(vs.last):"τελευταία φορά"}</small></div>
+      <div class="st"><b>${money(vs.total)}</b><small>σύνολο</small></div>
+      <div class="st"><b>${money(vs.perP)}</b><small>Μ.Ο. / άτομο</small></div>
+     </div>
+     <div style="margin-top:12px"><button class="btn pri full" onclick="openVisit()">＋ Επίσκεψη</button></div>
+     <div style="margin-top:8px">${visitsOf(s.id).map(v=>`<div class="visit"><div class="l"><b>${fmtDate(v.date)}</b> <span class="mini">(${daysAgo(v.date)})</span><small>👥 ${v.people||1} άτομα · 💶 ${money(v.amount)}${v.people>0&&v.amount?` (${money(v.amount/v.people)}/άτομο)`:""}${v.note?"<br>📝 "+esc(v.note):""}</small></div><div><button class="del" onclick="openVisit('${v.id}')">✏️</button><button class="del" onclick="delVisit('${v.id}')">🗑️</button></div></div>`).join("")}</div>
+   </div>
+   <div class="box"><h4>Στοιχεία</h4>
+     ${s.address?`<div class="info"><i>📍</i><div>${esc(s.address)}${s.area&&!String(s.address).includes(s.area)?`<br><span class="mini">${esc(s.area)}</span>`:""}</div></div>`:`<div class="info"><i>📍</i><div>${esc(s.area||"—")}</div></div>`}
+     ${s.phone?`<div class="info"><i>📞</i><a href="${esc(telUrl(s.phone))}">${esc(s.phone)}</a></div>`:""}
+     ${s.google_rating?`<div class="info"><i>⭐</i><div>Google: ${esc(s.google_rating)}</div></div>`:""}
+     ${s.website?`<div class="info"><i>🌐</i><a href="${esc(s.website)}" target="_blank" rel="noopener">${esc(s.website.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"").slice(0,40))}</a></div>`:""}
+     ${s.instagram?`<div class="info"><i>📸</i><a href="${esc(igUrl(s.instagram))}" target="_blank" rel="noopener">@${esc(s.instagram)}</a></div>`:""}
+     ${deliv.length?`<div class="info"><i>🛵</i><div>${deliv.map(d=>`<a class="tag" style="text-decoration:none" href="${d[1]+encodeURIComponent(s.name)}" target="_blank" rel="noopener">${d[0]}</a>`).join(" ")}</div></div>`:""}
+     <div class="info"><i>🗺️</i><a href="${esc(s.lat?`https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`:navUrl(s))}" target="_blank" rel="noopener">Άνοιγμα στο Google Maps (φωτογραφίες, ωράριο, κριτικές)</a></div>
+   </div>
+   <div class="box"><h4>Φωτογραφίες μου</h4>
+     <div class="photos">${ph.map((p,i)=>`<div class="ph" style="background-image:url(${p})" onclick="phIdx=${i};drawShop();$('#sheet').scrollTop=0"><button onclick="event.stopPropagation();delPhoto(${i})">✕</button></div>`).join("")}<div class="addph" onclick="$('#filePhoto').click()">📷</div></div>
+   </div>
+   <div class="two" style="margin-top:14px"><button class="btn" onclick="openEdit('${esc(s.id)}')">✏️ Επεξεργασία</button>
+   ${s.custom?`<button class="btn bad" onclick="delShop()">🗑️ Διαγραφή</button>`:`<button class="btn bad" onclick="hideShop()">🙈 Απόκρυψη</button>`}</div>
+  </div>`);
+  bindStars();
+}
+function bindStars(){
+  const wrap=$("#rstars");if(!wrap)return;
+  const valAt=x=>{const r=wrap.getBoundingClientRect();let v=(x-r.left)/r.width*5;v=Math.ceil(v*2)/2;return Math.min(5,Math.max(.5,v))};
+  const paint=v=>{wrap.querySelectorAll(".rs").forEach(e=>{const i=+e.dataset.i;e.firstElementChild.style.width=(v>=i?100:v>=i-.5?50:0)+"%"});$("#rval").textContent=String(v).replace(".",",")};
+  let drag=false;
+  wrap.onpointerdown=e=>{drag=true;wrap.setPointerCapture(e.pointerId);paint(valAt(e.clientX))};
+  wrap.onpointermove=e=>{if(drag)paint(valAt(e.clientX))};
+  wrap.onpointerup=e=>{if(!drag)return;drag=false;setRating(valAt(e.clientX))};
+}
+function setRating(v){if(v)U.ratings[curId]=v;else delete U.ratings[curId];save();drawShop();if(v)toast(`⭐ ${String(v).replace(".",",")} / 5`)}
+function toggleFav(){const i=U.fav.indexOf(curId);if(i>=0)U.fav.splice(i,1);else U.fav.push(curId);save();drawShop()}
+async function shareShop(){const s=byId(curId);const t=`${s.name}\n${s.address||s.area||""}${s.phone?"\n📞 "+s.phone:""}\n${navUrl(s)}`;
+  if(window.Android&&Android.share){Android.share(t);return}
+  if(navigator.share){try{await navigator.share({title:s.name,text:t})}catch(e){}}else{try{await navigator.clipboard.writeText(t);toast("Αντιγράφηκε!")}catch(e){prompt("Αντιγραφή:",t)}}}
+function hideShop(){if(!confirm("Απόκρυψη αυτού του μαγαζιού; (επαναφορά από τις Ρυθμίσεις)"))return;U.hidden.push(curId);save();SHOPS=allShops();closeSheet();toast("Κρύφτηκε")}
+function delShop(){if(!confirm("Οριστική διαγραφή του μαγαζιού και των επισκέψεών του;"))return;U.custom=U.custom.filter(s=>s.id!==curId);delete U.visits[curId];delete U.ratings[curId];U.fav=U.fav.filter(x=>x!==curId);save();idbSet(curId,[]);SHOPS=allShops();closeSheet();toast("Διαγράφηκε")}
+
+/* ---------- visits ---------- */
+function openVisit(vid){
+  const v=vid?(U.visits[curId]||[]).find(x=>x.id===vid):{date:today(),people:2,amount:"",note:""};
+  const s=byId(curId);
+  openSheet(`<div class="pad"><div class="row" style="margin:0"><h2>${vid?"✏️ Επεξεργασία":"＋ Νέα"} επίσκεψη</h2><button class="iconbtn" onclick="drawShop()">✕</button></div>
+  <p class="mini">${esc(s.name)}</p>
+  <div class="form">
+   <label>Ημερομηνία<input type="date" id="vDate" value="${esc(v.date)}" max="${today()}"></label>
+   <div class="two"><label>Άτομα<input type="number" id="vPeople" min="1" step="1" inputmode="numeric" value="${esc(v.people)}"></label>
+   <label>Ποσό που ξόδεψα (€)<input type="number" id="vAmount" min="0" step="0.01" inputmode="decimal" placeholder="π.χ. 34,50" value="${esc(v.amount)}"></label></div>
+   <label>Σημείωση (προαιρετικά)<input id="vNote" maxlength="200" placeholder="τι φάγαμε, με ποιους…" value="${esc(v.note||"")}"></label>
+   <div class="mini" id="vPer"></div>
+   <button class="btn pri full" id="vSave">💾 Αποθήκευση</button>
+  </div></div>`);
+  const upd=()=>{const a=parseFloat(String($("#vAmount").value).replace(",",".")),p=+$("#vPeople").value;$("#vPer").textContent=a&&p?`≈ ${money(a/p)} ανά άτομο`:""};
+  $("#vAmount").oninput=upd;$("#vPeople").oninput=upd;upd();
+  $("#vSave").onclick=()=>{
+    const d=$("#vDate").value;if(!d)return toast("Βάλε ημερομηνία");
+    const rec={id:vid||("v"+Date.now().toString(36)),date:d,people:Math.max(1,parseInt($("#vPeople").value)||1),amount:Math.max(0,parseFloat(String($("#vAmount").value).replace(",","."))||0),note:$("#vNote").value.trim()};
+    U.visits[curId]=U.visits[curId]||[];
+    if(vid){const i=U.visits[curId].findIndex(x=>x.id===vid);U.visits[curId][i]=rec}else U.visits[curId].push(rec);
+    save();toast("✔ Αποθηκεύτηκε");drawShop();
+  };
+}
+function delVisit(vid){if(!confirm("Διαγραφή επίσκεψης;"))return;U.visits[curId]=(U.visits[curId]||[]).filter(x=>x.id!==vid);if(!U.visits[curId].length)delete U.visits[curId];save();drawShop()}
+
+/* ---------- photos ---------- */
+function resizeImg(file,max=1280){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{let w=im.width,h=im.height;const k=Math.min(1,max/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(im,0,0,w,h);res(c.toDataURL("image/jpeg",.82))};im.onerror=()=>res(null);im.src=r.result};r.onerror=()=>res(null);r.readAsDataURL(file)})}
+$("#filePhoto").onchange=async e=>{const fs=[...e.target.files];e.target.value="";if(!fs.length||!curId)return;toast("Επεξεργασία φωτογραφιών…");
+  const arr=photoCache[curId]||[];for(const f of fs){const d=await resizeImg(f);if(d)arr.push(d)}photoCache[curId]=arr;await idbSet(curId,arr);phIdx=arr.length-1;drawShop();toast("📷 Προστέθηκε")};
+async function delPhoto(i){if(!confirm("Διαγραφή φωτογραφίας;"))return;const arr=photoCache[curId]||[];arr.splice(i,1);await idbSet(curId,arr);phIdx=0;drawShop()}
+
+/* ---------- add / edit shop ---------- */
+function openEdit(id){
+  const s=id?byId(id):{name:"",category:"street",address:"",area:"",phone:"",instagram:"",website:"",description:"",tags:[],delivery:[],region:"Θεσσαλονίκη"};
+  curId=id||null;
+  openSheet(`<div class="pad"><div class="row" style="margin:0"><h2>${id?"✏️ Επεξεργασία":"＋ Νέο"} μαγαζί</h2><button class="iconbtn" onclick="${id?"drawShop()":"closeSheet()"}">✕</button></div>
+  <div class="form" style="margin-top:12px">
+   <label>Όνομα *<input id="eName" value="${esc(s.name)}" placeholder="π.χ. Το σουβλατζίδικο της γειτονιάς"></label>
+   <div class="two"><label>Κατηγορία<select id="eCat">${CATS.map(c=>`<option value="${c.id}" ${s.category===c.id?"selected":""}>${c.icon} ${esc(c.name)}</option>`).join("")}</select></label>
+   <label>Περιοχή<select id="eRegion"><option ${s.region!=="Εκτός πόλης"?"selected":""}>Θεσσαλονίκη</option><option ${s.region==="Εκτός πόλης"?"selected":""}>Εκτός πόλης</option></select></label></div>
+   <label>Διεύθυνση<input id="eAddr" value="${esc(s.address)}" placeholder="Οδός & αριθμός"></label>
+   <div class="two"><label>Γειτονιά / Πόλη<input id="eArea" value="${esc(s.area)}" placeholder="π.χ. Καλαμαριά"></label>
+   <label>Τηλέφωνο<input id="ePhone" type="tel" inputmode="tel" value="${esc(s.phone)}" placeholder="2310…"></label></div>
+   <div class="two"><label>Instagram<input id="eIg" value="${esc(s.instagram)}" placeholder="όνομα χρήστη"></label>
+   <label>Website<input id="eWeb" value="${esc(s.website||"")}" placeholder="https://…"></label></div>
+   <div class="two"><label>Γεωγρ. πλάτος (προαιρετικό)<input id="eLat" inputmode="decimal" value="${esc(s.lat||"")}" placeholder="40.63"></label>
+   <label>Γεωγρ. μήκος<input id="eLng" inputmode="decimal" value="${esc(s.lng||"")}" placeholder="22.94"></label></div>
+   <button class="btn" id="eGps" type="button">📍 Βάλε την τρέχουσα θέση μου</button>
+   <label>Περιγραφή<textarea id="eDesc" rows="3" placeholder="Τι έχει, τι αξίζει να δοκιμάσεις…">${esc(s.description)}</textarea></label>
+   <label>Ετικέτες (με κόμμα)<input id="eTags" value="${esc((s.tags||[]).join(", "))}" placeholder="burger, souvlaki, brunch"></label>
+   <label>Delivery</label><div class="tags">${["efood","wolt","box"].map(d=>`<label class="tag" style="display:flex;gap:6px;align-items:center"><input type="checkbox" class="eDel" value="${d}" ${(s.delivery||[]).includes(d)?"checked":""}> ${d}</label>`).join("")}</div>
+   <button class="btn pri full" id="eSave">💾 Αποθήκευση</button>
+   ${id&&!s.custom&&U.edits[id]?`<button class="btn full" id="eReset">↩️ Επαναφορά αρχικών στοιχείων</button>`:""}
+  </div></div>`);
+  $("#eGps").onclick=()=>{if(!navigator.geolocation)return toast("Δεν υποστηρίζεται");toast("Εντοπισμός…");navigator.geolocation.getCurrentPosition(p=>{$("#eLat").value=p.coords.latitude.toFixed(6);$("#eLng").value=p.coords.longitude.toFixed(6);toast("📍 OK")},()=>toast("Δεν δόθηκε άδεια θέσης"),{enableHighAccuracy:true,timeout:15000})};
+  if($("#eReset"))$("#eReset").onclick=()=>{delete U.edits[id];save();SHOPS=allShops();drawShop();toast("Επαναφέρθηκε")};
+  $("#eSave").onclick=()=>{
+    const name=$("#eName").value.trim();if(!name)return toast("Βάλε όνομα");
+    const lat=parseFloat(String($("#eLat").value).replace(",",".")),lng=parseFloat(String($("#eLng").value).replace(",","."));
+    const data={name,category:$("#eCat").value,region:$("#eRegion").value,address:$("#eAddr").value.trim(),area:$("#eArea").value.trim(),phone:$("#ePhone").value.trim(),
+      instagram:$("#eIg").value.trim().replace(/^@/,"").replace(/^https?:\/\/(www\.)?instagram\.com\//,"").replace(/\/.*$/,""),website:$("#eWeb").value.trim(),description:$("#eDesc").value.trim(),
+      tags:$("#eTags").value.split(",").map(x=>x.trim()).filter(Boolean),delivery:[...document.querySelectorAll(".eDel:checked")].map(x=>x.value),
+      lat:isFinite(lat)?lat:null,lng:isFinite(lng)?lng:null};
+    if(id){const s0=byId(id);if(s0.custom){const i=U.custom.findIndex(x=>x.id===id);U.custom[i]=Object.assign({},U.custom[i],data)}else{U.edits[id]=Object.assign({},U.edits[id]||{},data)}save();SHOPS=allShops();drawShop();toast("✔ Ενημερώθηκε")}
+    else{const nid="u-"+Date.now().toString(36);U.custom.push(Object.assign({id:nid,created:today()},data));save();SHOPS=allShops();curId=nid;drawShop();toast("✔ Προστέθηκε")}
+  };
+}
+
+/* ---------- backup ---------- */
+async function exportData(){
+  const photos=await idbAll();
+  const data=JSON.stringify({app:"ThessTaste",version:APP_VERSION,exported:new Date().toISOString(),user:U,photos},null,1);
+  const name=`ThessTaste_backup_${today()}.json`;
+  if(window.Android&&Android.saveFile){Android.saveFile(name,data);return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);toast("⬇️ "+name);
+}
+$("#fileImport").onchange=e=>{const f=e.target.files[0];e.target.value="";if(!f)return;const r=new FileReader();r.onload=async()=>{try{const j=JSON.parse(r.result);if(!j.user)throw new Error("Μη έγκυρο αρχείο");
+  if(!confirm("Επαναφορά backup; Τα τρέχοντα δεδομένα θα αντικατασταθούν."))return;
+  U=Object.assign({},DEF,j.user);save();for(const k in photoCache)delete photoCache[k];
+  if(j.photos)for(const [k,v] of Object.entries(j.photos)){await idbSet(k,v);photoCache[k]=v}
+  applyTheme();st.region=U.region||"Θεσσαλονίκη";syncSeg();refresh();toast("✔ Έγινε επαναφορά")}catch(err){toast("⚠️ "+err.message)}};r.readAsText(f)};
+async function resetAll(){if(!confirm("Θα σβηστούν ΟΛΑ τα δικά σου δεδομένα (βαθμολογίες, επισκέψεις, μαγαζιά, φωτογραφίες). Σίγουρα;"))return;if(!confirm("Τελευταία ευκαιρία — να γίνει διαγραφή;"))return;
+  U=Object.assign({},DEF);save();if(idb){const t=idb.transaction("p","readwrite");t.objectStore("p").clear()}for(const k in photoCache)delete photoCache[k];applyTheme();refresh();toast("Διαγράφηκαν")}
+
+/* ---------- GPS ---------- */
+let gpsWatch=null,lastDraw=null;
+function startGps(fromSheet){
+  if(!navigator.geolocation){toast("Η συσκευή δεν υποστηρίζει GPS");return}
+  st.gps=true;$("#gpsBtn").classList.add("on");if(!fromSheet){st.region="all";syncSeg()}
+  toast("📡 Ενεργοποίηση GPS…");
+  gpsWatch=navigator.geolocation.watchPosition(p=>{
+    const me=[p.coords.latitude,p.coords.longitude];st.acc=p.coords.accuracy;
+    const moved=!lastDraw||distKm(lastDraw[0],lastDraw[1],me[0],me[1])>0.02;st.me=me;
+    if(moved){lastDraw=me;if($("#ov").classList.contains("show")){if(curId&&$("#sheet .hero"))drawShop()}else render()}
+  },err=>{toast(err.code===1?"⚠️ Δεν δόθηκε άδεια τοποθεσίας":"⚠️ Δεν βρέθηκε θέση GPS");stopGps()},{enableHighAccuracy:true,maximumAge:10000,timeout:30000});
+  render();
+}
+function stopGps(){if(gpsWatch!==null)navigator.geolocation.clearWatch(gpsWatch);gpsWatch=null;st.gps=false;st.radius=0;$("#gpsBtn").classList.remove("on");render()}
+$("#gpsBtn").onclick=()=>st.gps?stopGps():startGps();
+
+/* ---------- controls ---------- */
+$("#q").oninput=e=>{st.q=e.target.value;renderHome()};
+$("#sort").onchange=e=>{st.sort=e.target.value;if(st.sort==="near"&&!st.gps)startGps();else renderHome()};
+function syncSeg(){document.querySelectorAll("#regionSeg button").forEach(b=>b.classList.toggle("on",b.dataset.r===st.region))}
+document.querySelectorAll("#regionSeg button").forEach(b=>b.onclick=()=>{st.region=b.dataset.r;st.cat="all";syncSeg();renderHome()});
+document.querySelectorAll("#flagSeg button").forEach(b=>b.onclick=()=>{st.flag=b.dataset.f;document.querySelectorAll("#flagSeg button").forEach(x=>x.classList.toggle("on",x===b));renderHome()});
+$("#fab").onclick=()=>openEdit();
+matchMedia("(prefers-color-scheme: light)").addEventListener?.("change",applyTheme);
+
+/* ---------- boot ---------- */
+(async()=>{applyTheme();syncSeg();render();await idbOpen();Object.assign(photoCache,await idbAll());render()})();
+</script>
+</body>
+</html>
