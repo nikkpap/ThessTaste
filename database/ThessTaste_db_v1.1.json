@@ -121,7 +121,10 @@
    "phone": "231 022 5301",
    "instagram": "clubbing_navarinou",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks",
+    "sandwich"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6310816,22.9510284",
    "description": "club sandwich",
@@ -174,7 +177,8 @@
    "instagram": "django.streetfood",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "sandwich"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6320395,22.9469951",
@@ -282,6 +286,7 @@
    "instagram": "gangstapasta.skg",
    "delivery": [],
    "tags": [
+    "italian",
     "pasta"
    ],
    "region": "Θεσσαλονίκη",
@@ -310,7 +315,8 @@
    "instagram": "goudaluck.gr",
    "delivery": [],
    "tags": [
-    "hot-dog"
+    "hot-dog",
+    "sandwich"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6320298,22.9512419",
@@ -393,6 +399,7 @@
    "instagram": "hotpotpasteria",
    "delivery": [],
    "tags": [
+    "italian",
     "pasta"
    ],
    "region": "Θεσσαλονίκη",
@@ -559,7 +566,8 @@
    "delivery": [],
    "tags": [
     "brunch",
-    "chicken"
+    "chicken",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6580872,22.9419751",
@@ -588,7 +596,8 @@
    "delivery": [],
    "tags": [
     "pasta",
-    "pizza"
+    "pizza",
+    "sandwich"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6380604,22.9430921",
@@ -641,7 +650,9 @@
    "phone": "231 028 4529",
    "instagram": "paperbag.streetfood",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "sandwich"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6346251,22.9483188",
    "description": "γαστρονομικό street food, σάντουιτς",
@@ -667,7 +678,8 @@
    "instagram": "passthesmashed",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6321707,22.9532287",
@@ -694,7 +706,9 @@
    "instagram": "pizza_di_bono",
    "delivery": [],
    "tags": [
-    "pizza"
+    "drinks",
+    "pizza",
+    "sandwich"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6058743,22.9531423",
@@ -808,6 +822,8 @@
    "instagram": "salento_skg_streetfood",
    "delivery": [],
    "tags": [
+    "italian",
+    "live-music",
     "pizza"
    ],
    "region": "Θεσσαλονίκη",
@@ -863,6 +879,7 @@
    "delivery": [],
    "tags": [
     "asian",
+    "cheap",
     "pasta"
    ],
    "region": "Θεσσαλονίκη",
@@ -917,6 +934,7 @@
    "instagram": "thessbao",
    "delivery": [],
    "tags": [
+    "asian",
     "burger"
    ],
    "region": "Θεσσαλονίκη",
@@ -944,7 +962,13 @@
    "phone": "231 304 5999",
    "instagram": "",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "cheap",
+    "drinks",
+    "grill",
+    "sandwich",
+    "souvlaki"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.640062,22.9365495",
    "description": "Barbecue restaurant, όλα τα σάντουιτς από 3,80€",
@@ -1023,7 +1047,10 @@
    "phone": "231 068 0123",
    "instagram": "diaxeirosaretou_souvlatzidiko",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "grill",
+    "souvlaki"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6782768,22.9243358",
    "description": "ποικιλία σούβλες, προβατίνα",
@@ -1050,6 +1077,8 @@
    "instagram": "karvouno_skg",
    "delivery": [],
    "tags": [
+    "drinks",
+    "live-music",
     "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
@@ -1106,6 +1135,8 @@
    "instagram": "mimis.souvlakia",
    "delivery": [],
    "tags": [
+    "grill",
+    "live-music",
     "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
@@ -1133,7 +1164,8 @@
    "instagram": "biftekadiko.kyr.giorgis",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "grill"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6318237,22.9465588",
@@ -1161,6 +1193,7 @@
    "delivery": [],
    "tags": [
     "grill",
+    "sandwich",
     "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
@@ -1247,7 +1280,8 @@
    "instagram": "sesoula.streetfood",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "sandwich"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.634775,22.9375781",
@@ -1274,6 +1308,7 @@
    "instagram": "kyr_giorgis_skg",
    "delivery": [],
    "tags": [
+    "grill",
     "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
@@ -1301,6 +1336,7 @@
    "instagram": "spitaki.skg",
    "delivery": [],
    "tags": [
+    "grill",
     "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
@@ -1328,6 +1364,7 @@
    "instagram": "takoumparia",
    "delivery": [],
    "tags": [
+    "drinks",
     "grill",
     "souvlaki"
    ],
@@ -1384,7 +1421,9 @@
    "instagram": "tsitsi_souvlabar",
    "delivery": [],
    "tags": [
-    "chicken"
+    "chicken",
+    "drinks",
+    "grill"
    ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.627595,22.4410787",
@@ -1440,7 +1479,8 @@
    "delivery": [],
    "tags": [
     "chicken",
-    "grill"
+    "grill",
+    "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6376341,22.9496686",
@@ -1466,7 +1506,9 @@
    "phone": "231 076 8576",
    "instagram": "anamathessaloniki",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6730827,22.9061433",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1492,7 +1534,10 @@
    "phone": "231 023 1201",
    "instagram": "blevinthessaloniki",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks",
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6324951,22.9445036",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1518,6 +1563,7 @@
    "instagram": "",
    "delivery": [],
    "tags": [
+    "drinks",
     "seafood"
    ],
    "region": "Εκτός πόλης",
@@ -1573,6 +1619,8 @@
    "instagram": "capri_nuovo_pylaia",
    "delivery": [],
    "tags": [
+    "cheap",
+    "italian",
     "pasta",
     "pizza"
    ],
@@ -1600,7 +1648,9 @@
    "phone": "231 042 1699",
    "instagram": "classico.bistro",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5949531,22.9532801",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1652,7 +1702,9 @@
    "phone": "231 028 8008",
    "instagram": "ergonagora",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6318715,22.9473512",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1704,7 +1756,9 @@
    "phone": "231 027 1074",
    "instagram": "gradanuevo",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6332636,22.9393918",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1730,7 +1784,9 @@
    "phone": "231 040 1234",
    "instagram": "hyattregencythessaloniki",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5224616,23.000011",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1756,7 +1812,9 @@
    "phone": "231 053 2800",
    "instagram": "iberico_skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6447756,22.92074",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1782,7 +1840,10 @@
    "phone": "231 044 7996",
    "instagram": "maiami_seafood_rst",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "seafood"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5660706,22.9584279",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1808,7 +1869,10 @@
    "phone": "231 025 7696",
    "instagram": "marea_sea_spirit",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "seafood"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6283465,22.9475826",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1835,6 +1899,7 @@
    "instagram": "mr.lin_sushi_thessaloniki",
    "delivery": [],
    "tags": [
+    "drinks",
     "sushi"
    ],
    "region": "Θεσσαλονίκη",
@@ -1888,7 +1953,9 @@
    "instagram": "oasis_skg",
    "delivery": [],
    "tags": [
-    "grill"
+    "cheap",
+    "grill",
+    "meze"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.656102,22.9151223",
@@ -1941,7 +2008,9 @@
    "phone": "231 089 7176",
    "instagram": "salonika_restaurant",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6187064,22.9519922",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -1995,6 +2064,7 @@
    "instagram": "sushaki_skg",
    "delivery": [],
    "tags": [
+    "asian",
     "sushi"
    ],
    "region": "Θεσσαλονίκη",
@@ -2022,7 +2092,8 @@
    "instagram": "sushaki_skg",
    "delivery": [],
    "tags": [
-    "sushi"
+    "sushi",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6042814,22.9540611",
@@ -2129,6 +2200,7 @@
    "instagram": "trattoria.tramonto_nikiti",
    "delivery": [],
    "tags": [
+    "italian",
     "pasta",
     "pizza"
    ],
@@ -2157,7 +2229,9 @@
    "instagram": "",
    "delivery": [],
    "tags": [
-    "asian"
+    "asian",
+    "coffee",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6311667,22.9421229",
@@ -2185,6 +2259,8 @@
    "instagram": "",
    "delivery": [],
    "tags": [
+    "cheap",
+    "italian",
     "pasta"
    ],
    "region": "Εκτός πόλης",
@@ -2211,7 +2287,10 @@
    "phone": "231 700 9542",
    "instagram": "zeme.skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6425779,22.9379191",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2239,6 +2318,7 @@
    "delivery": [],
    "tags": [
     "burger",
+    "drinks",
     "pasta",
     "sushi"
    ],
@@ -2267,7 +2347,8 @@
    "instagram": "irtzi_skg",
    "delivery": [],
    "tags": [
-    "hot-dog"
+    "hot-dog",
+    "meze"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5472372,23.0191016",
@@ -2293,7 +2374,9 @@
    "phone": "231 027 5715",
    "instagram": "olympos_naoussa",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6330983,22.9386473",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2430,7 +2513,9 @@
    "phone": "",
    "instagram": "manitari_rst",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B1%CE%BD%CE%B9%CF%84%CE%AC%CF%81%CE%B9%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2451,7 +2536,10 @@
    "phone": "",
    "instagram": "miafeta_fetabar",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks",
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B9%CE%B1%20%CE%A6%CE%AD%CF%84%CE%B1%20Feta%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2473,7 +2561,10 @@
    "instagram": "",
    "delivery": [],
    "tags": [
-    "chicken"
+    "cheap",
+    "chicken",
+    "meze",
+    "pie"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.618716,22.969724",
@@ -2499,7 +2590,9 @@
    "phone": "231 064 3669",
    "instagram": "riza.restaurant.skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "cheap"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6592941,22.9433367",
    "description": "όμορφο εστιατόριο, carbonara · κρεατικά, ~30€/άτομο",
@@ -2606,7 +2699,10 @@
    "instagram": "",
    "delivery": [],
    "tags": [
-    "seafood"
+    "drinks",
+    "meze",
+    "seafood",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6419372,22.9582192",
@@ -2632,7 +2728,9 @@
    "phone": "695 598 9595",
    "instagram": "meatato_koufonisia",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "grill"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=36.9332442,25.601262",
    "description": "κρεατικά, αρνίσια παϊδάκια, προβατίνα",
@@ -2684,7 +2782,9 @@
    "phone": "",
    "instagram": "",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "seafood"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Summer%20spot%20%28chefs%20Evaggelou%20%26%20Tziovaras%29%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
    "description": "τσίπουρο, ψάρι, γαρίδες",
@@ -2706,6 +2806,7 @@
    "instagram": "tandur_mezebar",
    "delivery": [],
    "tags": [
+    "drinks",
     "live-music"
    ],
    "region": "Θεσσαλονίκη",
@@ -2733,7 +2834,8 @@
    "instagram": "ent_exnonmousikonkafeneion",
    "delivery": [],
    "tags": [
-    "live-music"
+    "live-music",
+    "meze"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6108062,22.9718253",
@@ -2760,6 +2862,7 @@
    "instagram": "iskiosrestaurant",
    "delivery": [],
    "tags": [
+    "greek",
     "seafood"
    ],
    "region": "Εκτός πόλης",
@@ -2838,7 +2941,9 @@
    "phone": "231 022 0059",
    "instagram": "voukakrato",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6334963,22.9389895",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2864,7 +2969,11 @@
    "phone": "231 030 2882",
    "instagram": "glikanisos",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "pastry",
+    "seafood"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5978194,22.9849805",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2890,7 +2999,10 @@
    "phone": "231 026 0958",
    "instagram": "diagonios_",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "grill"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6284123,22.9477764",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2916,6 +3028,7 @@
    "instagram": "drosiaskg",
    "delivery": [],
    "tags": [
+    "meze",
     "seafood"
    ],
    "region": "Θεσσαλονίκη",
@@ -2943,7 +3056,8 @@
    "instagram": "edem.mezedopolio",
    "delivery": [],
    "tags": [
-    "chicken"
+    "chicken",
+    "meze"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6675478,22.9116353",
@@ -2969,7 +3083,10 @@
    "phone": "231 044 7477",
    "instagram": "elliniki_kouzina_lazaridi",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "seafood"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5715001,22.9542148",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -2994,7 +3111,10 @@
    "phone": "695 559 2678",
    "instagram": "euxeinos.kalamaria",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.580423,22.945809",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -3021,6 +3141,7 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "greek",
     "live-music"
    ],
    "region": "Θεσσαλονίκη",
@@ -3049,7 +3170,8 @@
    "instagram": "phoenix_kafeneio_skg",
    "delivery": [],
    "tags": [
-    "live-music"
+    "live-music",
+    "meze"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6422649,22.9368057",
@@ -3075,7 +3197,9 @@
    "phone": "231 052 0631",
    "instagram": "tokourmpeti",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6357975,22.9366294",
    "description": "μεζεδοπωλείο ορόσημο",
@@ -3100,7 +3224,10 @@
    "phone": "231 095 1396",
    "instagram": "kritamos_meze_bar",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks",
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6140931,22.9747388",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -3125,7 +3252,9 @@
    "phone": "231 022 0043",
    "instagram": "kyra.sofi",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "seafood"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6313112,22.9487316",
    "description": "καφεμαγειρείο, προβατίνα, γαρίδες",
@@ -3150,7 +3279,10 @@
    "phone": "231 700 9696",
    "instagram": "",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "grill"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6585014,22.9431946",
    "description": "παραδοσιακή ταβέρνα",
@@ -3175,7 +3307,9 @@
    "phone": "231 077 4826",
    "instagram": "mantemi.skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6740923,22.9058937",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -3201,7 +3335,10 @@
    "phone": "231 058 8473",
    "instagram": "meraki.s.k",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "cheap",
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6634921,22.9354244",
    "description": "κεφτεδάκια, πατάτες, <20€/άτομο",
@@ -3247,7 +3384,9 @@
    "phone": "231 026 8826",
    "instagram": "mourga",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6354047,22.949635",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -3327,6 +3466,8 @@
    "instagram": "nostosmeze",
    "delivery": [],
    "tags": [
+    "greek",
+    "meze",
     "pasta"
    ],
    "region": "Θεσσαλονίκη",
@@ -3408,6 +3549,8 @@
    "instagram": "oktarakia.meze",
    "delivery": [],
    "tags": [
+    "drinks",
+    "meze",
     "seafood"
    ],
    "region": "Θεσσαλονίκη",
@@ -3434,7 +3577,9 @@
    "phone": "231 520 8761",
    "instagram": "pentozali.skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6172754,22.9775692",
    "description": "κρητικό μεζεδοπωλείο, ρακή",
@@ -3459,7 +3604,9 @@
    "phone": "231 124 5244",
    "instagram": "rakomelo_oraiokastro",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.730306,22.9168174",
    "description": "ρακή, προβατίνα",
@@ -3484,7 +3631,9 @@
    "phone": "2283 031922",
    "instagram": "tama_tinos",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=37.6516674,25.0515996",
    "description": "παραθαλάσσιο spot στον Πάνορμο Τήνου",
@@ -3509,7 +3658,9 @@
    "phone": "231 024 9050",
    "instagram": "ta_tria.gourounakia",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.637102,22.939976",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -3535,7 +3686,9 @@
    "phone": "2396 051226",
    "instagram": "taverna_stou_mparmpathanasi",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5488918,23.166221",
    "description": "ορεινή ταβέρνα, παραδοσιακό φαγητό",
@@ -3560,7 +3713,9 @@
    "phone": "2374 092214",
    "instagram": "",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=39.9417461,23.6626984",
    "description": "παραδοσιακή ταβέρνα",
@@ -3587,6 +3742,7 @@
    "delivery": [],
    "tags": [
     "grill",
+    "meze",
     "souvlaki"
    ],
    "region": "Θεσσαλονίκη",
@@ -3613,7 +3769,9 @@
    "phone": "231 065 3741",
    "instagram": "to_traino_evosmos",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.677026,22.9182088",
    "description": "ταβέρνα γειτονιάς",
@@ -3638,7 +3796,10 @@
    "phone": "231 407 0032",
    "instagram": "troufa_meze",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "cheap",
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6737067,22.9155312",
    "description": "μεζεδοπωλείο, οικονομικό · ~19€/άτομο",
@@ -3663,7 +3824,9 @@
    "phone": "231 027 1621",
    "instagram": "tsarouchas_thessaloniki",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6386414,22.9451327",
    "description": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
@@ -3688,7 +3851,10 @@
    "phone": "231 028 3739",
    "instagram": "tsirtsirmeze.skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "cheap",
+    "meze"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6349761,22.9424159",
    "description": "μπακάλικο & μεζεδοπωλείο, οικονομικό",
@@ -3714,6 +3880,7 @@
    "instagram": "psarasfisheria",
    "delivery": [],
    "tags": [
+    "greek",
     "seafood"
    ],
    "region": "Θεσσαλονίκη",
@@ -3742,6 +3909,7 @@
    "instagram": "psarokatastasi.skg",
    "delivery": [],
    "tags": [
+    "meze",
     "seafood",
     "souvlaki"
    ],
@@ -3822,6 +3990,7 @@
    "instagram": "master_crepe_skg",
    "delivery": [],
    "tags": [
+    "asian",
     "crepes"
    ],
    "region": "Θεσσαλονίκη",
@@ -3848,7 +4017,10 @@
    "phone": "231 200 2021",
    "instagram": "mellow_yellow_skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee",
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6008135,22.9583148",
    "description": "croffles",
@@ -3900,7 +4072,10 @@
    "phone": "231 700 4790",
    "instagram": "",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "asian",
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6306112,22.9512261",
    "description": "ιαπωνικά γλυκά, crème brûlée",
@@ -3952,7 +4127,9 @@
    "phone": "231 121 8805",
    "instagram": "souffler.pastry",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6345497,22.9389374",
    "description": "σουφλέ, pastry",
@@ -3977,7 +4154,9 @@
    "phone": "231 027 8345",
    "instagram": "sugarela",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6282873,22.9491942",
    "description": "cookies, brookie, carrot cake",
@@ -4003,7 +4182,10 @@
    "phone": "231 700 6245",
    "instagram": "thebakehouseskg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee",
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6017646,22.9659475",
    "description": "ροζ καφέ-εργαστήριο ζαχαροπλαστικής, cookie pies",
@@ -4029,7 +4211,9 @@
    "instagram": "valantis_skg",
    "delivery": [],
    "tags": [
-    "crepes"
+    "brunch",
+    "crepes",
+    "pastry"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5690021,22.9600753",
@@ -4055,7 +4239,10 @@
    "phone": "231 022 2120",
    "instagram": "miltos_patisserie_catering",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry",
+    "pie"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6306923,22.94601",
    "description": "ζαχαροπλαστείο, σοκολατίνα",
@@ -4081,7 +4268,10 @@
    "phone": "231 043 3284",
    "instagram": "miltos_patisserie_catering",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry",
+    "pie"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5883749,22.9603252",
    "description": "ζαχαροπλαστείο, προφιτερόλ",
@@ -4107,7 +4297,9 @@
    "phone": "231 030 4669",
    "instagram": "nettos_skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6020494,22.9668832",
    "description": "καφές & ξηροί καρποί ~70 χρόνια, τιραμισού",
@@ -4160,7 +4352,9 @@
    "phone": "231 024 1300",
    "instagram": "papasotiriou_pastry",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6281199,22.948335",
    "description": "ζαχαροπλαστείο, καραμελωμένη σφολιάτα, προφιτερόλ",
@@ -4186,7 +4380,9 @@
    "phone": "697 555 2261",
    "instagram": "stin_platsa",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "grill"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=37.0712213,25.5199147",
    "description": "γαλακτομπούρεκο",
@@ -4211,7 +4407,10 @@
    "phone": "231 054 8708",
    "instagram": "stratis_pastries",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek",
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.639478,22.9395357",
    "description": "γαλακτομπούρεκο, καζάν ντιπί, παραδοσιακά γλυκά",
@@ -4265,7 +4464,9 @@
    "instagram": "amaialounge.skg",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6302533,22.9450639",
@@ -4292,7 +4493,8 @@
    "instagram": "aristotel_skg",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6317642,22.9410169",
@@ -4320,6 +4522,7 @@
    "instagram": "azura_beachbar",
    "delivery": [],
    "tags": [
+    "drinks",
     "pizza"
    ],
    "region": "Εκτός πόλης",
@@ -4348,7 +4551,8 @@
    "delivery": [],
    "tags": [
     "brunch",
-    "chicken"
+    "chicken",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6582885,22.9325481",
@@ -4374,7 +4578,9 @@
    "phone": "",
    "instagram": "bannie.popup",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6393658,22.9437819",
    "description": "καφέ, study, after work",
@@ -4399,7 +4605,10 @@
    "phone": "697 160 9168",
    "instagram": "belmondocafebistro",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee",
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.7306262,22.8785626",
    "description": "cafe bistro, χώρος εκδηλώσεων",
@@ -4426,7 +4635,8 @@
    "delivery": [],
    "tags": [
     "chicken",
-    "pasta"
+    "pasta",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6351978,22.9451282",
@@ -4481,7 +4691,8 @@
    "instagram": "bulldogs_and_the_beast",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6324554,22.9477307",
@@ -4563,7 +4774,8 @@
    "instagram": "canela_skg",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6328873,22.9519269",
@@ -4590,7 +4802,8 @@
    "instagram": "cayo.thessaloniki",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.554466,22.978834",
@@ -4617,6 +4830,7 @@
    "instagram": "cielbarrestaurant",
    "delivery": [],
    "tags": [
+    "asian",
     "brunch"
    ],
    "region": "Θεσσαλονίκη",
@@ -4644,7 +4858,9 @@
    "phone": "231 068 8491",
    "instagram": "doragon_cafe",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6874785,22.9526469",
    "description": "θεματικό καφέ (Stranger Things κ.ά.)",
@@ -4670,6 +4886,7 @@
    "instagram": "fluffybrunch",
    "delivery": [],
    "tags": [
+    "asian",
     "brunch"
    ],
    "region": "Θεσσαλονίκη",
@@ -4723,7 +4940,9 @@
    "phone": "2385 028322",
    "instagram": "taratsalingoshotel",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "view"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.7792745,21.4066218",
    "description": "ταράτσα rooftop με θέα στο βουνό",
@@ -4749,7 +4968,9 @@
    "phone": "231 600 9257",
    "instagram": "hugcafe_kamara",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6326257,22.9517877",
    "description": "καφέ για date",
@@ -4776,7 +4997,9 @@
    "instagram": "hush_skg",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6327392,22.9355354",
@@ -4803,7 +5026,9 @@
    "instagram": "judahclub",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6375429,22.9360413",
@@ -4831,7 +5056,9 @@
    "instagram": "kaia_skg",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6125967,22.9771608",
@@ -4858,7 +5085,8 @@
    "instagram": "lama.gardenofsenses",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6034387,22.9749793",
@@ -4884,7 +5112,10 @@
    "phone": "698 180 3905",
    "instagram": "levelafter9_skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks",
+    "view"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.635718,22.9361328",
    "description": "ταράτσα rooftop bar, από 21:00",
@@ -4910,6 +5141,7 @@
    "instagram": "mazisu.skg",
    "delivery": [],
    "tags": [
+    "coffee",
     "ice-cream",
     "pizza"
    ],
@@ -4938,7 +5170,11 @@
    "phone": "231 404 9409",
    "instagram": "oskars_coffee",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "brunch",
+    "coffee",
+    "pie"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6411877,22.9417155",
    "description": "πρωινό 1,5€–3€, σπιτικά · μπουγάτσα, brioche, ανοιχτά από 6:00",
@@ -4964,7 +5200,9 @@
    "instagram": "padrino.skg",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "italian",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.627226,22.9477827",
@@ -4991,7 +5229,9 @@
    "phone": "231 052 4313",
    "instagram": "rehabpub",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6383367,22.9384448",
    "description": "pub, quiz nights",
@@ -5016,7 +5256,9 @@
    "phone": "697 263 4891",
    "instagram": "stinplaz",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=37.1821298,25.5513993",
    "description": "concept store/beach bar",
@@ -5041,7 +5283,9 @@
    "phone": "231 700 2681",
    "instagram": "svolos_skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6307022,22.9510974",
    "description": "coffee & workspace, study",
@@ -5067,7 +5311,10 @@
    "instagram": "tarde.bar",
    "delivery": [],
    "tags": [
-    "pizza"
+    "drinks",
+    "pizza",
+    "seafood",
+    "view"
    ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.4084459,22.8933689",
@@ -5093,7 +5340,11 @@
    "phone": "2392 020770",
    "instagram": "tramonto.terrace",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee",
+    "seafood",
+    "view"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5046219,22.9080334",
    "description": "ταράτσα με θέα θάλασσα, γαρίδες",
@@ -5119,7 +5370,8 @@
    "instagram": "anasa.thespot",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6601539,22.9461928",
@@ -5145,7 +5397,10 @@
    "phone": "697 393 2003",
    "instagram": "avliskg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "coffee",
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6567126,22.9399796",
    "description": "καλοκαιρινή αυλή, καφές, street food",
@@ -5172,6 +5427,7 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "coffee",
     "pasta",
     "pizza"
    ],
@@ -5197,6 +5453,8 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "coffee",
+    "drinks",
     "sushi"
    ],
    "region": "Εκτός πόλης",
@@ -5224,7 +5482,9 @@
    "phone": "",
    "instagram": "mazi_bar.skg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B1%CE%B6%CE%AF%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
    "description": "bar/club από τις 21:00",
@@ -5269,7 +5529,9 @@
    "instagram": "senol.croissant",
    "delivery": [],
    "tags": [
-    "ice-cream"
+    "ice-cream",
+    "pastry",
+    "pie"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6316551,22.9479841",
@@ -5295,7 +5557,9 @@
    "phone": "231 126 0804",
    "instagram": "to_zimari",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pie"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6323868,22.950582",
    "description": "25 είδη χειροποίητης πίτας",
@@ -5320,7 +5584,9 @@
    "phone": "693 455 0246",
    "instagram": "amar.thessaloniki",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6429031,22.911351",
    "description": "το μεγαλύτερο καλοκαιρινό club",
@@ -5346,7 +5612,9 @@
    "phone": "",
    "instagram": "theredline.ath",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=The%20Red%20Line%2C%20%CE%91%CE%B8%CE%AE%CE%BD%CE%B1",
    "description": "κόκκινο design bar, cocktails",
@@ -5367,7 +5635,9 @@
    "phone": "231 072 2410",
    "instagram": "elmarpoolbar",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.7072485,22.7978296",
    "description": "πισίνα ξενοδοχείου",
@@ -5419,7 +5689,10 @@
    "phone": "231 050 8300",
    "instagram": "imperialhospitality",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "brunch",
+    "view"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6428291,22.9111793",
    "description": "πισίνα, είσοδος 5€ καθημερινές · ταράτσα 9ου ορόφου · ξενοδοχείο, πρωινό, rooftop",
@@ -5445,7 +5718,9 @@
    "phone": "231 063 4450",
    "instagram": "oceanclubskg",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6555221,22.9434533",
    "description": "πισίνα",
@@ -5520,7 +5795,9 @@
    "phone": "",
    "instagram": "",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "greek"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9B%CE%BF%CF%85%CF%84%CF%81%CE%AC%20%CE%A0%CF%8C%CE%B6%CE%B1%CF%81%2C%20%CE%9B%CE%BF%CF%85%CF%84%CF%81%CE%AC%20%CE%A0%CF%8C%CE%B6%CE%B1%CF%81",
    "description": "ιαματικά λουτρά, παραδοσιακό φαγητό",
@@ -5567,7 +5844,9 @@
    "phone": "",
    "instagram": "barillagr",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "drinks"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Barilla%20Basil%20Bar%20%28%CE%94%CE%95%CE%98%29%2C%20%CE%94%CE%95%CE%98%2C%20%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
    "description": "pesto, event έως 13/9",
@@ -5698,7 +5977,9 @@
    "phone": "",
    "instagram": "mcvitiesgr",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry"
+   ],
    "region": "Online / Προϊόν",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=McVitie%27s%20%28%CF%80%CF%81%CE%BF%CF%8A%CF%8C%CE%BD%29%2C%20-",
    "description": "μπισκότα digestive, σοκολάτα",
@@ -5771,7 +6052,9 @@
    "phone": "231 039 2322",
    "instagram": "yesstoresgr",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "pastry"
+   ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6020143,22.9632188",
    "description": "viral snacks, cookies, ramen, σοκολάτες",

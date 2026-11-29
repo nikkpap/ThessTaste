@@ -41,13 +41,33 @@ header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg)
 .search input{flex:1;border:0;background:transparent;outline:0;height:44px}
 .search .gpsTxt{display:none}@media(min-width:600px){.search .gpsTxt{display:inline}}
 .search select{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 10px;height:46px;max-width:44%}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin-top:4px}
+@media(max-width:420px){.catgrid{grid-template-columns:repeat(4,1fr);gap:6px}}
+.cat{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:7px 4px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .12s,background .2s;position:relative;min-height:70px;justify-content:center}
+.cat:active{transform:scale(.95)}
+.cat .ci{font-size:24px;line-height:1.1}
+.cat .cn{font-size:12.5px;font-weight:600;text-align:center;line-height:1.2;color:var(--tx)}
+.cat .cc{font-size:11.5px;color:var(--tx3);font-weight:600}
+.cat.on{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;box-shadow:0 6px 18px rgba(255,122,69,.35)}
+.cat.on .cn,.cat.on .cc{color:var(--acctx)}
+.cat.on::after{content:"✓";position:absolute;top:5px;right:8px;font-size:12px;font-weight:800;color:var(--acctx)}
+.fhead{display:flex;justify-content:space-between;align-items:center;margin:14px 0 6px}
+.fhead b{font-size:13px;color:var(--tx2);text-transform:uppercase;letter-spacing:.5px}
+.fhead button{border:0;background:transparent;color:var(--acc);font-weight:600;cursor:pointer;font-size:13px}
+.tagrow{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.tagrow::-webkit-scrollbar{display:none}
+.tchip{flex:none;border:1px solid var(--line);background:var(--card2);border-radius:999px;padding:7px 12px;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.tchip b{color:var(--tx3);font-size:11.5px;margin-left:3px}
+.tchip.on{background:var(--tx);color:var(--bg);border-color:transparent}
+.tchip.on b{color:var(--bg);opacity:.7}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;cursor:pointer;white-space:nowrap;font-size:14px}
 .chip b{font-weight:600;color:var(--tx3);margin-left:4px;font-size:12px}
 .chip.on{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:var(--acctx);font-weight:600}
 .chip.on b{color:var(--acctx);opacity:.8}
-.sub{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--tx2);font-size:13px;padding:6px 0 2px}
+.sub{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;align-items:center;color:var(--tx2);font-size:13px;padding:6px 0 2px;white-space:nowrap}
+.sub::-webkit-scrollbar{display:none}.seg{flex:none}
 .seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
 .seg button{border:0;background:transparent;padding:6px 10px;border-radius:9px;cursor:pointer;color:var(--tx2);font-size:13px}
 .seg button.on{background:var(--card2);color:var(--tx)}
@@ -165,8 +185,13 @@ nav.bottom button.on{color:var(--acc);font-weight:600}
         <option value="near">📍 Απόσταση</option>
       </select>
     </div>
-    <div class="chips" id="cats"></div>
-    <div class="sub">
+  </header>
+  <main id="vHome">
+    <div id="filters">
+    <div class="fhead"><b>Τι θέλεις να φας;</b><button id="clrCats" class="hide">✕ Καθαρισμός</button></div>
+    <div class="catgrid" id="cats"></div>
+    <div id="tagwrap" class="hide"><div class="fhead"><b>Είδος</b></div><div class="tagrow" id="tags"></div></div>
+    <div class="sub" style="margin-top:12px">
       <div class="seg" id="regionSeg">
         <button data-r="Θεσσαλονίκη" class="on">Θεσσαλονίκη</button>
         <button data-r="Εκτός πόλης">Εκτός πόλης</button>
@@ -180,9 +205,8 @@ nav.bottom button.on{color:var(--acc);font-weight:600}
       </div>
       <span id="count"></span>
     </div>
-  </header>
-
-  <main id="vHome"><div id="nearbar"></div><div class="grid" id="grid"></div></main>
+    </div>
+    <div id="nearbar"></div><div class="grid" id="grid"></div></main>
   <main id="vVisits" class="hide sec"></main>
   <main id="vStats" class="hide sec"></main>
   <main id="vSettings" class="hide sec"></main>
@@ -259,8 +283,11 @@ function navGo(s,mode){
 }
 function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180;const h=Math.sin(t(c-a)/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(t(d-b)/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 
+const TAGL={burger:"🍔 Burger",pizza:"🍕 Πίτσα",souvlaki:"🥙 Σουβλάκι / Γύρος",grill:"🥩 Ψητά",chicken:"🍗 Κοτόπουλο",sandwich:"🥪 Σάντουιτς","hot-dog":"🌭 Hot dog",pasta:"🍝 Ζυμαρικά",sushi:"🍣 Sushi",asian:"🥢 Ασιατικό",mexican:"🌮 Μεξικάνικο",seafood:"🦐 Θαλασσινά",meze:"🫒 Μεζέδες",bbq:"🔥 BBQ",brunch:"🍳 Brunch",coffee:"☕ Καφές",drinks:"🍸 Ποτό",crepes:"🥞 Κρέπες","ice-cream":"🍦 Παγωτό",pastry:"🍰 Γλυκά",pie:"🥧 Πίτες / Μπουγάτσα","live-music":"🎶 Ζωντανή μουσική",italian:"🇮🇹 Ιταλικό",greek:"🇬🇷 Ελληνική κουζίνα",cheap:"💶 Οικονομικό",view:"🌅 Θέα",delivery:"🛵 Delivery"};
+const CATSHORT={street:"Street Food",restaurant:"Εστιατόρια",taverna:"Ταβέρνες",sweets:"Γλυκά",cafe:"Καφέ / Brunch",bakery:"Φούρνοι",nightlife:"Nightlife",pool:"Πισίνες",fun:"Διασκέδαση",shop:"Καταστήματα"};
+const shopTags=s=>{const t=(s.tags||[]).slice();if((s.delivery||[]).length)t.push("delivery");return t};
 /* ---------- state ---------- */
-let st={cat:"all",region:U.region||"Θεσσαλονίκη",flag:"all",q:"",sort:"az",view:"vHome",me:null,gps:false,radius:0,acc:null};
+let st={cats:new Set(),tag:null,cat:"all",region:U.region||"Θεσσαλονίκη",flag:"all",q:"",sort:"az",view:"vHome",me:null,gps:false,radius:0,acc:null};
 
 /* ---------- theme ---------- */
 function applyTheme(){const t=U.theme==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):U.theme;document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="light"?"#f4f5f9":"#0f1115";const b=$("#themeBtn");if(b){b.textContent={auto:"🌓",light:"☀️",dark:"🌙"}[U.theme];b.title="Θέμα: "+({auto:"Αυτόματο",light:"Φωτεινό",dark:"Σκούρο"})[U.theme]}if(window.Android&&Android.setTheme)try{Android.setTheme(t)}catch(e){}}
@@ -270,7 +297,8 @@ $("#themeBtn").onclick=()=>{U.theme=U.theme==="auto"?"light":U.theme==="light"?"
 function filtered(){
   const q=norm(st.q);
   let L=SHOPS.filter(s=>{
-    if(st.cat!=="all"&&s.category!==st.cat)return false;
+    if(st.cats.size&&!st.cats.has(s.category))return false;
+    if(st.tag&&!shopTags(s).includes(st.tag))return false;
     if(st.region!=="all"&&s.region!==st.region&&!(st.region==="Θεσσαλονίκη"&&s.custom&&!s.region))return false;
     const n=(U.visits[s.id]||[]).length;
     if(st.flag==="visited"&&!n)return false;
@@ -290,12 +318,21 @@ function filtered(){
   return L.sort(st.gps&&st.me?S.near:(S[st.sort]||S.az));
 }
 function renderCats(){
-  const base=SHOPS.filter(s=>st.region==="all"||s.region===st.region||(s.custom&&!s.region));
+  const inReg=s=>st.region==="all"||s.region===st.region||(s.custom&&!s.region);
+  const base=SHOPS.filter(inReg);
   const cnt={};base.forEach(s=>cnt[s.category]=(cnt[s.category]||0)+1);
-  let h=`<button class="chip ${st.cat==="all"?"on":""}" data-c="all">Όλα<b>${base.length}</b></button>`;
-  CATS.forEach(c=>{if(cnt[c.id])h+=`<button class="chip ${st.cat===c.id?"on":""}" data-c="${c.id}">${c.icon} ${esc(c.name)}<b>${cnt[c.id]}</b></button>`});
+  let h=`<button class="cat ${st.cats.size?"":"on"}" data-c="all"><span class="ci">✨</span><span class="cn">Όλα</span><span class="cc">${base.length}</span></button>`;
+  CATS.forEach(c=>{if(cnt[c.id])h+=`<button class="cat ${st.cats.has(c.id)?"on":""}" data-c="${c.id}"><span class="ci">${c.icon}</span><span class="cn">${esc(CATSHORT[c.id]||c.name)}</span><span class="cc">${cnt[c.id]}</span></button>`});
   $("#cats").innerHTML=h;
-  $("#cats").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{st.cat=b.dataset.c;render()});
+  $("#cats").querySelectorAll(".cat").forEach(b=>b.onclick=()=>{const c=b.dataset.c;if(c==="all")st.cats.clear();else st.cats.has(c)?st.cats.delete(c):st.cats.add(c);st.tag=null;renderHome()});
+  $("#clrCats").classList.toggle("hide",!st.cats.size&&!st.tag);
+  // food-type chips from the current category selection
+  const pool=base.filter(s=>!st.cats.size||st.cats.has(s.category));
+  const tc={};pool.forEach(s=>shopTags(s).forEach(t=>{if(TAGL[t])tc[t]=(tc[t]||0)+1}));
+  const tags=Object.entries(tc).sort((a,b)=>b[1]-a[1]);
+  $("#tagwrap").classList.toggle("hide",tags.length<2);
+  $("#tags").innerHTML=tags.map(([t,n])=>`<button class="tchip ${st.tag===t?"on":""}" data-t="${t}">${TAGL[t]}<b>${n}</b></button>`).join("");
+  $("#tags").querySelectorAll(".tchip").forEach(b=>b.onclick=()=>{st.tag=st.tag===b.dataset.t?null:b.dataset.t;renderHome()});
 }
 function cardHTML(s){
   const c=catById[s.category]||{icon:"📍",name:""};const vs=vstats(s.id);const my=U.ratings[s.id];
@@ -320,14 +357,14 @@ function renderHome(){
     $("#radSel").onchange=e=>{st.radius=+e.target.value;renderHome()};
     if($("#goNear"))$("#goNear").onclick=()=>navGo(n,k<=2.5?"walking":"driving");
   }else nb.innerHTML="";
-  $("#grid").innerHTML=L.length?L.map(cardHTML).join(""):`<div class="empty">Δεν βρέθηκαν μαγαζιά 🤷<br><br><button class="btn pri" onclick="openEdit()">＋ Πρόσθεσε μαγαζί</button></div>`;
+  $("#grid").innerHTML=L.length?L.map(cardHTML).join(""):`<div class="empty">Δεν βρέθηκαν μαγαζιά 🤷<br><br><button class="btn" onclick="st.cats.clear();st.tag=null;st.q=\'\';$(\'#q\').value=\'\';renderHome()">Καθαρισμός φίλτρων</button> <button class="btn pri" onclick="openEdit()">＋ Πρόσθεσε μαγαζί</button></div>`;
   $("#grid").querySelectorAll(".card").forEach(e=>e.onclick=()=>openShop(e.dataset.id));
 }
 
 /* ---------- views ---------- */
 function setView(v){st.view=v;["vHome","vVisits","vStats","vSettings"].forEach(x=>$("#"+x).classList.toggle("hide",x!==v));
   document.querySelectorAll("nav.bottom button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
-  $("#hdr").querySelectorAll(".search,.chips,.sub").forEach(e=>e.classList.toggle("hide",v!=="vHome"));
+  $("#hdr").querySelectorAll(".search").forEach(e=>e.classList.toggle("hide",v!=="vHome"));
   $("#subtitle").textContent={vHome:"Τα μαγαζιά μου στη Θεσσαλονίκη",vVisits:"Ημερολόγιο επισκέψεων",vStats:"Στατιστικά",vSettings:"Ρυθμίσεις"}[v];
   render();scrollTo(0,0)}
 document.querySelectorAll("nav.bottom button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
@@ -577,9 +614,10 @@ $("#gpsBtn").onclick=()=>st.gps?stopGps():startGps();
 $("#q").oninput=e=>{st.q=e.target.value;renderHome()};
 $("#sort").onchange=e=>{st.sort=e.target.value;if(st.sort==="near"&&!st.gps)startGps();else renderHome()};
 function syncSeg(){document.querySelectorAll("#regionSeg button").forEach(b=>b.classList.toggle("on",b.dataset.r===st.region))}
-document.querySelectorAll("#regionSeg button").forEach(b=>b.onclick=()=>{st.region=b.dataset.r;st.cat="all";syncSeg();renderHome()});
+document.querySelectorAll("#regionSeg button").forEach(b=>b.onclick=()=>{st.region=b.dataset.r;syncSeg();renderHome()});
 document.querySelectorAll("#flagSeg button").forEach(b=>b.onclick=()=>{st.flag=b.dataset.f;document.querySelectorAll("#flagSeg button").forEach(x=>x.classList.toggle("on",x===b));renderHome()});
 $("#fab").onclick=()=>openEdit();
+$("#clrCats").onclick=()=>{st.cats.clear();st.tag=null;renderHome()};
 matchMedia("(prefers-color-scheme: light)").addEventListener?.("change",applyTheme);
 
 /* ---------- boot ---------- */

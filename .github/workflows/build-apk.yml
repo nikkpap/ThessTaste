@@ -33,8 +33,19 @@ jobs:
           name: ThessTaste-apk
           path: android/app/build/outputs/apk/**/*.apk
 
-      - name: Attach APK to GitHub Release (only for tags v*)
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Read app version
+        id: ver
+        run: echo "v=$(grep -oP 'versionName = "\K[^"]+' android/app/build.gradle.kts)" >> "$GITHUB_OUTPUT"
+
+      - name: Publish GitHub Release with the APK (tag v<version>, created automatically)
+        if: github.event_name != 'pull_request'
         uses: softprops/action-gh-release@v2
         with:
-          files: android/app/build/outputs/apk/release/*.apk
+          tag_name: v${{ steps.ver.outputs.v }}
+          name: ThessTaste v${{ steps.ver.outputs.v }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          files: |
+            android/app/build/outputs/apk/release/*.apk
+            web/ThessTaste_v*.html
+            database/ThessTaste_db_v*.*

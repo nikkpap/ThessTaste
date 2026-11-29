@@ -21,6 +21,24 @@ def main():
     db = json.load(open(src, encoding='utf-8'))
     keep = ['id','name','category','address','area','phone','instagram','delivery','tags','region','maps_url',
             'description','website','google_rating','google_category','lat','lng']
+    RULES = [  # (tag, keywords in google_category / description / name)
+        ('burger', ['χάμπουργκερ','burger','smash']), ('pizza', ['πιτσαρ','pizza','πίτσα']),
+        ('souvlaki', ['σουβλ','γύρο','γυράδ','πιτόγυρ']), ('grill', ['ψητοπωλ','ψησταρ','σχάρα','μπριζολ','κεμπαπ','steak']),
+        ('chicken', ['κοτόπουλ','chicken']), ('sandwich', ['σαντουιτ','σάντουιτ','sandwich']), ('hot-dog', ['λουκάνικ','hot dog']),
+        ('pasta', ['ζυμαρικ','pasta','μακαρον','noodles']), ('sushi', ['σούσι','sushi']), ('asian', ['asian','ιαπων','bao','ατμό']),
+        ('mexican', ['μεξικ','burrito','taco']), ('seafood', ['θαλασσιν','ψαρ','γαρίδ','ιχθυ']), ('meze', ['μεζε','τσιπουρ','ρακή','καφενε']),
+        ('brunch', ['brunch','pancake','ολοήμερο','πρωινό']), ('coffee', ['καφετέρ','καφέ','coffee','cafe']),
+        ('drinks', ['μπαρ','bar','κοκτέιλ','cocktail','παμπ','pub','κλαμπ','club']), ('crepes', ['κρέπ','κρεπερ']),
+        ('ice-cream', ['παγωτ']), ('pastry', ['ζαχαροπλαστ','πατισερ','γλυκ','cookie','σουφλ','croffle','μπισκότ']),
+        ('pie', ['πίτα','πίτες','μπουγάτσ','τυρόπιτ','αρτοποι','croissant']), ('italian', ['ιταλικ']),
+        ('greek', ['ελληνικό εστιατ','παραδοσιακ','χωριάτικ']), ('cheap', ['οικονομικ','από 3','καλές τιμές','€/άτομο']),
+        ('view', ['θέα','ταράτσα','rooftop','θάλασσα','παραλία']), ('live-music', ['ζωντανή μουσική','μπουζούκια','μουσικό','live'])]
+    for s in db['shops']:
+        txt = ' '.join([s.get('google_category',''), s.get('description',''), s['name']]).lower()
+        tags = set(s.get('tags', []))
+        for t, kws in RULES:
+            if any(k in txt for k in kws): tags.add(t)
+        s['tags'] = sorted(tags)
     seed = {"version": db['version'], "updated": db['updated'], "categories": db['categories'],
             "shops": [{k: s[k] for k in keep if s.get(k) not in (None, '', [])} for s in db['shops']]}
     tpl = open(os.path.join(ROOT, 'tools', 'app_template.html'), encoding='utf-8').read()

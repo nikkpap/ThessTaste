@@ -63,6 +63,10 @@
       <lat>40.6310816</lat>
       <lng>22.9510284</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6310816,22.9510284</maps_url>
+      <tags>
+        <tag>drinks</tag>
+        <tag>sandwich</tag>
+      </tags>
     </shop>
     <shop id="dakee" category="street" region="Θεσσαλονίκη">
       <name>Dakee</name>
@@ -97,6 +101,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6320395,22.9469951</maps_url>
       <tags>
         <tag>burger</tag>
+        <tag>sandwich</tag>
       </tags>
     </shop>
     <shop id="dunk-smash-burgers" category="street" region="Θεσσαλονίκη">
@@ -163,6 +168,7 @@
       <lng>22.9540611</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6042814,22.9540611</maps_url>
       <tags>
+        <tag>italian</tag>
         <tag>pasta</tag>
       </tags>
     </shop>
@@ -180,6 +186,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6320298,22.9512419</maps_url>
       <tags>
         <tag>hot-dog</tag>
+        <tag>sandwich</tag>
       </tags>
     </shop>
     <shop id="hawkers" category="street" region="Θεσσαλονίκη">
@@ -233,6 +240,7 @@
       <lng>22.9468155</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6310712,22.9468155</maps_url>
       <tags>
+        <tag>italian</tag>
         <tag>pasta</tag>
       </tags>
     </shop>
@@ -340,6 +348,7 @@
       <tags>
         <tag>brunch</tag>
         <tag>chicken</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="mangia-mi" category="street" region="Θεσσαλονίκη">
@@ -358,6 +367,7 @@
       <tags>
         <tag>pasta</tag>
         <tag>pizza</tag>
+        <tag>sandwich</tag>
       </tags>
     </shop>
     <shop id="melt-hits-different" category="street" region="Θεσσαλονίκη">
@@ -390,6 +400,9 @@
       <lat>40.6346251</lat>
       <lng>22.9483188</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6346251,22.9483188</maps_url>
+      <tags>
+        <tag>sandwich</tag>
+      </tags>
     </shop>
     <shop id="pass-the-smashed" category="street" region="Θεσσαλονίκη">
       <name>Pass the Smashed</name>
@@ -406,6 +419,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6321707,22.9532287</maps_url>
       <tags>
         <tag>burger</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="pizza-di-bono" category="street" region="Θεσσαλονίκη">
@@ -423,7 +437,9 @@
       <lng>22.9531423</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6058743,22.9531423</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>pizza</tag>
+        <tag>sandwich</tag>
       </tags>
     </shop>
     <shop id="pommes" category="street" region="Θεσσαλονίκη">
@@ -496,6 +512,8 @@
       <lng>22.94399</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.639269,22.94399</maps_url>
       <tags>
+        <tag>italian</tag>
+        <tag>live-music</tag>
         <tag>pizza</tag>
       </tags>
     </shop>
@@ -530,6 +548,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6315634,22.9513725</maps_url>
       <tags>
         <tag>asian</tag>
+        <tag>cheap</tag>
         <tag>pasta</tag>
       </tags>
     </shop>
@@ -565,6 +584,7 @@
       <lng>22.9389914</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.633725,22.9389914</maps_url>
       <tags>
+        <tag>asian</tag>
         <tag>burger</tag>
       </tags>
     </shop>
@@ -580,6 +600,13 @@
       <lat>40.640062</lat>
       <lng>22.9365495</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.640062,22.9365495</maps_url>
+      <tags>
+        <tag>cheap</tag>
+        <tag>drinks</tag>
+        <tag>grill</tag>
+        <tag>sandwich</tag>
+        <tag>souvlaki</tag>
+      </tags>
     </shop>
     <shop id="viva-las-vegas" category="street" region="Θεσσαλονίκη">
       <name>Viva Las Vegas</name>
@@ -627,6 +654,10 @@
       <lat>40.6782768</lat>
       <lng>22.9243358</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6782768,22.9243358</maps_url>
+      <tags>
+        <tag>grill</tag>
+        <tag>souvlaki</tag>
+      </tags>
     </shop>
     <shop id="karvoyno" category="street" region="Θεσσαλονίκη">
       <name>Κάρβουνο</name>
@@ -642,6 +673,8 @@
       <lng>22.9483438</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6302388,22.9483438</maps_url>
       <tags>
+        <tag>drinks</tag>
+        <tag>live-music</tag>
         <tag>souvlaki</tag>
       </tags>
     </shop>
@@ -678,6 +711,8 @@
       <lng>22.9582309</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6185736,22.9582309</maps_url>
       <tags>
+        <tag>grill</tag>
+        <tag>live-music</tag>
         <tag>souvlaki</tag>
       </tags>
     </shop>
@@ -696,6 +731,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6318237,22.9465588</maps_url>
       <tags>
         <tag>burger</tag>
+        <tag>grill</tag>
       </tags>
     </shop>
     <shop id="o-chontros-kai-o-lignos" category="street" region="Θεσσαλονίκη">
@@ -713,6 +749,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6067937,22.952302</maps_url>
       <tags>
         <tag>grill</tag>
+        <tag>sandwich</tag>
         <tag>souvlaki</tag>
       </tags>
     </shop>
@@ -771,6 +808,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.634775,22.9375781</maps_url>
       <tags>
         <tag>burger</tag>
+        <tag>sandwich</tag>
       </tags>
     </shop>
     <shop id="soyvlatzidiko-toy-kyr-giorgi" category="street" region="Θεσσαλονίκη">
@@ -787,6 +825,7 @@
       <lng>22.9426761</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6376807,22.9426761</maps_url>
       <tags>
+        <tag>grill</tag>
         <tag>souvlaki</tag>
       </tags>
     </shop>
@@ -804,6 +843,7 @@
       <lng>22.9117704</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6666241,22.9117704</maps_url>
       <tags>
+        <tag>grill</tag>
         <tag>souvlaki</tag>
       </tags>
     </shop>
@@ -822,6 +862,7 @@
       <lng>22.9490048</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6469498,22.9490048</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>grill</tag>
         <tag>souvlaki</tag>
       </tags>
@@ -859,6 +900,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.627595,22.4410787</maps_url>
       <tags>
         <tag>chicken</tag>
+        <tag>drinks</tag>
+        <tag>grill</tag>
       </tags>
     </shop>
     <shop id="flampe" category="street" region="Θεσσαλονίκη">
@@ -894,6 +937,7 @@
       <tags>
         <tag>chicken</tag>
         <tag>grill</tag>
+        <tag>souvlaki</tag>
       </tags>
     </shop>
     <shop id="anama" category="restaurant" region="Θεσσαλονίκη">
@@ -910,6 +954,9 @@
       <lat>40.6730827</lat>
       <lng>22.9061433</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6730827,22.9061433</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="blevin" category="restaurant" region="Θεσσαλονίκη">
       <name>Blevin</name>
@@ -924,6 +971,10 @@
       <lat>40.6324951</lat>
       <lng>22.9445036</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6324951,22.9445036</maps_url>
+      <tags>
+        <tag>drinks</tag>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="blue-carpet-canela" category="restaurant" region="Εκτός πόλης">
       <name>Blue Carpet (Canela)</name>
@@ -938,6 +989,7 @@
       <lng>23.6010951</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=39.9936795,23.6010951</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>seafood</tag>
       </tags>
     </shop>
@@ -973,6 +1025,8 @@
       <lng>22.9784847</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.602097,22.9784847</maps_url>
       <tags>
+        <tag>cheap</tag>
+        <tag>italian</tag>
         <tag>pasta</tag>
         <tag>pizza</tag>
       </tags>
@@ -990,6 +1044,9 @@
       <lat>40.5949531</lat>
       <lng>22.9532801</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5949531,22.9532801</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="edesteon" category="restaurant" region="Θεσσαλονίκη">
       <name>Edesteon</name>
@@ -1022,6 +1079,9 @@
       <lat>40.6318715</lat>
       <lng>22.9473512</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6318715,22.9473512</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="gobo" category="restaurant" region="Θεσσαλονίκη">
       <name>Gobo</name>
@@ -1052,6 +1112,9 @@
       <lat>40.6332636</lat>
       <lng>22.9393918</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6332636,22.9393918</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="hyatt-regency-thessaloniki" category="restaurant" region="Θεσσαλονίκη">
       <name>Hyatt Regency Thessaloniki</name>
@@ -1067,6 +1130,9 @@
       <lat>40.5224616</lat>
       <lng>23.000011</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5224616,23.000011</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="iberico" category="restaurant" region="Θεσσαλονίκη">
       <name>Iberico</name>
@@ -1082,6 +1148,9 @@
       <lat>40.6447756</lat>
       <lng>22.92074</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6447756,22.92074</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="maiami-seafood" category="restaurant" region="Θεσσαλονίκη">
       <name>Maiami Seafood</name>
@@ -1097,6 +1166,10 @@
       <lat>40.5660706</lat>
       <lng>22.9584279</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5660706,22.9584279</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>seafood</tag>
+      </tags>
     </shop>
     <shop id="marea-sea-spirit" category="restaurant" region="Θεσσαλονίκη">
       <name>Marea Sea Spirit</name>
@@ -1112,6 +1185,10 @@
       <lat>40.6283465</lat>
       <lng>22.9475826</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6283465,22.9475826</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>seafood</tag>
+      </tags>
     </shop>
     <shop id="mr-lin-sushi" category="restaurant" region="Θεσσαλονίκη">
       <name>Mr Lin Sushi</name>
@@ -1128,6 +1205,7 @@
       <lng>22.9424005</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6315733,22.9424005</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>sushi</tag>
       </tags>
     </shop>
@@ -1159,7 +1237,9 @@
       <lng>22.9151223</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.656102,22.9151223</maps_url>
       <tags>
+        <tag>cheap</tag>
         <tag>grill</tag>
+        <tag>meze</tag>
       </tags>
     </shop>
     <shop id="ovylos" category="restaurant" region="Θεσσαλονίκη">
@@ -1193,6 +1273,9 @@
       <lat>40.6187064</lat>
       <lng>22.9519922</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6187064,22.9519922</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="soraya-sushi" category="restaurant" region="Θεσσαλονίκη">
       <name>Soraya Sushi</name>
@@ -1225,6 +1308,7 @@
       <lng>22.9391529</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6330906,22.9391529</maps_url>
       <tags>
+        <tag>asian</tag>
         <tag>sushi</tag>
       </tags>
     </shop>
@@ -1244,6 +1328,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6042814,22.9540611</maps_url>
       <tags>
         <tag>sushi</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="sushaki-sykies" category="restaurant" region="Θεσσαλονίκη">
@@ -1308,6 +1393,7 @@
       <lng>23.6672291</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.2158267,23.6672291</maps_url>
       <tags>
+        <tag>italian</tag>
         <tag>pasta</tag>
         <tag>pizza</tag>
       </tags>
@@ -1327,6 +1413,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6311667,22.9421229</maps_url>
       <tags>
         <tag>asian</tag>
+        <tag>coffee</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="vissente" category="restaurant" region="Εκτός πόλης">
@@ -1342,6 +1430,8 @@
       <lng>23.7145037</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=37.9475028,23.7145037</maps_url>
       <tags>
+        <tag>cheap</tag>
+        <tag>italian</tag>
         <tag>pasta</tag>
       </tags>
     </shop>
@@ -1359,6 +1449,10 @@
       <lat>40.6425779</lat>
       <lng>22.9379191</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6425779,22.9379191</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="zen-garden" category="restaurant" region="Θεσσαλονίκη">
       <name>Zen Garden</name>
@@ -1375,6 +1469,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6020363,22.9801779</maps_url>
       <tags>
         <tag>burger</tag>
+        <tag>drinks</tag>
         <tag>pasta</tag>
         <tag>sushi</tag>
       </tags>
@@ -1394,6 +1489,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5472372,23.0191016</maps_url>
       <tags>
         <tag>hot-dog</tag>
+        <tag>meze</tag>
       </tags>
     </shop>
     <shop id="olympos-naoysa" category="restaurant" region="Θεσσαλονίκη">
@@ -1410,6 +1506,9 @@
       <lat>40.6330983</lat>
       <lng>22.9386473</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6330983,22.9386473</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="giannikos" category="restaurant" region="Θεσσαλονίκη">
       <name>Γιαννίκος</name>
@@ -1489,6 +1588,9 @@
       <instagram>manitari_rst</instagram>
       <description>συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%9C%CE%B1%CE%BD%CE%B9%CF%84%CE%AC%CF%81%CE%B9%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="mia-feta-feta-bar" category="restaurant" region="Θεσσαλονίκη">
       <name>Μια Φέτα Feta Bar</name>
@@ -1497,6 +1599,10 @@
       <instagram>miafeta_fetabar</instagram>
       <description>συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%9C%CE%B9%CE%B1%20%CE%A6%CE%AD%CF%84%CE%B1%20Feta%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
+      <tags>
+        <tag>drinks</tag>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="moychampeti" category="restaurant" region="Θεσσαλονίκη">
       <name>Μουχαμπέτι</name>
@@ -1511,7 +1617,10 @@
       <lng>22.969724</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.618716,22.969724</maps_url>
       <tags>
+        <tag>cheap</tag>
         <tag>chicken</tag>
+        <tag>meze</tag>
+        <tag>pie</tag>
       </tags>
     </shop>
     <shop id="riza" category="restaurant" region="Θεσσαλονίκη">
@@ -1527,6 +1636,9 @@
       <lat>40.6592941</lat>
       <lng>22.9433367</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6592941,22.9433367</maps_url>
+      <tags>
+        <tag>cheap</tag>
+      </tags>
     </shop>
     <shop id="tis-manas-soy" category="restaurant" region="Θεσσαλονίκη">
       <name>Της Μάνας σου</name>
@@ -1592,7 +1704,10 @@
       <lng>22.9582192</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6419372,22.9582192</maps_url>
       <tags>
+        <tag>drinks</tag>
+        <tag>meze</tag>
         <tag>seafood</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="meatato" category="taverna" region="Εκτός πόλης">
@@ -1608,6 +1723,9 @@
       <lat>36.9332442</lat>
       <lng>25.601262</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=36.9332442,25.601262</maps_url>
+      <tags>
+        <tag>grill</tag>
+      </tags>
     </shop>
     <shop id="minore" category="taverna" region="Θεσσαλονίκη">
       <name>Minore</name>
@@ -1632,6 +1750,9 @@
       <city>Θεσσαλονίκη</city>
       <description>τσίπουρο, ψάρι, γαρίδες</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=Summer%20spot%20%28chefs%20Evaggelou%20%26%20Tziovaras%29%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
+      <tags>
+        <tag>seafood</tag>
+      </tags>
     </shop>
     <shop id="tandur" category="taverna" region="Θεσσαλονίκη">
       <name>Tandur</name>
@@ -1647,6 +1768,7 @@
       <lng>22.9389398</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6534976,22.9389398</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>live-music</tag>
       </tags>
     </shop>
@@ -1665,6 +1787,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6108062,22.9718253</maps_url>
       <tags>
         <tag>live-music</tag>
+        <tag>meze</tag>
       </tags>
     </shop>
     <shop id="iskios" category="taverna" region="Εκτός πόλης">
@@ -1681,6 +1804,7 @@
       <lng>23.670235</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.2131432,23.670235</maps_url>
       <tags>
+        <tag>greek</tag>
         <tag>seafood</tag>
       </tags>
     </shop>
@@ -1729,6 +1853,9 @@
       <lat>40.6334963</lat>
       <lng>22.9389895</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6334963,22.9389895</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="glykanisos" category="taverna" region="Θεσσαλονίκη">
       <name>Γλυκάνισος</name>
@@ -1744,6 +1871,11 @@
       <lat>40.5978194</lat>
       <lng>22.9849805</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5978194,22.9849805</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>pastry</tag>
+        <tag>seafood</tag>
+      </tags>
     </shop>
     <shop id="diagonios-1977" category="taverna" region="Θεσσαλονίκη">
       <name>Διαγώνιος 1977</name>
@@ -1758,6 +1890,10 @@
       <lat>40.6284123</lat>
       <lng>22.9477764</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6284123,22.9477764</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>grill</tag>
+      </tags>
     </shop>
     <shop id="drosia" category="taverna" region="Θεσσαλονίκη">
       <name>Δροσιά</name>
@@ -1773,6 +1909,7 @@
       <lng>22.9540296</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.64454,22.9540296</maps_url>
       <tags>
+        <tag>meze</tag>
         <tag>seafood</tag>
       </tags>
     </shop>
@@ -1791,6 +1928,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6675478,22.9116353</maps_url>
       <tags>
         <tag>chicken</tag>
+        <tag>meze</tag>
       </tags>
     </shop>
     <shop id="elliniki-koyzina-lazaridi" category="taverna" region="Θεσσαλονίκη">
@@ -1806,6 +1944,10 @@
       <lat>40.5715001</lat>
       <lng>22.9542148</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5715001,22.9542148</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>seafood</tag>
+      </tags>
     </shop>
     <shop id="eyxeinos" category="taverna" region="Θεσσαλονίκη">
       <name>Εύξεινος</name>
@@ -1820,6 +1962,10 @@
       <lat>40.580423</lat>
       <lng>22.945809</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.580423,22.945809</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="i-voykia" category="taverna" region="Θεσσαλονίκη">
       <name>Η Βουκιά</name>
@@ -1837,6 +1983,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.638035,22.9414751</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>greek</tag>
         <tag>live-music</tag>
       </tags>
     </shop>
@@ -1855,6 +2002,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6422649,22.9368057</maps_url>
       <tags>
         <tag>live-music</tag>
+        <tag>meze</tag>
       </tags>
     </shop>
     <shop id="koyrmpeti" category="taverna" region="Θεσσαλονίκη">
@@ -1870,6 +2018,9 @@
       <lat>40.6357975</lat>
       <lng>22.9366294</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6357975,22.9366294</maps_url>
+      <tags>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="kritamos-meze-bar" category="taverna" region="Θεσσαλονίκη">
       <name>Κρίταμος Meze Bar</name>
@@ -1884,6 +2035,10 @@
       <lat>40.6140931</lat>
       <lng>22.9747388</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6140931,22.9747388</maps_url>
+      <tags>
+        <tag>drinks</tag>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="kyra-sofi-kafemageireio" category="taverna" region="Θεσσαλονίκη">
       <name>Κυρά Σόφη Καφεμαγειρείο</name>
@@ -1898,6 +2053,9 @@
       <lat>40.6313112</lat>
       <lng>22.9487316</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6313112,22.9487316</maps_url>
+      <tags>
+        <tag>seafood</tag>
+      </tags>
     </shop>
     <shop id="ladokolla-polichnis" category="taverna" region="Θεσσαλονίκη">
       <name>Λαδόκολλα Πολίχνης</name>
@@ -1911,6 +2069,10 @@
       <lat>40.6585014</lat>
       <lng>22.9431946</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6585014,22.9431946</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>grill</tag>
+      </tags>
     </shop>
     <shop id="mantemi" category="taverna" region="Θεσσαλονίκη">
       <name>Μαντέμι</name>
@@ -1926,6 +2088,9 @@
       <lat>40.6740923</lat>
       <lng>22.9058937</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6740923,22.9058937</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="meraki" category="taverna" region="Θεσσαλονίκη">
       <name>Μεράκι</name>
@@ -1940,6 +2105,10 @@
       <lat>40.6634921</lat>
       <lng>22.9354244</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6634921,22.9354244</maps_url>
+      <tags>
+        <tag>cheap</tag>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="mikres-kyklades" category="taverna" region="Εκτός πόλης">
       <name>Μικρές Κυκλάδες</name>
@@ -1962,6 +2131,9 @@
       <lat>40.6354047</lat>
       <lng>22.949635</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6354047,22.949635</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="mpazagiazi" category="taverna" region="Θεσσαλονίκη">
       <name>Μπαζαγιαζί</name>
@@ -2010,6 +2182,8 @@
       <lng>22.9527939</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6348876,22.9527939</maps_url>
       <tags>
+        <tag>greek</tag>
+        <tag>meze</tag>
         <tag>pasta</tag>
       </tags>
     </shop>
@@ -2060,6 +2234,8 @@
       <lng>22.978893</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6144939,22.978893</maps_url>
       <tags>
+        <tag>drinks</tag>
+        <tag>meze</tag>
         <tag>seafood</tag>
       </tags>
     </shop>
@@ -2076,6 +2252,9 @@
       <lat>40.6172754</lat>
       <lng>22.9775692</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6172754,22.9775692</maps_url>
+      <tags>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="rakomelo" category="taverna" region="Θεσσαλονίκη">
       <name>Ρακόμελο</name>
@@ -2090,6 +2269,9 @@
       <lat>40.730306</lat>
       <lng>22.9168174</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.730306,22.9168174</maps_url>
+      <tags>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="tama" category="taverna" region="Εκτός πόλης">
       <name>Τάμα</name>
@@ -2104,6 +2286,9 @@
       <lat>37.6516674</lat>
       <lng>25.0515996</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=37.6516674,25.0515996</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="ta-tria-goyroynakia" category="taverna" region="Θεσσαλονίκη">
       <name>Τα Τρία Γουρουνάκια</name>
@@ -2119,6 +2304,9 @@
       <lat>40.637102</lat>
       <lng>22.939976</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.637102,22.939976</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="taverna-stoy-mparmpa-thanasi" category="taverna" region="Εκτός πόλης">
       <name>Ταβέρνα στου Μπάρμπα Θανάση</name>
@@ -2133,6 +2321,9 @@
       <lat>40.5488918</lat>
       <lng>23.166221</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5488918,23.166221</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="taverna-toy-giannikoy" category="taverna" region="Εκτός πόλης">
       <name>Ταβέρνα του Γιαννίκου</name>
@@ -2146,6 +2337,9 @@
       <lat>39.9417461</lat>
       <lng>23.6626984</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=39.9417461,23.6626984</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="tzertzeles" category="taverna" region="Θεσσαλονίκη">
       <name>Τζερτζελές</name>
@@ -2162,6 +2356,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6172915,22.97743</maps_url>
       <tags>
         <tag>grill</tag>
+        <tag>meze</tag>
         <tag>souvlaki</tag>
       </tags>
     </shop>
@@ -2178,6 +2373,9 @@
       <lat>40.677026</lat>
       <lng>22.9182088</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.677026,22.9182088</maps_url>
+      <tags>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="troyfa" category="taverna" region="Θεσσαλονίκη">
       <name>Τρούφα</name>
@@ -2192,6 +2390,10 @@
       <lat>40.6737067</lat>
       <lng>22.9155312</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6737067,22.9155312</maps_url>
+      <tags>
+        <tag>cheap</tag>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="tsaroychas" category="taverna" region="Θεσσαλονίκη">
       <name>Τσαρούχας</name>
@@ -2206,6 +2408,9 @@
       <lat>40.6386414</lat>
       <lng>22.9451327</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6386414,22.9451327</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="tsir-tsir-meze" category="taverna" region="Θεσσαλονίκη">
       <name>Τσιρ Τσιρ Μεζέ</name>
@@ -2220,6 +2425,10 @@
       <lat>40.6349761</lat>
       <lng>22.9424159</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6349761,22.9424159</maps_url>
+      <tags>
+        <tag>cheap</tag>
+        <tag>meze</tag>
+      </tags>
     </shop>
     <shop id="psaras-fisheria" category="taverna" region="Θεσσαλονίκη">
       <name>Ψαράς Fisheria</name>
@@ -2236,6 +2445,7 @@
       <lng>22.9448645</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6348814,22.9448645</maps_url>
       <tags>
+        <tag>greek</tag>
         <tag>seafood</tag>
       </tags>
     </shop>
@@ -2253,6 +2463,7 @@
       <lng>22.973124</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6123431,22.973124</maps_url>
       <tags>
+        <tag>meze</tag>
         <tag>seafood</tag>
         <tag>souvlaki</tag>
       </tags>
@@ -2302,6 +2513,7 @@
       <lng>22.9540109</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.63369,22.9540109</maps_url>
       <tags>
+        <tag>asian</tag>
         <tag>crepes</tag>
       </tags>
     </shop>
@@ -2318,6 +2530,10 @@
       <lat>40.6008135</lat>
       <lng>22.9583148</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6008135,22.9583148</maps_url>
+      <tags>
+        <tag>coffee</tag>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="minion-creperie" category="sweets" region="Θεσσαλονίκη">
       <name>Minion Creperie</name>
@@ -2347,6 +2563,10 @@
       <lat>40.6306112</lat>
       <lng>22.9512261</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6306112,22.9512261</maps_url>
+      <tags>
+        <tag>asian</tag>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="one-piece" category="sweets" region="Θεσσαλονίκη">
       <name>One Piece</name>
@@ -2379,6 +2599,9 @@
       <lat>40.6345497</lat>
       <lng>22.9389374</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6345497,22.9389374</maps_url>
+      <tags>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="sugarela" category="sweets" region="Θεσσαλονίκη">
       <name>Sugarela</name>
@@ -2394,6 +2617,9 @@
       <lat>40.6282873</lat>
       <lng>22.9491942</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6282873,22.9491942</maps_url>
+      <tags>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="the-bake-house" category="sweets" region="Θεσσαλονίκη">
       <name>The Bake House</name>
@@ -2408,6 +2634,10 @@
       <lat>40.6017646</lat>
       <lng>22.9659475</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6017646,22.9659475</maps_url>
+      <tags>
+        <tag>coffee</tag>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="krepes-toy-valanti" category="sweets" region="Θεσσαλονίκη">
       <name>Κρέπες του Βαλάντη</name>
@@ -2423,7 +2653,9 @@
       <lng>22.9600753</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5690021,22.9600753</maps_url>
       <tags>
+        <tag>brunch</tag>
         <tag>crepes</tag>
+        <tag>pastry</tag>
       </tags>
     </shop>
     <shop id="miltos-patisserie" category="sweets" region="Θεσσαλονίκη">
@@ -2440,6 +2672,10 @@
       <lat>40.6306923</lat>
       <lng>22.94601</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6306923,22.94601</maps_url>
+      <tags>
+        <tag>pastry</tag>
+        <tag>pie</tag>
+      </tags>
     </shop>
     <shop id="miltos-patisserie-kalamaria" category="sweets" region="Θεσσαλονίκη">
       <name>Μίλτος Patisserie (Καλαμαριά)</name>
@@ -2455,6 +2691,10 @@
       <lat>40.5883749</lat>
       <lng>22.9603252</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5883749,22.9603252</maps_url>
+      <tags>
+        <tag>pastry</tag>
+        <tag>pie</tag>
+      </tags>
     </shop>
     <shop id="nettos" category="sweets" region="Θεσσαλονίκη">
       <name>Νέττος</name>
@@ -2470,6 +2710,9 @@
       <lat>40.6020494</lat>
       <lng>22.9668832</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6020494,22.9668832</maps_url>
+      <tags>
+        <tag>coffee</tag>
+      </tags>
     </shop>
     <shop id="pagotara" category="sweets" region="Θεσσαλονίκη">
       <name>Παγωτάρα</name>
@@ -2501,6 +2744,9 @@
       <lat>40.6281199</lat>
       <lng>22.948335</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6281199,22.948335</maps_url>
+      <tags>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="stin-platsa" category="sweets" region="Εκτός πόλης">
       <name>Στην Πλάτσα</name>
@@ -2515,6 +2761,9 @@
       <lat>37.0712213</lat>
       <lng>25.5199147</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=37.0712213,25.5199147</maps_url>
+      <tags>
+        <tag>grill</tag>
+      </tags>
     </shop>
     <shop id="stratis-glykismatopoieio" category="sweets" region="Θεσσαλονίκη">
       <name>Στρατής Γλυκισματοποιείο</name>
@@ -2530,6 +2779,10 @@
       <lat>40.639478</lat>
       <lng>22.9395357</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.639478,22.9395357</maps_url>
+      <tags>
+        <tag>greek</tag>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="aeras" category="cafe" region="Θεσσαλονίκη">
       <name>Aeras</name>
@@ -2562,6 +2815,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6302533,22.9450639</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="aristotel" category="cafe" region="Θεσσαλονίκη">
@@ -2580,6 +2835,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6317642,22.9410169</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
       </tags>
     </shop>
     <shop id="azura-beach-bar" category="cafe" region="Εκτός πόλης">
@@ -2596,6 +2852,7 @@
       <lng>23.6931247</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6720821,23.6931247</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>pizza</tag>
       </tags>
     </shop>
@@ -2615,6 +2872,7 @@
       <tags>
         <tag>brunch</tag>
         <tag>chicken</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="bannie-pop-up" category="cafe" region="Θεσσαλονίκη">
@@ -2629,6 +2887,9 @@
       <lat>40.6393658</lat>
       <lng>22.9437819</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6393658,22.9437819</maps_url>
+      <tags>
+        <tag>coffee</tag>
+      </tags>
     </shop>
     <shop id="bel-mondo-cafe-bistro" category="cafe" region="Θεσσαλονίκη">
       <name>Bel Mondo Cafe Bistro</name>
@@ -2643,6 +2904,10 @@
       <lat>40.7306262</lat>
       <lng>22.8785626</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.7306262,22.8785626</maps_url>
+      <tags>
+        <tag>coffee</tag>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="bey-hamam-rooftop" category="cafe" region="Θεσσαλονίκη">
       <name>Bey Hamam Rooftop</name>
@@ -2658,6 +2923,7 @@
       <tags>
         <tag>chicken</tag>
         <tag>pasta</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="brunchin" category="cafe" region="Θεσσαλονίκη">
@@ -2693,6 +2959,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6324554,22.9477307</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="bunny-tail" category="cafe" region="Θεσσαλονίκη">
@@ -2744,6 +3011,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6328873,22.9519269</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
       </tags>
     </shop>
     <shop id="cayo" category="cafe" region="Θεσσαλονίκη">
@@ -2761,6 +3029,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.554466,22.978834</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="ciel" category="cafe" region="Θεσσαλονίκη">
@@ -2778,6 +3047,7 @@
       <lng>22.9499516</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6103434,22.9499516</maps_url>
       <tags>
+        <tag>asian</tag>
         <tag>brunch</tag>
       </tags>
     </shop>
@@ -2794,6 +3064,9 @@
       <lat>40.6874785</lat>
       <lng>22.9526469</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6874785,22.9526469</maps_url>
+      <tags>
+        <tag>coffee</tag>
+      </tags>
     </shop>
     <shop id="fluffy-brunch" category="cafe" region="Θεσσαλονίκη">
       <name>Fluffy Brunch</name>
@@ -2809,6 +3082,7 @@
       <lng>22.9480985</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6308563,22.9480985</maps_url>
       <tags>
+        <tag>asian</tag>
         <tag>brunch</tag>
       </tags>
     </shop>
@@ -2842,6 +3116,9 @@
       <lat>40.7792745</lat>
       <lng>21.4066218</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.7792745,21.4066218</maps_url>
+      <tags>
+        <tag>view</tag>
+      </tags>
     </shop>
     <shop id="hug-cafe" category="cafe" region="Θεσσαλονίκη">
       <name>Hug Cafe</name>
@@ -2857,6 +3134,9 @@
       <lat>40.6326257</lat>
       <lng>22.9517877</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6326257,22.9517877</maps_url>
+      <tags>
+        <tag>coffee</tag>
+      </tags>
     </shop>
     <shop id="hush-cafe" category="cafe" region="Θεσσαλονίκη">
       <name>Hush Cafe</name>
@@ -2873,6 +3153,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6327392,22.9355354</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="judah-club" category="cafe" region="Θεσσαλονίκη">
@@ -2891,6 +3173,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6375429,22.9360413</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="kaia" category="cafe" region="Θεσσαλονίκη">
@@ -2908,6 +3192,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6125967,22.9771608</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="lama-garden-of-senses" category="cafe" region="Θεσσαλονίκη">
@@ -2925,6 +3211,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6034387,22.9749793</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
       </tags>
     </shop>
     <shop id="level-after-9" category="cafe" region="Θεσσαλονίκη">
@@ -2940,6 +3227,10 @@
       <lat>40.635718</lat>
       <lng>22.9361328</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.635718,22.9361328</maps_url>
+      <tags>
+        <tag>drinks</tag>
+        <tag>view</tag>
+      </tags>
     </shop>
     <shop id="mazi-su" category="cafe" region="Θεσσαλονίκη">
       <name>Mazi Su</name>
@@ -2956,6 +3247,7 @@
       <lng>23.0116531</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5574907,23.0116531</maps_url>
       <tags>
+        <tag>coffee</tag>
         <tag>ice-cream</tag>
         <tag>pizza</tag>
       </tags>
@@ -2973,6 +3265,11 @@
       <lat>40.6411877</lat>
       <lng>22.9417155</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6411877,22.9417155</maps_url>
+      <tags>
+        <tag>brunch</tag>
+        <tag>coffee</tag>
+        <tag>pie</tag>
+      </tags>
     </shop>
     <shop id="padrino" category="cafe" region="Θεσσαλονίκη">
       <name>Padrino</name>
@@ -2990,6 +3287,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.627226,22.9477827</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>italian</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="rehab-pub" category="cafe" region="Θεσσαλονίκη">
@@ -3005,6 +3304,9 @@
       <lat>40.6383367</lat>
       <lng>22.9384448</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6383367,22.9384448</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="stin-plaz" category="cafe" region="Εκτός πόλης">
       <name>Stin Plaz</name>
@@ -3019,6 +3321,9 @@
       <lat>37.1821298</lat>
       <lng>25.5513993</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=37.1821298,25.5513993</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="svolos-coffeespace" category="cafe" region="Θεσσαλονίκη">
       <name>Svolos Coffeespace</name>
@@ -3033,6 +3338,9 @@
       <lat>40.6307022</lat>
       <lng>22.9510974</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6307022,22.9510974</maps_url>
+      <tags>
+        <tag>coffee</tag>
+      </tags>
     </shop>
     <shop id="tarde" category="cafe" region="Εκτός πόλης">
       <name>Tarde</name>
@@ -3048,7 +3356,10 @@
       <lng>22.8933689</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.4084459,22.8933689</maps_url>
       <tags>
+        <tag>drinks</tag>
         <tag>pizza</tag>
+        <tag>seafood</tag>
+        <tag>view</tag>
       </tags>
     </shop>
     <shop id="tramonto-terrace" category="cafe" region="Εκτός πόλης">
@@ -3064,6 +3375,11 @@
       <lat>40.5046219</lat>
       <lng>22.9080334</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5046219,22.9080334</maps_url>
+      <tags>
+        <tag>coffee</tag>
+        <tag>seafood</tag>
+        <tag>view</tag>
+      </tags>
     </shop>
     <shop id="anasa-the-spot" category="cafe" region="Θεσσαλονίκη">
       <name>Ανάσα the spot</name>
@@ -3080,6 +3396,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6601539,22.9461928</maps_url>
       <tags>
         <tag>burger</tag>
+        <tag>drinks</tag>
       </tags>
     </shop>
     <shop id="ayli" category="cafe" region="Θεσσαλονίκη">
@@ -3095,6 +3412,10 @@
       <lat>40.6567126</lat>
       <lng>22.9399796</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6567126,22.9399796</maps_url>
+      <tags>
+        <tag>coffee</tag>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="limani" category="cafe" region="Θεσσαλονίκη">
       <name>Λιμάνι</name>
@@ -3106,6 +3427,7 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%9B%CE%B9%CE%BC%CE%AC%CE%BD%CE%B9%2C%20%CE%BC%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%AC%20%CF%83%CF%84%CE%BF%20%CE%BB%CE%B9%CE%BC%CE%AC%CE%BD%CE%B9%2C%20%CE%9B%CE%B9%CE%BC%CE%AC%CE%BD%CE%B9%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
         <tag>pasta</tag>
         <tag>pizza</tag>
       </tags>
@@ -3126,6 +3448,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=41.0001707,22.8733108</maps_url>
       <tags>
         <tag>brunch</tag>
+        <tag>coffee</tag>
+        <tag>drinks</tag>
         <tag>sushi</tag>
       </tags>
     </shop>
@@ -3136,6 +3460,9 @@
       <instagram>mazi_bar.skg</instagram>
       <description>bar/club από τις 21:00</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%9C%CE%B1%CE%B6%CE%AF%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="plateia-theatroy" category="cafe" region="Θεσσαλονίκη">
       <name>Πλατεία Θεάτρου</name>
@@ -3164,6 +3491,8 @@
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6316551,22.9479841</maps_url>
       <tags>
         <tag>ice-cream</tag>
+        <tag>pastry</tag>
+        <tag>pie</tag>
       </tags>
     </shop>
     <shop id="to-zymari" category="bakery" region="Θεσσαλονίκη">
@@ -3179,6 +3508,9 @@
       <lat>40.6323868</lat>
       <lng>22.950582</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6323868,22.950582</maps_url>
+      <tags>
+        <tag>pie</tag>
+      </tags>
     </shop>
     <shop id="amar" category="nightlife" region="Θεσσαλονίκη">
       <name>Amar</name>
@@ -3194,6 +3526,9 @@
       <lat>40.6429031</lat>
       <lng>22.911351</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6429031,22.911351</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="the-red-line" category="nightlife" region="Εκτός πόλης">
       <name>The Red Line</name>
@@ -3202,6 +3537,9 @@
       <instagram>theredline.ath</instagram>
       <description>κόκκινο design bar, cocktails</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=The%20Red%20Line%2C%20%CE%91%CE%B8%CE%AE%CE%BD%CE%B1</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="elmar-pool-bar-hotel-perinthos" category="pool" region="Εκτός πόλης">
       <name>Elmar Pool Bar (Hotel Πέρινθος)</name>
@@ -3217,6 +3555,9 @@
       <lat>40.7072485</lat>
       <lng>22.7978296</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.7072485,22.7978296</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="heaven-hotel-pool" category="pool" region="Εκτός πόλης">
       <name>Heaven Hotel Pool</name>
@@ -3247,6 +3588,10 @@
       <lat>40.6428291</lat>
       <lng>22.9111793</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6428291,22.9111793</maps_url>
+      <tags>
+        <tag>brunch</tag>
+        <tag>view</tag>
+      </tags>
     </shop>
     <shop id="ocean-club" category="pool" region="Θεσσαλονίκη">
       <name>Ocean Club</name>
@@ -3260,6 +3605,9 @@
       <lat>40.6555221</lat>
       <lng>22.9434533</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6555221,22.9434533</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="cine-pylaia" category="fun" region="Θεσσαλονίκη">
       <name>Cine Πυλαία</name>
@@ -3295,6 +3643,9 @@
       <city>Θεσσαλονίκη</city>
       <description>ιαματικά λουτρά, παραδοσιακό φαγητό</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%9B%CE%BF%CF%85%CF%84%CF%81%CE%AC%20%CE%A0%CF%8C%CE%B6%CE%B1%CF%81%2C%20%CE%9B%CE%BF%CF%85%CF%84%CF%81%CE%AC%20%CE%A0%CF%8C%CE%B6%CE%B1%CF%81</maps_url>
+      <tags>
+        <tag>greek</tag>
+      </tags>
     </shop>
     <shop id="paramythochora-pozar" category="fun" region="Εκτός πόλης">
       <name>Παραμυθοχώρα Pozar</name>
@@ -3319,6 +3670,9 @@
       <instagram>barillagr</instagram>
       <description>pesto, event έως 13/9</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=Barilla%20Basil%20Bar%20%28%CE%94%CE%95%CE%98%29%2C%20%CE%94%CE%95%CE%98%2C%20%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
+      <tags>
+        <tag>drinks</tag>
+      </tags>
     </shop>
     <shop id="bovillage-greece" category="shop" region="Θεσσαλονίκη">
       <name>Bovillage Greece</name>
@@ -3372,6 +3726,9 @@
       <instagram>mcvitiesgr</instagram>
       <description>μπισκότα digestive, σοκολάτα</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=McVitie%27s%20%28%CF%80%CF%81%CE%BF%CF%8A%CF%8C%CE%BD%29%2C%20-</maps_url>
+      <tags>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="mix-markt" category="shop" region="Θεσσαλονίκη">
       <name>Mix Markt</name>
@@ -3416,6 +3773,9 @@
       <lat>40.6020143</lat>
       <lng>22.9632188</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6020143,22.9632188</maps_url>
+      <tags>
+        <tag>pastry</tag>
+      </tags>
     </shop>
     <shop id="tolis-froyta" category="shop" region="Online / Προϊόν">
       <name>Τόλης (φρούτα)</name>
