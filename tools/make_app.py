@@ -8,7 +8,7 @@ import json, os, glob, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from export_db import export
-APP_VERSION = "1.0.3"
+APP_VERSION = "1.0.4"
 
 def latest_db():
     files = glob.glob(os.path.join(ROOT, 'database', 'ThessTaste_db_v*.json'))
@@ -60,7 +60,7 @@ def main():
     db = json.load(open(src, encoding='utf-8'))
     cats = {c['id']: c['name'] for c in db['categories']}
     keep = ['id','name','category','address','area','phone','instagram','delivery','tags','region','maps_url',
-            'description','website','google_rating','google_category','lat','lng','media']
+            'description','website','google_rating','google_category','lat','lng','media','photo_url']
     RULES = [  # (tag, keywords in google_category / description / name)
         ('burger', ['χάμπουργκερ','burger','smash']), ('pizza', ['πιτσαρ','pizza','πίτσα']),
         ('souvlaki', ['σουβλ','γύρο','γυράδ','πιτόγυρ']), ('grill', ['ψητοπωλ','ψησταρ','σχάρα','μπριζολ','κεμπαπ','steak']),
@@ -73,7 +73,13 @@ def main():
         ('pie', ['πίτα','πίτες','μπουγάτσ','τυρόπιτ','αρτοποι','croissant']), ('italian', ['ιταλικ']),
         ('greek', ['ελληνικό εστιατ','παραδοσιακ','χωριάτικ']), ('cheap', ['οικονομικ','από 3','καλές τιμές','€/άτομο']),
         ('view', ['θέα','ταράτσα','rooftop','θάλασσα','παραλία']), ('live-music', ['ζωντανή μουσική','μπουζούκια','μουσικό','live'])]
+    PH = {}  # cover photos from each shop's own official website (tools/photos.tsv: id<TAB>url)
+    pf = os.path.join(ROOT, 'tools', 'photos.tsv')
+    if os.path.exists(pf):
+        for ln in open(pf, encoding='utf-8'):
+            if '\t' in ln: k, u = ln.rstrip('\n').split('\t', 1); PH[k] = u.strip()
     for s in db['shops']:
+        if PH.get(s['id']): s['photo_url'] = PH[s['id']]
         txt = ' '.join([s.get('google_category',''), s.get('description',''), s['name']]).lower()
         tags = set(s.get('tags', []))
         for t, kws in RULES:

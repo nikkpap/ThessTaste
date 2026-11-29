@@ -108,6 +108,8 @@ nav.bottom button.on{color:var(--acc);font-weight:600}
 @media(min-width:760px){.ov{align-items:center}.sheet{border-radius:24px;max-height:90vh}}
 @keyframes up{from{transform:translateY(40px);opacity:.5}}
 .hero{height:210px;position:relative;display:grid;place-items:center;font-size:84px;background-size:cover;background-position:center}
+.cov{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pcred{position:absolute;left:10px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.5);padding:2px 8px;border-radius:8px;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hero .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;font-size:18px;cursor:pointer}
 .hero .nav2{position:absolute;bottom:10px;right:12px;display:flex;gap:6px}
 .hero .nav2 button{border:0;background:rgba(0,0,0,.5);color:#fff;border-radius:10px;padding:5px 10px;cursor:pointer}
@@ -234,9 +236,10 @@ const SEED=/*__SEED__*/null;
 
 /* ---------- storage ---------- */
 const LS="thesstaste_v1";
-const DEF={custom:[],edits:{},hidden:[],ratings:{},visits:{},fav:[],theme:"auto",region:"Θεσσαλονίκη"};
+const DEF={custom:[],edits:{},hidden:[],ratings:{},visits:{},fav:[],theme:"auto",region:"Θεσσαλονίκη",gkey:"",gph:{}};
 let U;
 try{U=Object.assign({},DEF,JSON.parse(localStorage.getItem(LS)||"{}"))}catch(e){U=Object.assign({},DEF)}
+U.gph=Object.assign({},U.gph||{});
 function save(){try{localStorage.setItem(LS,JSON.stringify(U))}catch(e){toast("⚠️ Δεν αποθηκεύτηκε: "+e.message)}}
 
 /* photos in IndexedDB */
@@ -338,9 +341,8 @@ function renderCats(){
 }
 function cardHTML(s){
   const c=catById[s.category]||{icon:"📍",name:""};const vs=vstats(s.id);const my=U.ratings[s.id];
-  const ph=photoCache[s.id]?.[0];
   return `<div class="card" data-id="${esc(s.id)}">
-   <div class="thumb" style="background:${ph?`url(${ph}) center/cover`:bgFor(s)}">${ph?"":c.icon}
+   <div class="thumb" style="background:${bgFor(s)}">${c.icon}${covImg(s)}
      <span class="badge">${c.icon} ${esc(c.name.split(" ")[0])}</span>${U.fav.includes(s.id)?'<span class="fav">❤️</span>':""}${(k=>k===null?"":`<span class="dist">📍 ${fmtDist(k)} · ${etaTxt(k)}</span>`)(shopKm(s))}</div>
    <div class="cbody"><h3>${esc(s.name)}</h3>
      <div class="meta">${esc(s.area||"")}${s.google_rating?`<span class="dot">•</span><span class="gstar">G ★ ${esc(String(s.google_rating).split(" ")[0])}</span>`:""}</div>
@@ -360,7 +362,7 @@ function renderHome(){
     if($("#goNear"))$("#goNear").onclick=()=>navGo(n,k<=2.5?"walking":"driving");
   }else nb.innerHTML="";
   $("#grid").innerHTML=L.length?L.map(cardHTML).join(""):`<div class="empty">Δεν βρέθηκαν μαγαζιά 🤷<br><br><button class="btn" onclick="st.cats.clear();st.tag=null;st.q=\'\';$(\'#q\').value=\'\';renderHome()">Καθαρισμός φίλτρων</button> <button class="btn pri" onclick="openEdit()">＋ Πρόσθεσε μαγαζί</button></div>`;
-  $("#grid").querySelectorAll(".card").forEach(e=>e.onclick=()=>openShop(e.dataset.id));
+  $("#grid").querySelectorAll(".card").forEach(e=>{e.onclick=()=>openShop(e.dataset.id);if(U.gkey&&gObs)gObs.observe(e)});
 }
 
 /* ---------- views ---------- */
@@ -414,6 +416,17 @@ function renderSettings(){
     <div class="form"><label>Θέμα<select id="selTheme"><option value="auto">🌓 Αυτόματο (όπως η συσκευή)</option><option value="light">☀️ Φωτεινό</option><option value="dark">🌙 Σκούρο</option></select></label>
     <label>Προεπιλεγμένη περιοχή<select id="selRegion"><option>Θεσσαλονίκη</option><option>Εκτός πόλης</option><option value="all">Όλα</option></select></label></div>
   </div>
+  <div class="box"><h4>📸 Φωτογραφίες μαγαζιών (Google)</h4>
+    <p class="mini">Από μόνη της η εφαρμογή δείχνει: τις δικές σου φωτό → φωτό από το επίσημο site του μαγαζιού → εικονίδιο. Για φωτογραφία σε <b>όλα</b> τα μαγαζιά βάλε ένα δωρεάν κλειδί Google (μία φορά):</p>
+    <ol class="mini" style="margin:6px 0 10px 18px;line-height:1.6">
+      <li>Άνοιξε <a href="https://console.cloud.google.com/apis/library/places.googleapis.com" target="_blank" rel="noopener">Google Cloud → Places API (New)</a> και πάτα <b>Enable</b> (θα ζητήσει λογαριασμό χρέωσης· η χρήση της εφαρμογής μένει μέσα στο δωρεάν μηνιαίο όριο).</li>
+      <li>Πήγαινε <a href="https://console.cloud.google.com/apis/credentials" target="_blank" rel="noopener">Credentials</a> → <b>Create credentials → API key</b>.</li>
+      <li>Στο κλειδί: <b>API restrictions → Restrict key → Places API (New)</b> → Save.</li>
+      <li>Αντέγραψε το κλειδί εδώ και πάτα <b>Αποθήκευση & έλεγχος</b>. Κάθε φωτό κατεβαίνει μία φορά και μένει αποθηκευμένη.</li></ol>
+    <div class="form"><label>Google API key<input id="gKey" value="${esc(U.gkey||"")}" placeholder="AIza…" autocomplete="off" spellcheck="false"></label></div>
+    <div class="two" style="margin-top:8px"><button class="btn pri" onclick="testGKey()">💾 Αποθήκευση & έλεγχος</button><button class="btn" onclick="U.gph={};gTried.clear();save();refresh();toast('Οι φωτογραφίες Google θα ξαναφορτωθούν')">🔄 Ανανέωση φωτό</button></div>
+    <p class="mini">Φωτό Google: <b>${Object.values(U.gph).filter(g=>g.u).length}</b> · από επίσημα sites: <b>${SEED.shops.filter(s=>s.photo_url).length}</b></p>
+  </div>
   <div class="box"><h4>Backup & Επαναφορά</h4>
     <p class="mini">Σώζει βαθμολογίες, επισκέψεις, αγαπημένα, δικά σου μαγαζιά, αλλαγές και φωτογραφίες σε ένα αρχείο .json.</p>
     <div class="two"><button class="btn pri" onclick="exportData()">⬇️ Export backup</button><button class="btn" onclick="$('#fileImport').click()">⬆️ Import backup</button></div>
@@ -445,9 +458,11 @@ function drawShop(){
   const s=byId(curId);if(!s)return closeSheet();
   const c=catById[s.category]||{icon:"📍",name:"—"};const vs=vstats(s.id);const my=U.ratings[s.id]||0;const ph=photoCache[s.id]||[];
   const deliv=(s.delivery||[]).map(d=>({efood:["🛵 efood","https://www.e-food.gr/search?q="],wolt:["🛵 Wolt","https://wolt.com/el/grc/thessaloniki/search?q="],box:["🛵 Box","https://box.gr/search?q="]})[d]).filter(Boolean);
-  const hero=ph.length?`background:url(${ph[phIdx%ph.length]}) center/cover`:`background:${bgFor(s)}`;
+  const hero=`background:${bgFor(s)}`;const gp=U.gph[s.id];
+  const heroImg=ph.length?`<img class="cov" src="${ph[phIdx%ph.length]}" alt="">`:covImg(s);
+  const credit=ph.length?"":(s.photo_url?`📷 ${esc((s.website||"").replace(/^https?:\/\/(www\.)?/,"").split("/")[0])}`:(gp&&gp.u?`📷 ${esc(gp.a||"Google")}`:""));
   openSheet(`
-  <div class="hero" style="${hero}">${ph.length?"":c.icon}<button class="x" onclick="closeSheet()">✕</button>
+  <div class="hero" style="${hero}">${c.icon}${heroImg}${heroImg&&credit?`<span class="pcred">${credit}</span>`:""}<button class="x" onclick="closeSheet()">✕</button>
    ${ph.length>1?`<div class="nav2"><button onclick="phIdx=(phIdx+${ph.length-1})%${ph.length};drawShop()">‹</button><button>${phIdx%ph.length+1}/${ph.length}</button><button onclick="phIdx=(phIdx+1)%${ph.length};drawShop()">›</button></div>`:""}</div>
   <div class="pad">
    <div class="meta">${c.icon} ${esc(c.name)}${s.google_category?` <span class="dot">•</span> ${esc(s.google_category)}`:""}</div>
@@ -542,6 +557,29 @@ function openVisit(vid){
 function delVisit(vid){if(!confirm("Διαγραφή επίσκεψης;"))return;U.visits[curId]=(U.visits[curId]||[]).filter(x=>x.id!==vid);if(!U.visits[curId].length)delete U.visits[curId];save();drawShop()}
 
 /* ---------- photos ---------- */
+/* cover: 1) δική μου φωτό 2) φωτό από το επίσημο site 3) Google Places (αν έχει μπει κλειδί) 4) εικονίδιο */
+function coverUrl(s){const own=photoCache[s.id]?.[0];if(own)return own;if(s.photo_url)return s.photo_url;const g=U.gph[s.id];return g&&g.u?g.u:null}
+function covImg(s){const u=coverUrl(s);return u?`<img class="cov" src="${esc(u)}" loading="lazy" alt="" referrerpolicy="no-referrer" onerror="covErr(this,'${esc(s.id)}')">`:""}
+function covErr(img,id){const p=img.parentNode;img.remove();if(p)p.querySelectorAll(".pcred").forEach(x=>x.remove());const g=U.gph[id];if(g&&g.u&&img.src===g.u){delete U.gph[id];save()}}
+const gQ=[],gTried=new Set();let gRun=0,gLastErr="";
+const gObs="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){gObs.unobserve(e.target);const s=byId(e.target.dataset.id);if(s)gWant(s)}}),{rootMargin:"300px"}):null;
+function gWant(s){if(!U.gkey||photoCache[s.id]?.[0]||s.photo_url||U.gph[s.id]||gTried.has(s.id))return;gTried.add(s.id);gQ.push(s);gPump()}
+function gPump(){while(gRun<2&&gQ.length){const s=gQ.shift();gRun++;gFetch(s).finally(()=>{gRun--;gPump()})}}
+async function gFetch(s){
+  try{const body={textQuery:[s.name,s.address,s.area||"Θεσσαλονίκη"].filter(Boolean).join(", "),maxResultCount:1,languageCode:"el"};
+    if(s.lat&&s.lng)body.locationBias={circle:{center:{latitude:+s.lat,longitude:+s.lng},radius:300}};
+    const r=await fetch("https://places.googleapis.com/v1/places:searchText",{method:"POST",headers:{"Content-Type":"application/json","X-Goog-Api-Key":U.gkey,"X-Goog-FieldMask":"places.photos"},body:JSON.stringify(body)});
+    if(!r.ok){gLastErr=r.status+"";gTried.delete(s.id);if(r.status===400||r.status===403){gQ.length=0}return}
+    const p=(await r.json()).places?.[0]?.photos?.[0];
+    if(!p){U.gph[s.id]={u:null};save();return}
+    const m=await fetch(`https://places.googleapis.com/v1/${p.name}/media?maxWidthPx=640&skipHttpRedirect=true&key=${encodeURIComponent(U.gkey)}`);
+    if(!m.ok)return;const mu=(await m.json()).photoUri;if(!mu)return;
+    U.gph[s.id]={u:mu,a:(p.authorAttributions||[]).map(a=>a.displayName).filter(Boolean).join(", ")};save();
+    document.querySelectorAll(`.card[data-id="${CSS.escape(s.id)}"] .thumb`).forEach(t=>{if(!t.querySelector(".cov"))t.insertAdjacentHTML("beforeend",covImg(s))});
+  }catch(e){gLastErr=String(e.message||e);gTried.delete(s.id)}}
+async function testGKey(){const k=$("#gKey").value.trim();U.gkey=k;save();if(!k){toast("Το κλειδί αφαιρέθηκε");return}
+  toast("Έλεγχος κλειδιού…");try{const r=await fetch("https://places.googleapis.com/v1/places:searchText",{method:"POST",headers:{"Content-Type":"application/json","X-Goog-Api-Key":k,"X-Goog-FieldMask":"places.displayName"},body:JSON.stringify({textQuery:"Λευκός Πύργος Θεσσαλονίκη",maxResultCount:1})});
+  if(r.ok){gTried.clear();toast("✅ Το κλειδί δουλεύει — φορτώνω φωτογραφίες");refresh()}else{const j=await r.json().catch(()=>({}));toast("❌ "+(j.error?.message||("Σφάλμα "+r.status)).slice(0,140))}}catch(e){toast("❌ Χωρίς σύνδεση ή μπλοκαρισμένο: "+e.message)}}
 function resizeImg(file,max=1280){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{let w=im.width,h=im.height;const k=Math.min(1,max/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(im,0,0,w,h);res(c.toDataURL("image/jpeg",.82))};im.onerror=()=>res(null);im.src=r.result};r.onerror=()=>res(null);r.readAsDataURL(file)})}
 $("#filePhoto").onchange=async e=>{const fs=[...e.target.files];e.target.value="";if(!fs.length||!curId)return;toast("Επεξεργασία φωτογραφιών…");
   const arr=photoCache[curId]||[];for(const f of fs){const d=await resizeImg(f);if(d)arr.push(d)}photoCache[curId]=arr;await idbSet(curId,arr);phIdx=arr.length-1;drawShop();toast("📷 Προστέθηκε")};
@@ -597,11 +635,11 @@ async function exportData(){
 }
 $("#fileImport").onchange=e=>{const f=e.target.files[0];e.target.value="";if(!f)return;const r=new FileReader();r.onload=async()=>{try{const j=JSON.parse(r.result);if(!j.user)throw new Error("Μη έγκυρο αρχείο");
   if(!confirm("Επαναφορά backup; Τα τρέχοντα δεδομένα θα αντικατασταθούν."))return;
-  U=Object.assign({},DEF,j.user);save();for(const k in photoCache)delete photoCache[k];
+  U=Object.assign({},DEF,j.user);U.gph=Object.assign({},U.gph||{});save();for(const k in photoCache)delete photoCache[k];
   if(j.photos)for(const [k,v] of Object.entries(j.photos)){await idbSet(k,v);photoCache[k]=v}
   applyTheme();st.region=U.region||"Θεσσαλονίκη";syncSeg();refresh();toast("✔ Έγινε επαναφορά")}catch(err){toast("⚠️ "+err.message)}};r.readAsText(f)};
 async function resetAll(){if(!confirm("Θα σβηστούν ΟΛΑ τα δικά σου δεδομένα (βαθμολογίες, επισκέψεις, μαγαζιά, φωτογραφίες). Σίγουρα;"))return;if(!confirm("Τελευταία ευκαιρία — να γίνει διαγραφή;"))return;
-  U=Object.assign({},DEF);save();if(idb){const t=idb.transaction("p","readwrite");t.objectStore("p").clear()}for(const k in photoCache)delete photoCache[k];applyTheme();refresh();toast("Διαγράφηκαν")}
+  U=Object.assign({},DEF);U.gph={};save();if(idb){const t=idb.transaction("p","readwrite");t.objectStore("p").clear()}for(const k in photoCache)delete photoCache[k];applyTheme();refresh();toast("Διαγράφηκαν")}
 
 /* ---------- GPS ---------- */
 let gpsWatch=null,lastDraw=null;

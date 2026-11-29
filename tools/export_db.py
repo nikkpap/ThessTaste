@@ -13,7 +13,7 @@ def export(db,outdir,ver):
     CREATE TABLE categories(id TEXT PRIMARY KEY,name TEXT NOT NULL,icon TEXT);
     CREATE TABLE shops(id TEXT PRIMARY KEY,name TEXT NOT NULL,category_id TEXT REFERENCES categories(id),
       region TEXT,area TEXT,address TEXT,city TEXT,phone TEXT,instagram TEXT,website TEXT,description TEXT,
-      google_rating REAL,google_reviews INTEGER,google_category TEXT,lat REAL,lng REAL,maps_url TEXT,verified INTEGER);
+      google_rating REAL,google_reviews INTEGER,google_category TEXT,lat REAL,lng REAL,maps_url TEXT,verified INTEGER,photo_url TEXT);
     CREATE TABLE shop_tags(shop_id TEXT REFERENCES shops(id),tag TEXT,PRIMARY KEY(shop_id,tag));
     CREATE TABLE shop_delivery(shop_id TEXT REFERENCES shops(id),service TEXT,PRIMARY KEY(shop_id,service));
     CREATE INDEX ix_shops_cat ON shops(category_id); CREATE INDEX ix_shops_region ON shops(region);
@@ -31,8 +31,8 @@ def export(db,outdir,ver):
                 try: rv=int(p[1].strip('()').replace('.',''))
                 except: pass
         g=lambda k:(s.get(k) or None)
-        c.execute('INSERT INTO shops VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(s['id'],s['name'],s['category'],g('region'),g('area'),g('address'),g('city'),
-            g('phone'),g('instagram'),g('website'),g('description'),rr,rv,g('google_category'),s.get('lat'),s.get('lng'),g('maps_url'),int(bool(s.get('status',{}).get('verified')))))
+        c.execute('INSERT INTO shops VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(s['id'],s['name'],s['category'],g('region'),g('area'),g('address'),g('city'),
+            g('phone'),g('instagram'),g('website'),g('description'),rr,rv,g('google_category'),s.get('lat'),s.get('lng'),g('maps_url'),int(bool(s.get('status',{}).get('verified'))),g('photo_url')))
         c.executemany('INSERT OR IGNORE INTO shop_tags VALUES(?,?)',[(s['id'],t) for t in s.get('tags',[])])
         c.executemany('INSERT OR IGNORE INTO shop_delivery VALUES(?,?)',[(s['id'],t) for t in s.get('delivery',[])])
     c.commit();c.close()
@@ -43,7 +43,7 @@ def export(db,outdir,ver):
     ss=ET.SubElement(r,'shops',count=str(len(db['shops'])))
     for s in db['shops']:
         e=ET.SubElement(ss,'shop',id=s['id'],category=s['category'],region=s.get('region',''))
-        for k in ['name','address','area','city','phone','instagram','website','description','google_rating','google_category','lat','lng','maps_url']:
+        for k in ['name','address','area','city','phone','instagram','website','description','google_rating','google_category','lat','lng','maps_url','photo_url']:
             v=s.get(k)
             if v not in (None,''): ET.SubElement(e,k).text=str(v)
         if s.get('tags'):

@@ -84,7 +84,8 @@
    "website": "http://www.the55rule.gr/",
    "lat": 40.5826013,
    "lng": 22.9560736,
-   "note": "ναπολιτάνικη πίτσα"
+   "note": "ναπολιτάνικη πίτσα",
+   "photo_url": "https://the55rule.gr/wp-content/uploads/2024/12/the-55-rule-logo_TRANSPARENT-1-1024x1024.png"
   },
   {
    "id": "because-bagel",
@@ -116,7 +117,8 @@
    "website": "https://becausebagel.com/",
    "lat": 40.6305871,
    "lng": 22.9512672,
-   "note": "bagels τύπου Νέας Υόρκης"
+   "note": "bagels τύπου Νέας Υόρκης",
+   "photo_url": "https://becausebagel.com/wp-content/uploads/2024/03/DSC_3659-768x614.jpg"
   },
   {
    "id": "brothers-in-law-smash-pasta",
@@ -181,7 +183,8 @@
    "website": "https://burgler.gr/",
    "lat": 40.5841198,
    "lng": 22.9519791,
-   "note": "burgers"
+   "note": "burgers",
+   "photo_url": "https://burgler.gr/wp-content/uploads/2026/09/logo-_-about-_-fox-_-burgler.jpg"
   },
   {
    "id": "clubbing-navarinou",
@@ -244,7 +247,8 @@
    "website": "https://dakee.gr/",
    "lat": 40.6322168,
    "lng": 22.947352,
-   "note": "χοιρινό, ζυμαρικά"
+   "note": "χοιρινό, ζυμαρικά",
+   "photo_url": "https://dakee.gr/wp-content/uploads/2025/05/Ανάμικτα-κεφτεδάκια-με-κόκκινη-σάλτσα_XP8_6483-600x600.jpeg"
   },
   {
    "id": "django-street-food",
@@ -404,7 +408,8 @@
    "website": "https://www.finsandbuns.com/",
    "lat": 40.6323441,
    "lng": 22.9479298,
-   "note": "μπακαλιάρος & ψαρικά σε ψωμάκι · σκουμπρί & μπακαλιάρος"
+   "note": "μπακαλιάρος & ψαρικά σε ψωμάκι · σκουμπρί & μπακαλιάρος",
+   "photo_url": "https://www.finsandbuns.com/assets/brand/og-image.jpg"
   },
   {
    "id": "gangsta-pasta",
@@ -569,7 +574,8 @@
    "website": "https://hotpot.gr/",
    "lat": 40.6310712,
    "lng": 22.9468155,
-   "note": "ζυμαρικά, σαλάτες"
+   "note": "ζυμαρικά, σαλάτες",
+   "photo_url": "https://hotpot.gr/wp-content/uploads/2023/09/hot-pot-pasteria-thumb.jpg"
   },
   {
    "id": "interpizza",
@@ -697,7 +703,8 @@
    "website": "https://laserrapizzeria.gr/menu/",
    "lat": 40.6029752,
    "lng": 22.9701394,
-   "note": "πίτσα"
+   "note": "πίτσα",
+   "photo_url": "https://laserrapizzeria.gr/wp-content/uploads/2026/02/FLW_8814-scaled.jpg"
   },
   {
    "id": "lucanicum",
@@ -990,7 +997,8 @@
    "website": "https://www.pizzadibono.gr/",
    "lat": 40.6058743,
    "lng": 22.9531423,
-   "note": "μεγάλα κομμάτια πίτσας, club sandwich"
+   "note": "μεγάλα κομμάτια πίτσας, club sandwich",
+   "photo_url": "https://www.pizzadibono.gr/wp-content/uploads/2025/05/Logo.png"
   },
   {
    "id": "pommes",
@@ -1057,7 +1065,8 @@
    "website": "https://raffaelepizza.gr/",
    "lat": 40.5852935,
    "lng": 22.9545707,
-   "note": "πίτσα, πρωτεϊνικό μενού · πίτσα"
+   "note": "πίτσα, πρωτεϊνικό μενού · πίτσα",
+   "photo_url": "https://raffaelepizza.gr/wp-content/uploads/2021/09/Raffaele-May-2021-24855.jpg"
   },
   {
    "id": "rookie",
@@ -1092,7 +1101,8 @@
    "website": "https://rookieskg.gr/",
    "lat": 40.6672512,
    "lng": 22.9115472,
-   "note": "πίτσα, ζυμαρικά, burgers Black Angus"
+   "note": "πίτσα, ζυμαρικά, burgers Black Angus",
+   "photo_url": "https://rookieskg.gr/assets/rookie/from-source/685279f8bda028a7eb09b6a6_optimized.png"
   },
   {
    "id": "salento-street-food",
@@ -1441,7 +1451,8 @@
    "website": "https://athinaiko.com/",
    "lat": 40.6330065,
    "lng": 22.9435034,
-   "note": "αθηναϊκό σουβλάκι στη Θεσσαλονίκη"
+   "note": "αθηναϊκό σουβλάκι στη Θεσσαλονίκη",
+   "photo_url": "https://athinaiko.com/wp-content/uploads/sites/28/2024/09/F98E5492-4F11-465F-AABE-727B5D7F470A-576x1024.webp"
   },
   {
    "id": "alatorigani",
@@ -1469,7 +1480,8 @@
    "website": "https://alatorigani.gr/",
    "lat": 40.6001453,
    "lng": 22.954432,
-   "note": "«Αυτό θα το βρεις μόνο στο Αλατοριγανη!»"
+   "note": "«Αυτό θα το βρεις μόνο στο Αλατοριγανη!»",
+   "photo_url": "https://alatorigani.gr/wp-content/uploads/2019/11/IMG_4763_sm.jpg"
   },
   {
    "id": "dia-cheiros-aretoy-soyvlatzidiko",
@@ -1502,7 +1514,8 @@
    "website": "https://diaxeirosaretou.com/",
    "lat": 40.6782768,
    "lng": 22.9243358,
-   "note": "ποικιλία σούβλες, προβατίνα"
+   "note": "ποικιλία σούβλες, προβατίνα",
+   "photo_url": "https://diaxeirosaretou.com/wp-content/uploads/2020/12/Bacon-mushroom-inner-320x320.jpg"
   },
   {
    "id": "karvoyno",
@@ -1568,7 +1581,8 @@
    "website": "https://www.kotopoulathanasis.gr/",
    "lat": 40.6037962,
    "lng": 22.9690503,
-   "note": "κοτόπουλα, burgers"
+   "note": "κοτόπουλα, burgers",
+   "photo_url": "https://kotopoulathanasis.gr/images/kotopoulo.jpg"
   },
   {
    "id": "liga-kai-kala",
@@ -1923,7 +1937,8 @@
    "website": "http://www.takoumparia.gr/",
    "lat": 40.6469498,
    "lng": 22.9490048,
-   "note": "ψητοπωλείο, γύρος"
+   "note": "ψητοπωλείο, γύρος",
+   "photo_url": "https://takoumparia.gr/wp-content/uploads/2020/12/takoumparia-sandwitch.jpg"
   },
   {
    "id": "to-vrasto-psinetai",
@@ -2117,7 +2132,8 @@
    "website": "http://anamathessaloniki.gr/",
    "lat": 40.6730827,
    "lng": 22.9061433,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://www.anamathessaloniki.gr/wp-content/uploads/2026/10/anama-social-share-1200x630.jpg"
   },
   {
    "id": "blevin",
@@ -2468,7 +2484,8 @@
    "website": "https://ibericoskg.gr/",
    "lat": 40.6447756,
    "lng": 22.92074,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://ibericoskg.gr/wp-content/uploads/2022/10/583A1688-284-scaled-1.jpg"
   },
   {
    "id": "maiami-seafood",
@@ -2501,7 +2518,8 @@
    "website": "http://www.maiamirestaurant.gr/",
    "lat": 40.5660706,
    "lng": 22.9584279,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://www.maiamirestaurant.gr/wp-content/uploads/2022/11/food-1.jpg"
   },
   {
    "id": "marea-sea-spirit",
@@ -2534,7 +2552,8 @@
    "website": "http://www.mareaseaspirit.gr/",
    "lat": 40.6283465,
    "lng": 22.9475826,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://mareaseaspirit.gr/wp-content/themes/Marea/img/sections/sec-1-1.jpg"
   },
   {
    "id": "mr-lin-sushi",
@@ -2567,7 +2586,8 @@
    "website": "https://mr-lin.gr/",
    "lat": 40.6315733,
    "lng": 22.9424005,
-   "note": "sushi rolls, cocktails"
+   "note": "sushi rolls, cocktails",
+   "photo_url": "https://mr-lin.gr/assets/og.jpg"
   },
   {
    "id": "noema-bistronomy",
@@ -2692,7 +2712,8 @@
    "website": "https://salonikarestaurant.com/",
    "lat": 40.6187064,
    "lng": 22.9519922,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://salonikarestaurant.com/wp-content/uploads/2023/11/salonika-logo-grey-horizontal.png"
   },
   {
    "id": "soraya-sushi",
@@ -2788,7 +2809,8 @@
    "website": "http://www.sushaki.gr/",
    "lat": 40.6042814,
    "lng": 22.9540611,
-   "note": "secret sushi spot κοντά στην παραλία"
+   "note": "secret sushi spot κοντά στην παραλία",
+   "photo_url": "https://sushaki.gr/img/hero/rainbow.jpg"
   },
   {
    "id": "sushaki-sykies",
@@ -2947,7 +2969,8 @@
    "website": "https://www.tribeca.gr/",
    "lat": 40.6311667,
    "lng": 22.9421229,
-   "note": "ιαπωνικό δίπλα στη θάλασσα, ηλιοβασίλεμα"
+   "note": "ιαπωνικό δίπλα στη θάλασσα, ηλιοβασίλεμα",
+   "photo_url": "https://www.tribeca.gr/wp-content/uploads/2020/09/socialfeed.jpg"
   },
   {
    "id": "vissente",
@@ -3112,7 +3135,8 @@
    "website": "https://www.olymposnaoussa.gr/",
    "lat": 40.6330983,
    "lng": 22.9386473,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://www.olymposnaoussa.gr/media/tbdbqftz/on22-0617.jpg?anchor=center&mode=crop&width=628&height=847&format=auto&quality=30&rnd=132944031014230000"
   },
   {
    "id": "giannikos",
