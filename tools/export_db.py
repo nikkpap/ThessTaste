@@ -30,8 +30,9 @@ def export(db,outdir,ver):
             if len(p)>1:
                 try: rv=int(p[1].strip('()').replace('.',''))
                 except: pass
-        c.execute('INSERT INTO shops VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(s['id'],s['name'],s['category'],s.get('region'),s.get('area'),s.get('address'),s.get('city'),
-            s.get('phone'),s.get('instagram'),s.get('website'),s.get('description'),rr,rv,s.get('google_category'),s.get('lat'),s.get('lng'),s.get('maps_url'),int(bool(s.get('status',{}).get('verified')))))
+        g=lambda k:(s.get(k) or None)
+        c.execute('INSERT INTO shops VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(s['id'],s['name'],s['category'],g('region'),g('area'),g('address'),g('city'),
+            g('phone'),g('instagram'),g('website'),g('description'),rr,rv,g('google_category'),s.get('lat'),s.get('lng'),g('maps_url'),int(bool(s.get('status',{}).get('verified')))))
         c.executemany('INSERT OR IGNORE INTO shop_tags VALUES(?,?)',[(s['id'],t) for t in s.get('tags',[])])
         c.executemany('INSERT OR IGNORE INTO shop_delivery VALUES(?,?)',[(s['id'],t) for t in s.get('delivery',[])])
     c.commit();c.close()
