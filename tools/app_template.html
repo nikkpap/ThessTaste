@@ -28,7 +28,7 @@ h1,h2,h3,h4,b{letter-spacing:-.01em}
 button,input,select,textarea{font:inherit;color:inherit}
 a{color:inherit}
 .app{max-width:1280px;margin:0 auto;padding:0 16px calc(90px + var(--safe-b))}
-header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg) 70%,transparent);padding:14px 0 10px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10px;box-shadow:0 10px 14px -12px rgba(0,0,0,.45)}
 .brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 6px 18px rgba(255,122,69,.35)}
 .brand h1{font-size:20px;margin:0;letter-spacing:.2px}
@@ -36,10 +36,12 @@ header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg)
 .brand .sp{flex:1}
 .iconbtn{border:1px solid var(--line);background:var(--card);border-radius:12px;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;font-size:18px}
 .search{display:flex;gap:8px;flex-wrap:wrap}
-@media(max-width:599px){.search .sbox{flex:1 1 0}.search select{flex:1 1 100%;max-width:none}.search .gps{flex:none}}
+@media(max-width:599px){.search{flex-wrap:nowrap}.search .sbox{flex:1 1 auto;min-width:0}.sortw .st2{display:none}.search .gps{flex:none;padding:0 12px}.brand{margin-bottom:8px}.brand h1{font-size:19px}}
 .search .sbox{flex:1;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 12px}
 .search input{flex:1;border:0;background:transparent;outline:0;height:44px}
 .search .gpsTxt{display:none}@media(min-width:600px){.search .gpsTxt{display:inline}}
+.sortw{position:relative;flex:none;border:1px solid var(--line);background:var(--card);border-radius:14px;height:46px;display:flex;align-items:center;gap:6px;padding:0 12px;font-weight:600;white-space:nowrap}
+.sortw select{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
 .search select{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 10px;height:46px;max-width:44%}
 .catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin-top:4px}
 @media(max-width:420px){.catgrid{grid-template-columns:repeat(4,1fr);gap:6px}}
@@ -176,14 +178,14 @@ nav.bottom button.on{color:var(--acc);font-weight:600}
     <div class="search">
       <div class="sbox">🔎<input id="q" placeholder="Αναζήτηση: όνομα, περιοχή, φαγητό…" autocomplete="off"></div>
       <button class="gps" id="gpsBtn" title="Κοντά μου με GPS">📍<span class="gpsTxt"> Κοντά μου</span></button>
-      <select id="sort" title="Ταξινόμηση">
+      <label class="sortw" title="Ταξινόμηση">↕️<span class="st2" id="sortLbl">Α→Ω</span><select id="sort" aria-label="Ταξινόμηση">
         <option value="az">Α→Ω</option>
         <option value="mine">⭐ Δική μου</option>
         <option value="google">Google ⭐</option>
         <option value="visits">Πιο συχνά</option>
         <option value="recent">Πρόσφατα</option>
         <option value="near">📍 Απόσταση</option>
-      </select>
+      </select></label>
     </div>
   </header>
   <main id="vHome">
@@ -489,7 +491,7 @@ function drawShop(){
      ${s.instagram?`<a class="tchip" style="text-decoration:none" href="${esc(igUrl(s.instagram))}" target="_blank" rel="noopener">📷 Instagram του μαγαζιού</a>`:""}
      ${s.lat?`<a class="tchip" style="text-decoration:none" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name+' '+(s.address||''))}" target="_blank" rel="noopener">🖼️ Φωτογραφίες στο Google</a>`:""}</div></div>`:""}
    <div class="box"><h4>Φωτογραφίες μου</h4>
-     <div class="photos">${ph.map((p,i)=>`<div class="ph" style="background-image:url(${p})" onclick="phIdx=${i};drawShop();$('#sheet').scrollTop=0"><button onclick="event.stopPropagation();delPhoto(${i})">✕</button></div>`).join("")}<div class="addph" onclick="$('#filePhoto').click()">📷</div></div>
+     <div class="photos">${ph.map((p,i)=>`<div class="ph" style="background-image:url(${p})" onclick="phIdx=${i};drawShop();$('#sheet').scrollTop=0"><button onclick="event.stopPropagation();delPhoto(${i})">✕</button></div>`).join("")}<div class="addph" title="Φωτογραφία από κινητό/κάμερα" onclick="$('#filePhoto').click()">📷</div><div class="addph" title="Φωτογραφία από σύνδεσμο (link εικόνας)" onclick="addPhotoUrl()">🔗</div></div>
    </div>
    <div class="two" style="margin-top:14px"><button class="btn" onclick="openEdit('${esc(s.id)}')">✏️ Επεξεργασία</button>
    ${s.custom?`<button class="btn bad" onclick="delShop()">🗑️ Διαγραφή</button>`:`<button class="btn bad" onclick="hideShop()">🙈 Απόκρυψη</button>`}</div>
@@ -543,6 +545,9 @@ function delVisit(vid){if(!confirm("Διαγραφή επίσκεψης;"))retur
 function resizeImg(file,max=1280){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{let w=im.width,h=im.height;const k=Math.min(1,max/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(im,0,0,w,h);res(c.toDataURL("image/jpeg",.82))};im.onerror=()=>res(null);im.src=r.result};r.onerror=()=>res(null);r.readAsDataURL(file)})}
 $("#filePhoto").onchange=async e=>{const fs=[...e.target.files];e.target.value="";if(!fs.length||!curId)return;toast("Επεξεργασία φωτογραφιών…");
   const arr=photoCache[curId]||[];for(const f of fs){const d=await resizeImg(f);if(d)arr.push(d)}photoCache[curId]=arr;await idbSet(curId,arr);phIdx=arr.length-1;drawShop();toast("📷 Προστέθηκε")};
+async function addPhotoUrl(){if(!curId)return;let u=prompt("Επικόλλησε το link μιας φωτογραφίας (https://…jpg/png/webp).\nΘα γίνει εξώφυλλο στην κάρτα του μαγαζιού.");if(!u)return;u=u.trim();if(!/^https:\/\//i.test(u))return toast("Το link πρέπει να ξεκινά με https://");
+  toast("Έλεγχος φωτογραφίας…");const ok=await new Promise(r=>{const im=new Image();im.onload=()=>r(im.width>0);im.onerror=()=>r(false);im.src=u;setTimeout(()=>r(false),12000)});
+  if(!ok)return toast("Δεν φορτώνει ως εικόνα — δοκίμασε άλλο link");const arr=photoCache[curId]||[];arr.unshift(u);photoCache[curId]=arr;await idbSet(curId,arr);phIdx=0;drawShop();toast("🖼️ Έγινε εξώφυλλο")}
 async function delPhoto(i){if(!confirm("Διαγραφή φωτογραφίας;"))return;const arr=photoCache[curId]||[];arr.splice(i,1);await idbSet(curId,arr);phIdx=0;drawShop()}
 
 /* ---------- add / edit shop ---------- */
@@ -616,7 +621,7 @@ $("#gpsBtn").onclick=()=>st.gps?stopGps():startGps();
 
 /* ---------- controls ---------- */
 $("#q").oninput=e=>{st.q=e.target.value;renderHome()};
-$("#sort").onchange=e=>{st.sort=e.target.value;if(st.sort==="near"&&!st.gps)startGps();else renderHome()};
+$("#sort").onchange=e=>{st.sort=e.target.value;$("#sortLbl").textContent=e.target.selectedOptions[0].textContent;if(st.sort==="near"&&!st.gps)startGps();else renderHome()};
 function syncSeg(){document.querySelectorAll("#regionSeg button").forEach(b=>b.classList.toggle("on",b.dataset.r===st.region))}
 document.querySelectorAll("#regionSeg button").forEach(b=>b.onclick=()=>{st.region=b.dataset.r;syncSeg();renderHome()});
 document.querySelectorAll("#flagSeg button").forEach(b=>b.onclick=()=>{st.flag=b.dataset.f;document.querySelectorAll("#flagSeg button").forEach(x=>x.classList.toggle("on",x===b));renderHome()});

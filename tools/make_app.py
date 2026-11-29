@@ -8,7 +8,7 @@ import json, os, glob, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from export_db import export
-APP_VERSION = "1.0.2"
+APP_VERSION = "1.0.3"
 
 def latest_db():
     files = glob.glob(os.path.join(ROOT, 'database', 'ThessTaste_db_v*.json'))
