@@ -3306,10 +3306,10 @@
    "id": "mia-feta-feta-bar",
    "name": "Μια Φέτα Feta Bar",
    "category": "restaurant",
-   "address": "",
-   "area": "Θεσσαλονίκη",
+   "address": "Παύλου Μελά 14, Θεσσαλονίκη",
+   "area": "Κέντρο",
    "city": "Θεσσαλονίκη",
-   "phone": "",
+   "phone": "2310 221120",
    "instagram": "miafeta_fetabar",
    "delivery": [],
    "tags": [
@@ -3318,7 +3318,7 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B9%CE%B1%20%CE%A6%CE%AD%CF%84%CE%B1%20Feta%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Εστιατόρια στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ποτό/cocktails, ελληνική κουζίνα.",
+   "description": "Εστιατόρια στο κέντρο της Θεσσαλονίκης. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ποτό/cocktails, ελληνική κουζίνα.",
    "photos": [],
    "status": {
     "address": false,
@@ -5936,8 +5936,8 @@
    ],
    "google_rating": "4,2 (17)",
    "google_category": "Εστιατόριο",
-   "lat": 40.6351978,
-   "lng": 22.9451282,
+   "lat": 40.635743,
+   "lng": 22.945216,
    "note": "ταράτσα, ζυμαρικά, κοτόπουλο"
   },
   {
@@ -5970,7 +5970,8 @@
    "website": "https://www.brunchsin.gr/",
    "lat": 40.6314233,
    "lng": 22.9482401,
-   "note": "brunch, αυγά"
+   "note": "brunch, αυγά",
+   "photo_url": "https://brunchsin.gr/wp-content/uploads/elementor/thumbs/DSC6670-2-qls56r3qjugqlpje03lrjoal5h2ssjpasi2xplh5og.jpg"
   },
   {
    "id": "bulldogs-and-the-beast",
@@ -6166,7 +6167,8 @@
    "website": "http://www.cielbar.gr/",
    "lat": 40.6103434,
    "lng": 22.9499516,
-   "note": "brunch, bao bun, pancakes"
+   "note": "brunch, bao bun, pancakes",
+   "photo_url": "https://cielbar.gr/wp-content/uploads/2024/01/5-3-225x300.jpg"
   },
   {
    "id": "doragon-cafe",
@@ -6294,7 +6296,8 @@
    "website": "http://www.hotel-lingos.gr/",
    "lat": 40.7792745,
    "lng": 21.4066218,
-   "note": "ταράτσα rooftop με θέα στο βουνό"
+   "note": "ταράτσα rooftop με θέα στο βουνό",
+   "photo_url": "https://hotel-lingos.gr/wp-content/uploads/2015/03/index-small-2.jpg"
   },
   {
    "id": "hug-cafe",
@@ -6393,7 +6396,8 @@
    "website": "https://judahclub.com/",
    "lat": 40.6375429,
    "lng": 22.9360413,
-   "note": "brunch, pancakes (pancake μελομακάρονο)"
+   "note": "brunch, pancakes (pancake μελομακάρονο)",
+   "photo_url": "https://judahclub.com/wp-content/uploads/2025/01/HighRes-2-1.webp"
   },
   {
    "id": "kaia",
@@ -6526,7 +6530,8 @@
    "website": "https://www.mazisu.gr/",
    "lat": 40.5574907,
    "lng": 23.0116531,
-   "note": "αλυσίδα boutique cafe, πίτσα, παγωτό"
+   "note": "αλυσίδα boutique cafe, πίτσα, παγωτό",
+   "photo_url": "https://mazisu.gr/wp-content/uploads/2021/10/coffee-parallax-scroll-2.jpg"
   },
   {
    "id": "milk-street-coffee",
@@ -6627,7 +6632,8 @@
    "website": "https://www.padrino.gr/",
    "lat": 40.627226,
    "lng": 22.9477827,
-   "note": "brunch 10€ μπροστά στη θάλασσα, 7/7"
+   "note": "brunch 10€ μπροστά στη θάλασσα, 7/7",
+   "photo_url": "https://www.padrino.gr/wp-content/uploads/2019/11/padino-fbfeed.jpg"
   },
   {
    "id": "rehab-pub",
@@ -6947,7 +6953,8 @@
    "website": "https://lofosmenu.gr/",
    "lat": 41.0001707,
    "lng": 22.8733108,
-   "note": "brunch, pancakes, cocktails, sushi"
+   "note": "brunch, pancakes, cocktails, sushi",
+   "photo_url": "https://lofosmenu.gr/wp-content/uploads/2023/12/DSC_6362-1024x681.jpg"
   },
   {
    "id": "mazi-bar",
@@ -7005,7 +7012,9 @@
    "media": [
     "DdG-etHsHqS"
    ],
-   "note": "brunch 8,5€"
+   "note": "brunch 8,5€",
+   "lat": 40.6264,
+   "lng": 22.9484
   },
   {
    "id": "boogatsa",
@@ -7218,7 +7227,8 @@
    "website": "http://www.perinthoshotel.gr/",
    "lat": 40.7072485,
    "lng": 22.7978296,
-   "note": "πισίνα ξενοδοχείου"
+   "note": "πισίνα ξενοδοχείου",
+   "photo_url": "https://www.perinthoshotel.gr/sites/perinthoshotel/files/1.jpg"
   },
   {
    "id": "heaven-hotel-pool",
@@ -7248,7 +7258,8 @@
    "website": "https://www.heavenhotel.gr/",
    "lat": 40.4884141,
    "lng": 23.0321975,
-   "note": "πισίνα ξενοδοχείου"
+   "note": "πισίνα ξενοδοχείου",
+   "photo_url": "https://heavenhotel.gr/wp-content/uploads/2023/12/hvn.jpg"
   },
   {
    "id": "imperial-port-pool",
@@ -7284,7 +7295,8 @@
    "website": "https://imperialhospitality.gr/",
    "lat": 40.6428291,
    "lng": 22.9111793,
-   "note": "πισίνα, είσοδος 5€ καθημερινές · ταράτσα 9ου ορόφου · ξενοδοχείο, πρωινό, rooftop"
+   "note": "πισίνα, είσοδος 5€ καθημερινές · ταράτσα 9ου ορόφου · ξενοδοχείο, πρωινό, rooftop",
+   "photo_url": "https://imperialhospitality.gr/wp-content/uploads/2022/01/polychoros-ekdiloseon_imperial_port.jpg"
   },
   {
    "id": "ocean-club",
@@ -7373,7 +7385,8 @@
    "website": "https://agoramodiano.com/",
    "lat": 40.635179,
    "lng": 22.942023,
-   "note": "ιστορική αγορά, φαγητό & ποτό"
+   "note": "ιστορική αγορά, φαγητό & ποτό",
+   "photo_url": "https://static1.squarespace.com/static/6a9007076e42eb3541a0e4c4/t/6a903d895667516870180d39/1787837833214/Logo_Modiano.png?format=1500w"
   },
   {
    "id": "loytra-pozar",
@@ -7431,7 +7444,8 @@
    "website": "https://pozarpark.gr/",
    "lat": 40.9543213,
    "lng": 21.9356984,
-   "note": "χριστουγεννιάτικο χωριό, ανοίγει 28/11"
+   "note": "χριστουγεννιάτικο χωριό, ανοίγει 28/11",
+   "photo_url": "https://pozarpark.gr/wp-content/uploads/2026/07/Pozar-Park-Proino-Brunch-1200x900-1-1024x768.jpg"
   },
   {
    "id": "barilla-basil-bar-deth",
@@ -7458,7 +7472,9 @@
    "media": [
     "Dc_FAaxNDTN"
    ],
-   "note": "pesto, event έως 13/9"
+   "note": "pesto, event έως 13/9",
+   "lat": 40.6262,
+   "lng": 22.9531
   },
   {
    "id": "bovillage-greece",

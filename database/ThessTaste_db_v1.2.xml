@@ -1837,10 +1837,12 @@
     </shop>
     <shop id="mia-feta-feta-bar" category="restaurant" region="Θεσσαλονίκη">
       <name>Μια Φέτα Feta Bar</name>
-      <area>Θεσσαλονίκη</area>
+      <address>Παύλου Μελά 14, Θεσσαλονίκη</address>
+      <area>Κέντρο</area>
       <city>Θεσσαλονίκη</city>
+      <phone>2310 221120</phone>
       <instagram>miafeta_fetabar</instagram>
-      <description>Εστιατόρια στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ποτό/cocktails, ελληνική κουζίνα.</description>
+      <description>Εστιατόρια στο κέντρο της Θεσσαλονίκης. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ποτό/cocktails, ελληνική κουζίνα.</description>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%9C%CE%B9%CE%B1%20%CE%A6%CE%AD%CF%84%CE%B1%20Feta%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
       <tags>
         <tag>drinks</tag>
@@ -3274,8 +3276,8 @@
       <description>Εστιατόριο στο κέντρο της Θεσσαλονίκης. Ταράτσα, ζυμαρικά, κοτόπουλο. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,2 από 17 κριτικές.</description>
       <google_rating>4,2 (17)</google_rating>
       <google_category>Εστιατόριο</google_category>
-      <lat>40.6351978</lat>
-      <lng>22.9451282</lng>
+      <lat>40.635743</lat>
+      <lng>22.945216</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6351978,22.9451282</maps_url>
       <tags>
         <tag>chicken</tag>
@@ -3297,6 +3299,7 @@
       <lat>40.6314233</lat>
       <lng>22.9482401</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6314233,22.9482401</maps_url>
+      <photo_url>https://brunchsin.gr/wp-content/uploads/elementor/thumbs/DSC6670-2-qls56r3qjugqlpje03lrjoal5h2ssjpasi2xplh5og.jpg</photo_url>
       <tags>
         <tag>brunch</tag>
       </tags>
@@ -3405,6 +3408,7 @@
       <lat>40.6103434</lat>
       <lng>22.9499516</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6103434,22.9499516</maps_url>
+      <photo_url>https://cielbar.gr/wp-content/uploads/2024/01/5-3-225x300.jpg</photo_url>
       <tags>
         <tag>asian</tag>
         <tag>brunch</tag>
@@ -3477,6 +3481,7 @@
       <lat>40.7792745</lat>
       <lng>21.4066218</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.7792745,21.4066218</maps_url>
+      <photo_url>https://hotel-lingos.gr/wp-content/uploads/2015/03/index-small-2.jpg</photo_url>
       <tags>
         <tag>view</tag>
       </tags>
@@ -3532,6 +3537,7 @@
       <lat>40.6375429</lat>
       <lng>22.9360413</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6375429,22.9360413</maps_url>
+      <photo_url>https://judahclub.com/wp-content/uploads/2025/01/HighRes-2-1.webp</photo_url>
       <tags>
         <tag>brunch</tag>
         <tag>coffee</tag>
@@ -3607,6 +3613,7 @@
       <lat>40.5574907</lat>
       <lng>23.0116531</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.5574907,23.0116531</maps_url>
+      <photo_url>https://mazisu.gr/wp-content/uploads/2021/10/coffee-parallax-scroll-2.jpg</photo_url>
       <tags>
         <tag>coffee</tag>
         <tag>ice-cream</tag>
@@ -3664,6 +3671,7 @@
       <lat>40.627226</lat>
       <lng>22.9477827</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.627226,22.9477827</maps_url>
+      <photo_url>https://www.padrino.gr/wp-content/uploads/2019/11/padino-fbfeed.jpg</photo_url>
       <tags>
         <tag>brunch</tag>
         <tag>cheap</tag>
@@ -3841,6 +3849,7 @@
       <lat>41.0001707</lat>
       <lng>22.8733108</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=41.0001707,22.8733108</maps_url>
+      <photo_url>https://lofosmenu.gr/wp-content/uploads/2023/12/DSC_6362-1024x681.jpg</photo_url>
       <tags>
         <tag>brunch</tag>
         <tag>coffee</tag>
@@ -3868,6 +3877,8 @@
       <city>Θεσσαλονίκη</city>
       <instagram>plateiatheatrou</instagram>
       <description>Καφέ · Brunch · Bar στην περιοχή Λευκός Πύργος. Brunch 8, 5€. Θα βρεις: καφέ, ποτό/cocktails.</description>
+      <lat>40.6264</lat>
+      <lng>22.9484</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1%20%CE%98%CE%B5%CE%AC%CF%84%CF%81%CE%BF%CF%85%2C%20%CE%BC%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%AC%20%CF%83%CF%84%CE%BF%CE%BD%20%CE%9B%CE%B5%CF%85%CE%BA%CF%8C%20%CE%A0%CF%8D%CF%81%CE%B3%CE%BF%2C%20%CE%9B%CE%B5%CF%85%CE%BA%CF%8C%CF%82%20%CE%A0%CF%8D%CF%81%CE%B3%CE%BF%CF%82%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
       <tags>
         <tag>brunch</tag>
@@ -3982,6 +3993,7 @@
       <lat>40.7072485</lat>
       <lng>22.7978296</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.7072485,22.7978296</maps_url>
+      <photo_url>https://www.perinthoshotel.gr/sites/perinthoshotel/files/1.jpg</photo_url>
       <tags>
         <tag>drinks</tag>
       </tags>
@@ -4000,6 +4012,7 @@
       <lat>40.4884141</lat>
       <lng>23.0321975</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.4884141,23.0321975</maps_url>
+      <photo_url>https://heavenhotel.gr/wp-content/uploads/2023/12/hvn.jpg</photo_url>
     </shop>
     <shop id="imperial-port-pool" category="pool" region="Θεσσαλονίκη">
       <name>Imperial Port Pool</name>
@@ -4015,6 +4028,7 @@
       <lat>40.6428291</lat>
       <lng>22.9111793</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.6428291,22.9111793</maps_url>
+      <photo_url>https://imperialhospitality.gr/wp-content/uploads/2022/01/polychoros-ekdiloseon_imperial_port.jpg</photo_url>
       <tags>
         <tag>brunch</tag>
         <tag>view</tag>
@@ -4063,6 +4077,7 @@
       <lat>40.635179</lat>
       <lng>22.942023</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.635179,22.942023</maps_url>
+      <photo_url>https://static1.squarespace.com/static/6a9007076e42eb3541a0e4c4/t/6a903d895667516870180d39/1787837833214/Logo_Modiano.png?format=1500w</photo_url>
     </shop>
     <shop id="loytra-pozar" category="fun" region="Εκτός πόλης">
       <name>Λουτρά Πόζαρ</name>
@@ -4089,6 +4104,7 @@
       <lat>40.9543213</lat>
       <lng>21.9356984</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=40.9543213,21.9356984</maps_url>
+      <photo_url>https://pozarpark.gr/wp-content/uploads/2026/07/Pozar-Park-Proino-Brunch-1200x900-1-1024x768.jpg</photo_url>
     </shop>
     <shop id="barilla-basil-bar-deth" category="shop" region="Θεσσαλονίκη">
       <name>Barilla Basil Bar (ΔΕΘ)</name>
@@ -4097,6 +4113,8 @@
       <city>Θεσσαλονίκη</city>
       <instagram>barillagr</instagram>
       <description>Καταστήματα &amp; Προϊόντα στο κέντρο της Θεσσαλονίκης. Pesto, event έως 13/9. Θα βρεις: ποτό/cocktails.</description>
+      <lat>40.6262</lat>
+      <lng>22.9531</lng>
       <maps_url>https://www.google.com/maps/dir/?api=1&amp;destination=Barilla%20Basil%20Bar%20%28%CE%94%CE%95%CE%98%29%2C%20%CE%94%CE%95%CE%98%2C%20%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7</maps_url>
       <tags>
         <tag>drinks</tag>

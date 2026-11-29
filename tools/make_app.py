@@ -8,7 +8,7 @@ import json, os, glob, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from export_db import export
-APP_VERSION = "1.0.5"
+APP_VERSION = "1.0.6"
 
 def latest_db():
     files = glob.glob(os.path.join(ROOT, 'database', 'ThessTaste_db_v*.json'))
@@ -78,7 +78,11 @@ def main():
     if os.path.exists(pf):
         for ln in open(pf, encoding='utf-8'):
             if '\t' in ln: k, u = ln.rstrip('\n').split('\t', 1); PH[k] = u.strip()
+    FX = {}  # manual corrections found on the web (tools/fixes.json: id -> fields)
+    ff = os.path.join(ROOT, 'tools', 'fixes.json')
+    if os.path.exists(ff): FX = json.load(open(ff, encoding='utf-8'))
     for s in db['shops']:
+        s.update(FX.get(s['id'], {}))
         if PH.get(s['id']): s['photo_url'] = PH[s['id']]
         txt = ' '.join([s.get('google_category',''), s.get('description',''), s['name']]).lower()
         tags = set(s.get('tags', []))

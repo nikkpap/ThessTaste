@@ -236,10 +236,10 @@ const SEED=/*__SEED__*/null;
 
 /* ---------- storage ---------- */
 const LS="thesstaste_v1";
-const DEF={custom:[],edits:{},hidden:[],ratings:{},visits:{},fav:[],theme:"auto",region:"Θεσσαλονίκη",gkey:"",gph:{}};
+const DEF={custom:[],edits:{},hidden:[],ratings:{},visits:{},fav:[],theme:"auto",region:"Θεσσαλονίκη",gkey:"",gph:{},geo:{}};
 let U;
 try{U=Object.assign({},DEF,JSON.parse(localStorage.getItem(LS)||"{}"))}catch(e){U=Object.assign({},DEF)}
-U.gph=Object.assign({},U.gph||{});
+U.gph=Object.assign({},U.gph||{});U.geo=Object.assign({},U.geo||{});
 function save(){try{localStorage.setItem(LS,JSON.stringify(U))}catch(e){toast("⚠️ Δεν αποθηκεύτηκε: "+e.message)}}
 
 /* photos in IndexedDB */
@@ -255,7 +255,7 @@ const CATS=SEED.categories;
 const catById=Object.fromEntries(CATS.map(c=>[c.id,c]));
 function allShops(){
   const base=SEED.shops.filter(s=>!U.hidden.includes(s.id)).map(s=>Object.assign({},s,U.edits[s.id]||{}));
-  return base.concat(U.custom.map(s=>Object.assign({custom:true},s)));
+  return base.concat(U.custom.map(s=>Object.assign({custom:true},s))).map(s=>{const g=U.geo[s.id];return(!s.lat&&g&&g.lat)?Object.assign(s,{lat:g.lat,lng:g.lng,geoAuto:1}):s});
 }
 let SHOPS=allShops();
 function refresh(){SHOPS=allShops();render()}
@@ -620,7 +620,7 @@ function openEdit(id){
       instagram:$("#eIg").value.trim().replace(/^@/,"").replace(/^https?:\/\/(www\.)?instagram\.com\//,"").replace(/\/.*$/,""),website:$("#eWeb").value.trim(),description:$("#eDesc").value.trim(),
       tags:$("#eTags").value.split(",").map(x=>x.trim()).filter(Boolean),delivery:[...document.querySelectorAll(".eDel:checked")].map(x=>x.value),
       lat:isFinite(lat)?lat:null,lng:isFinite(lng)?lng:null};
-    if(id){const s0=byId(id);if(s0.custom){const i=U.custom.findIndex(x=>x.id===id);U.custom[i]=Object.assign({},U.custom[i],data)}else{U.edits[id]=Object.assign({},U.edits[id]||{},data)}save();SHOPS=allShops();drawShop();toast("✔ Ενημερώθηκε")}
+    if(id){const s0=byId(id);delete U.geo[id];if(s0.custom){const i=U.custom.findIndex(x=>x.id===id);U.custom[i]=Object.assign({},U.custom[i],data)}else{U.edits[id]=Object.assign({},U.edits[id]||{},data)}save();SHOPS=allShops();drawShop();toast("✔ Ενημερώθηκε")}
     else{const nid="u-"+Date.now().toString(36);U.custom.push(Object.assign({id:nid,created:today()},data));save();SHOPS=allShops();curId=nid;drawShop();toast("✔ Προστέθηκε")}
   };
 }
@@ -667,8 +667,22 @@ $("#fab").onclick=()=>openEdit();
 $("#clrCats").onclick=()=>{st.cats.clear();st.tag=null;renderHome()};
 matchMedia("(prefers-color-scheme: light)").addEventListener?.("change",applyTheme);
 
+/* ---------- auto συντεταγμένες από διεύθυνση (OpenStreetMap, 1 αίτημα/δευτ.) ---------- */
+async function autoGeo(){
+  const todo=SHOPS.filter(s=>!s.lat&&s.address&&s.address.length>4&&/\d/.test(s.address)&&!U.geo[s.id]&&s.region!=="Online / Προϊόν");
+  for(const s of todo){
+    try{const city=s.region==="Εκτός πόλης"?(s.area||""):[s.area&&!/Θεσσαλονίκη|Κέντρο/.test(s.area)?s.area:"","Θεσσαλονίκη"].filter(Boolean).join(", ");
+      const q=encodeURIComponent([s.address.replace(/,?\s*Θεσσαλονίκη$/,""),city].filter(Boolean).join(", "));
+      const r=await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=gr&accept-language=el&q=${q}`);
+      if(r.ok){const j=await r.json();U.geo[s.id]=j[0]?{lat:+(+j[0].lat).toFixed(6),lng:+(+j[0].lon).toFixed(6)}:{lat:null};save()}
+    }catch(e){break}
+    await new Promise(r=>setTimeout(r,1100));
+  }
+  if(todo.length){SHOPS=allShops();if(st.gps)renderHome()}
+}
+
 /* ---------- boot ---------- */
-(async()=>{applyTheme();syncSeg();render();await idbOpen();Object.assign(photoCache,await idbAll());render()})();
+(async()=>{applyTheme();syncSeg();render();await idbOpen();Object.assign(photoCache,await idbAll());render();setTimeout(autoGeo,2500)})();
 </script>
 </body>
 </html>
