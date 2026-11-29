@@ -1,5 +1,5 @@
 {
- "version": "1.1",
+ "version": "1.2",
  "updated": "2026-11-29",
  "categories": [
   {
@@ -76,12 +76,47 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfP5TyGN5R-"
+   ],
    "google_rating": "4,8 (296)",
    "google_category": "Πιτσαρία",
    "website": "http://www.the55rule.gr/",
    "lat": 40.5826013,
    "lng": 22.9560736,
    "note": "ναπολιτάνικη πίτσα"
+  },
+  {
+   "id": "because-bagel",
+   "name": "Because Bagel",
+   "category": "street",
+   "address": "Αλ. Σβώλου 41, Θεσσαλονίκη",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 601 2042",
+   "instagram": "becausebagelskg",
+   "delivery": [],
+   "tags": [
+    "brunch"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6305871,22.9512672",
+   "description": "Ολοήμερο εστιατόριο στη Θεσσαλονίκη. Bagels τύπου Νέας Υόρκης. Θα βρεις: brunch. Βαθμολογία Google ★ 4,7 από 429 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DejIiUFRNg_"
+   ],
+   "google_rating": "4,7 (429)",
+   "google_category": "Ολοήμερο εστιατόριο",
+   "website": "https://becausebagel.com/",
+   "lat": 40.6305871,
+   "lng": 22.9512672,
+   "note": "bagels τύπου Νέας Υόρκης"
   },
   {
    "id": "brothers-in-law-smash-pasta",
@@ -106,12 +141,47 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DPzIsynDRxs"
+   ],
    "google_rating": "4,4 (6.796)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "website": "http://www.brothersinlaw.gr/",
    "lat": 40.6307697,
    "lng": 22.9476669,
    "note": "smashed burgers, ζυμαρικά"
+  },
+  {
+   "id": "burgler",
+   "name": "Burgler",
+   "category": "street",
+   "address": "Μεταμορφώσεως 5, Καλαμαριά",
+   "area": "Καλαμαριά",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 400 7722",
+   "instagram": "burglergreece",
+   "delivery": [],
+   "tags": [
+    "burger"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5841198,22.9519791",
+   "description": "Εστιατόριο χάμπουργκερ στην περιοχή Καλαμαριά. Burgers. Βαθμολογία Google ★ 4,6 από 1.551 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DXjENFBjN1A"
+   ],
+   "google_rating": "4,6 (1.551)",
+   "google_category": "Εστιατόριο χάμπουργκερ",
+   "website": "https://burgler.gr/",
+   "lat": 40.5841198,
+   "lng": 22.9519791,
+   "note": "burgers"
   },
   {
    "id": "clubbing-navarinou",
@@ -136,6 +206,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DepKjiztAXP"
+   ],
    "google_rating": "4,5 (72)",
    "google_category": "Σαντουιτσάδικο",
    "lat": 40.6310816,
@@ -157,13 +230,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6322168,22.947352",
-   "description": "Street Food στην περιοχή Κέντρο. Χοιρινό, ζυμαρικά. Βαθμολογία Google ★ 4,8 από 166 κριτικές.",
+   "description": "Street Food στο κέντρο της Θεσσαλονίκης. Χοιρινό, ζυμαρικά. Βαθμολογία Google ★ 4,8 από 166 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DQucAkBDYzB"
+   ],
    "google_rating": "4,8 (166)",
    "website": "https://dakee.gr/",
    "lat": 40.6322168,
@@ -186,13 +262,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6320395,22.9469951",
-   "description": "Εστιατόριο φαστ φουντ στην περιοχή Κέντρο. Terasandwich 30εκ., burgers. Θα βρεις: σάντουιτς. Βαθμολογία Google ★ 4,6 από 1.507 κριτικές.",
+   "description": "Εστιατόριο φαστ φουντ στο κέντρο της Θεσσαλονίκης. Terasandwich 30εκ., burgers. Θα βρεις: σάντουιτς. Βαθμολογία Google ★ 4,6 από 1.507 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DT-_ke3jWw8",
+    "DfEqUQYxIel"
+   ],
    "google_rating": "4,6 (1.507)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "website": "https://djangostreetfood.gr/",
@@ -202,7 +282,7 @@
   },
   {
    "id": "dunk-smash-burgers",
-   "name": "Dunk Smash Burgers",
+   "name": "Dunk Smash Burgers (Ολυμπίου Διαμαντή)",
    "category": "street",
    "address": "Ολυμπίου Διαμαντή 55",
    "area": "Ανατολική Θεσσαλονίκη",
@@ -216,13 +296,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Dunk%20Smash%20Burgers%2C%20%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%AF%CE%BF%CF%85%20%CE%94%CE%B9%CE%B1%CE%BC%CE%B1%CE%BD%CF%84%CE%AE%2055%2C%20%CE%91%CE%BD%CE%B1%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%AE%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Street Food στην περιοχή Ανατολική Θεσσαλονίκη. Smashed burgers, μίνι μεγέθη · smashed burgers, κοτόπουλο.",
+   "description": "Street Food στην περιοχή Ανατολική Θεσσαλονίκη. Smashed burgers, μίνι μεγέθη, κοτόπουλο.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DeouS5LOJlM",
+    "DUGvVQhDViP"
+   ],
    "note": "smashed burgers, μίνι μεγέθη · smashed burgers, κοτόπουλο"
   },
   {
@@ -248,6 +332,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DN6BqAcDWKe"
+   ],
    "google_rating": "4,2 (475)",
    "google_category": "Εστιατόριο",
    "lat": 40.6140494,
@@ -277,11 +364,47 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DVbiZxQDaXI"
+   ],
    "google_rating": "4,8 (221)",
    "google_category": "Πιτσαρία",
    "lat": 40.658684,
    "lng": 22.9426096,
    "note": "πίτσα, ζυμαρικά, μεγάλο πεϊνιρλί"
+  },
+  {
+   "id": "fins-and-buns",
+   "name": "Fins and Buns",
+   "category": "street",
+   "address": "Αλ. Σβώλου 1, Θεσσαλονίκη",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 023 4229",
+   "instagram": "finsandbuns",
+   "delivery": [],
+   "tags": [
+    "seafood"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6323441,22.9479298",
+   "description": "Εστιατόριο ψαριών στη Θεσσαλονίκη. Μπακαλιάρος & ψαρικά σε ψωμάκι, σκουμπρί & μπακαλιάρος. Θα βρεις: θαλασσινά. Βαθμολογία Google ★ 4,7 από 65 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "De_is6ZxafZ",
+    "DdvmodiRQiB"
+   ],
+   "google_rating": "4,7 (65)",
+   "google_category": "Εστιατόριο ψαριών",
+   "website": "https://www.finsandbuns.com/",
+   "lat": 40.6323441,
+   "lng": 22.9479298,
+   "note": "μπακαλιάρος & ψαρικά σε ψωμάκι · σκουμπρί & μπακαλιάρος"
   },
   {
    "id": "gangsta-pasta",
@@ -299,13 +422,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6042814,22.9540611",
-   "description": "Ιταλικό εστιατόριο στην περιοχή Κέντρο. Ζυμαρικά street food. Θα βρεις: ιταλική κουζίνα. Βαθμολογία Google ★ 4,8 από 226 κριτικές.",
+   "description": "Ιταλικό εστιατόριο στο κέντρο της Θεσσαλονίκης. Ζυμαρικά street food. Θα βρεις: ιταλική κουζίνα. Βαθμολογία Google ★ 4,8 από 226 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DMyAYNMITAE"
+   ],
    "google_rating": "4,8 (226)",
    "google_category": "Ιταλικό εστιατόριο",
    "website": "https://gangsta.sushaki.gr/index.php/menu/",
@@ -336,6 +462,9 @@
     "phone": false,
     "verified": true
    },
+   "media": [
+    "DfzZbjJMDLQ"
+   ],
    "google_rating": "4,5 (825)",
    "google_category": "Εστιατόριο για φαγητό στα όρθια",
    "lat": 40.6320298,
@@ -354,17 +483,22 @@
    "delivery": [],
    "tags": [
     "bbq",
-    "burger"
+    "burger",
+    "cheap"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6335228,22.9384728",
-   "description": "Εστιατόριο χάμπουργκερ στην περιοχή Κέντρο. Καπνιστό brisket, burgers · καπνιστό brisket, spicy whisky. Θα βρεις: BBQ. Βαθμολογία Google ★ 4,8 από 360 κριτικές.",
+   "description": "Εστιατόριο χάμπουργκερ στο κέντρο της Θεσσαλονίκης. Καπνιστό brisket, burgers, spicy whisky. Θα βρεις: BBQ. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 360 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfpkBaPKGPF",
+    "Deg3Sp0uTBl"
+   ],
    "google_rating": "4,8 (360)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "website": "https://hawkers.bfwqr.com/",
@@ -383,17 +517,21 @@
    "instagram": "holybox_skg",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "cheap"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6344886,22.9528186",
-   "description": "Εστιατόριο diner στη Θεσσαλονίκη. Smashed burgers. Βαθμολογία Google ★ 4,7 από 355 κριτικές.",
+   "description": "Εστιατόριο diner στη Θεσσαλονίκη. Smashed burgers. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 355 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DO9BbHCDWE_"
+   ],
    "google_rating": "4,7 (355)",
    "google_category": "Εστιατόριο diner",
    "lat": 40.6344886,
@@ -416,19 +554,53 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6310712,22.9468155",
-   "description": "Ιταλικό εστιατόριο στην περιοχή Κέντρο. Ζυμαρικά, σαλάτες. Θα βρεις: ιταλική κουζίνα. Βαθμολογία Google ★ 4,6 από 1.087 κριτικές.",
+   "description": "Ιταλικό εστιατόριο στο κέντρο της Θεσσαλονίκης. Ζυμαρικά, σαλάτες. Θα βρεις: ιταλική κουζίνα. Βαθμολογία Google ★ 4,6 από 1.087 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DMVqCe8IgoM"
+   ],
    "google_rating": "4,6 (1.087)",
    "google_category": "Ιταλικό εστιατόριο",
    "website": "https://hotpot.gr/",
    "lat": 40.6310712,
    "lng": 22.9468155,
    "note": "ζυμαρικά, σαλάτες"
+  },
+  {
+   "id": "interpizza",
+   "name": "Interpizza",
+   "category": "street",
+   "address": "Ελ. Βενιζέλου 10, Νεάπολη",
+   "area": "Νεάπολη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 055 7123",
+   "instagram": "interpizza.skg",
+   "delivery": [],
+   "tags": [
+    "pizza"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6487061,22.9363666",
+   "description": "Πιτσαρία στην περιοχή Νεάπολη. Διάσημες κουλούρες πίτσας. Βαθμολογία Google ★ 4,4 από 245 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "Df6tOF3Rq3A"
+   ],
+   "google_rating": "4,4 (245)",
+   "google_category": "Πιτσαρία",
+   "lat": 40.6487061,
+   "lng": 22.9363666,
+   "note": "διάσημες κουλούρες πίτσας"
   },
   {
    "id": "jokerman",
@@ -445,13 +617,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6684028,22.912368",
-   "description": "Εστιατόριο χάμπουργκερ στην περιοχή Τούμπα. Burgers · burgers με brioche (και κατάστημα στην Τούμπα). Βαθμολογία Google ★ 4,0 από 1.126 κριτικές.",
+   "description": "Εστιατόριο χάμπουργκερ στην περιοχή Τούμπα. Burgers, burgers με brioche (και κατάστημα στην Τούμπα). Βαθμολογία Google ★ 4,0 από 1.126 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DUjDMNMjZoY",
+    "DPjjoXjDCh0"
+   ],
    "google_rating": "4,0 (1.126)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "lat": 40.6684028,
@@ -469,22 +645,27 @@
    "instagram": "kenediburger",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "cheap"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6278712,22.9525661",
-   "description": "Εστιατόριο χάμπουργκερ στη Θεσσαλονίκη. Smashed burgers. Βαθμολογία Google ★ 4,0 από 400 κριτικές.",
+   "description": "Εστιατόριο χάμπουργκερ στη Θεσσαλονίκη. Smashed burgers, Ακραία νόστιμο και οικονομικό. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,0 από 400 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgQCYSoOQSS",
+    "DgR-SMIRwXP"
+   ],
    "google_rating": "4,0 (400)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "lat": 40.6278712,
    "lng": 22.9525661,
-   "note": "smashed burgers"
+   "note": "smashed burgers · Ακραία νόστιμο και οικονομικό"
   },
   {
    "id": "laserra-pizza",
@@ -508,6 +689,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfVKwcUuZ8r"
+   ],
    "google_rating": "4,7 (443)",
    "google_category": "Πιτσαρία",
    "website": "https://laserrapizzeria.gr/menu/",
@@ -526,17 +710,21 @@
    "instagram": "lucanicum",
    "delivery": [],
    "tags": [
+    "cheap",
     "hot-dog"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6287712,22.9495867",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. 9 λουκάνικα, 20 sauces, κλειστά Κυριακή. Θα βρεις: hot dogs/λουκάνικα. Βαθμολογία Google ★ 4,8 από 30 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. 9 λουκάνικα, 20 sauces, κλειστά Κυριακή. Θα βρεις: hot dogs/λουκάνικα. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 30 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DffbubANQ3e"
+   ],
    "google_rating": "4,8 (30)",
    "google_category": "Εστιατόριο",
    "lat": 40.6287712,
@@ -566,6 +754,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DL5L-RQovC7"
+   ],
    "google_rating": "4,4 (676)",
    "google_category": "Εστιατόριο",
    "lat": 40.5398257,
@@ -584,18 +775,22 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "cheap",
     "chicken",
     "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6580872,22.9419751",
-   "description": "Μπαρ στην περιοχή Πολίχνη. Κοτόπουλο, street food, brunch. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,5 από 312 κριτικές.",
+   "description": "Μπαρ στην περιοχή Πολίχνη. Κοτόπουλο, street food, brunch. Θα βρεις: ποτό/cocktails. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,5 από 312 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRSe4xLDUzx"
+   ],
    "google_rating": "4,5 (312)",
    "google_category": "Μπαρ",
    "website": "https://www.facebook.com/maharaja.skg",
@@ -620,18 +815,52 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6380604,22.9430921",
-   "description": "Εστιατόριο φαστ φουντ στην περιοχή Κέντρο. Σάντουιτς, πίτσα, ζυμαρικά. Βαθμολογία Google ★ 4,9 από 669 κριτικές.",
+   "description": "Εστιατόριο φαστ φουντ στο κέντρο της Θεσσαλονίκης. Σάντουιτς, πίτσα, ζυμαρικά. Βαθμολογία Google ★ 4,9 από 669 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSImQljDQ36"
+   ],
    "google_rating": "4,9 (669)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "lat": 40.6380604,
    "lng": 22.9430921,
    "note": "σάντουιτς, πίτσα, ζυμαρικά"
+  },
+  {
+   "id": "maya-on-the-block",
+   "name": "Maya on the Block",
+   "category": "street",
+   "address": "Διογένους 24, Θεσσαλονίκη",
+   "area": "Τούμπα",
+   "city": "Θεσσαλονίκη",
+   "phone": "694 247 8883",
+   "instagram": "maya.on.the.block",
+   "delivery": [],
+   "tags": [
+    "coffee"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6157511,22.968978",
+   "description": "Καφετέρια στην περιοχή Τούμπα. Διαμαντάκι στην Τούμπα. Θα βρεις: καφέ. Βαθμολογία Google ★ 4,4 από 1.058 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DXtSHHljMgU"
+   ],
+   "google_rating": "4,4 (1.058)",
+   "google_category": "Καφετέρια",
+   "lat": 40.6157511,
+   "lng": 22.968978,
+   "note": "διαμαντάκι στην Τούμπα"
   },
   {
    "id": "melt-hits-different",
@@ -655,6 +884,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DVyv2hDDUpk"
+   ],
    "google_rating": "4,9 (88)",
    "website": "https://melthitsdifferent.gr/",
    "lat": 40.5736397,
@@ -672,17 +904,22 @@
    "instagram": "paperbag.streetfood",
    "delivery": [],
    "tags": [
+    "cheap",
     "sandwich"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6346251,22.9483188",
-   "description": "Εστιατόριο φαστ φουντ στην περιοχή Κέντρο. Γαστρονομικό street food, σάντουιτς. Βαθμολογία Google ★ 4,8 από 311 κριτικές.",
+   "description": "Εστιατόριο φαστ φουντ στο κέντρο της Θεσσαλονίκης. Γαστρονομικό street food, σάντουιτς. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 311 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgNv6BON8kw",
+    "DdLe02wx4lz"
+   ],
    "google_rating": "4,8 (311)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "lat": 40.6346251,
@@ -712,6 +949,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Df5MkRxtyrZ"
+   ],
    "google_rating": "5,0 (985)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "lat": 40.6321707,
@@ -735,13 +975,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6058743,22.9531423",
-   "description": "Πιτσαρία στην περιοχή Κέντρο. Μεγάλα κομμάτια πίτσας, club sandwich. Θα βρεις: ποτό/cocktails, σάντουιτς. Βαθμολογία Google ★ 4,7 από 294 κριτικές.",
+   "description": "Πιτσαρία στο κέντρο της Θεσσαλονίκης. Μεγάλα κομμάτια πίτσας, club sandwich. Θα βρεις: ποτό/cocktails, σάντουιτς. Βαθμολογία Google ★ 4,7 από 294 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbYkbbltpPo"
+   ],
    "google_rating": "4,7 (294)",
    "google_category": "Πιτσαρία",
    "website": "https://www.pizzadibono.gr/",
@@ -760,17 +1003,21 @@
    "instagram": "pommes.skg",
    "delivery": [],
    "tags": [
-    "burger"
+    "burger",
+    "cheap"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6297256,22.9484774",
-   "description": "Εστιατόριο diner στη Θεσσαλονίκη. Deep in cheese burger. Θα βρεις: burgers. Βαθμολογία Google ★ 4,6 από 390 κριτικές.",
+   "description": "Εστιατόριο diner στη Θεσσαλονίκη. Deep in cheese burger. Θα βρεις: burgers. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,6 από 390 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DV_uO9KjWqw"
+   ],
    "google_rating": "4,6 (390)",
    "google_category": "Εστιατόριο diner",
    "website": "http://www.pommes.gr/",
@@ -793,13 +1040,18 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5852935,22.9545707",
-   "description": "Πιτσαρία στην περιοχή Καλαμαριά. Πίτσα, πρωτεϊνικό μενού · πίτσα. Βαθμολογία Google ★ 4,7 από 1.041 κριτικές.",
+   "description": "Πιτσαρία στην περιοχή Καλαμαριά. Πίτσα, πρωτεϊνικό μενού. Βαθμολογία Google ★ 4,7 από 1.041 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DejWeOoury5",
+    "DRKxtsCjWx2",
+    "Deyj81aRyBf"
+   ],
    "google_rating": "4,7 (1.041)",
    "google_category": "Πιτσαρία",
    "website": "https://raffaelepizza.gr/",
@@ -819,18 +1071,22 @@
    "delivery": [],
    "tags": [
     "burger",
+    "cheap",
     "pasta",
     "pizza"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6672512,22.9115472",
-   "description": "Εστιατόριο φαστ φουντ στην περιοχή Εύοσμος. Πίτσα, ζυμαρικά, burgers Black Angus. Βαθμολογία Google ★ 4,3 από 395 κριτικές.",
+   "description": "Εστιατόριο φαστ φουντ στην περιοχή Εύοσμος. Πίτσα, ζυμαρικά, burgers Black Angus. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,3 από 395 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DL2vxJCIOci"
+   ],
    "google_rating": "4,3 (395)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "website": "https://rookieskg.gr/",
@@ -862,11 +1118,104 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeHu5AbOIsy",
+    "DbNeRP0sAhG"
+   ],
    "google_rating": "4,8 (5.521)",
    "google_category": "Ιταλικό εστιατόριο",
    "lat": 40.639269,
    "lng": 22.94399,
    "note": "πίτσα/street food, delivery efood"
+  },
+  {
+   "id": "shed-co",
+   "name": "Shed Co",
+   "category": "cafe",
+   "address": "Πατριάρχου Διονυσίου 11, Θεσσαλονίκη",
+   "area": "Κέντρο",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "shed._co",
+   "delivery": [],
+   "tags": [
+    "coffee"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6351571,22.9483708",
+   "description": "Καφετέρια στο κέντρο της Θεσσαλονίκης. Αδερφάκι του Paperbag στην Αχειροποιήτου. Θα βρεις: καφέ. Βαθμολογία Google ★ 4,8 από 1.245 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": false,
+    "verified": true
+   },
+   "media": [
+    "DdLe02wx4lz"
+   ],
+   "google_rating": "4,8 (1.245)",
+   "google_category": "Καφετέρια",
+   "lat": 40.6351571,
+   "lng": 22.9483708,
+   "note": "αδερφάκι του Paperbag στην Αχειροποιήτου"
+  },
+  {
+   "id": "sinners-smash",
+   "name": "Sinners Smash",
+   "category": "street",
+   "address": "Στέλιου Καζαντζίδη 31, Πυλαία",
+   "area": "Πυλαία",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 047 6685",
+   "instagram": "sinners.smash",
+   "delivery": [],
+   "tags": [
+    "burger"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5760876,22.9893599",
+   "description": "Εστιατόριο φαγητού σε πακέτο στην περιοχή Πυλαία. Healthy smash burgers. Βαθμολογία Google ★ 4,2 από 220 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DY1ulPbsa1x"
+   ],
+   "google_rating": "4,2 (220)",
+   "google_category": "Εστιατόριο φαγητού σε πακέτο",
+   "lat": 40.5760876,
+   "lng": 22.9893599,
+   "note": "healthy smash burgers"
+  },
+  {
+   "id": "souvlis",
+   "name": "Souvlis",
+   "category": "street",
+   "address": "",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "souvlis.",
+   "delivery": [],
+   "tags": [
+    "souvlaki"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Souvlis%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
+   "description": "Street Food στη Θεσσαλονίκη. Σουβλάκια. Θα βρεις: σουβλάκια/γύρο.",
+   "photos": [],
+   "status": {
+    "address": false,
+    "phone": false,
+    "verified": false
+   },
+   "media": [
+    "DZj0CSCMqwo"
+   ],
+   "note": "σουβλάκια"
   },
   {
    "id": "spitaki-cantina",
@@ -890,6 +1239,10 @@
     "phone": false,
     "verified": true
    },
+   "media": [
+    "DfkhnLVg_jh",
+    "Ddqbv51RXEx"
+   ],
    "google_rating": "4,0 (43)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "lat": 40.5744308,
@@ -913,13 +1266,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6315634,22.9513725",
-   "description": "Εστιατόριο φαστ φουντ στην περιοχή Ναυαρίνου. Μακαρονάδες & noodles από 3,5€. Θα βρεις: ασιατική κουζίνα, ζυμαρικά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 3,8 από 390 κριτικές.",
+   "description": "Εστιατόριο φαστ φουντ στην περιοχή Ναυαρίνου. Μακαρονάδες & noodles από 3, 5€. Θα βρεις: ασιατική κουζίνα, ζυμαρικά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 3,8 από 390 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZVEwYwtgr0"
+   ],
    "google_rating": "3,8 (390)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "lat": 40.6315634,
@@ -948,6 +1304,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeKmH3cgAAX"
+   ],
    "google_rating": "4,6 (1.103)",
    "google_category": "Μεξικάνικο εστιατόριο",
    "lat": 40.6314929,
@@ -970,13 +1329,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.633725,22.9389914",
-   "description": "Κατάστημα με ψωμάκια στον ατμό στην περιοχή Κέντρο. Bao buns, burgers. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,6 από 2.135 κριτικές.",
+   "description": "Κατάστημα με ψωμάκια στον ατμό στο κέντρο της Θεσσαλονίκης. Bao buns, burgers. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,6 από 2.135 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DTioBbBDWlx"
+   ],
    "google_rating": "4,6 (2.135)",
    "google_category": "Κατάστημα με ψωμάκια στον ατμό",
    "website": "http://www.thessbao.gr/",
@@ -1003,13 +1365,14 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.640062,22.9365495",
-   "description": "Ψητοπωλείο γύρου στην περιοχή Κέντρο. Barbecue restaurant, όλα τα σάντουιτς από 3,80€. Θα βρεις: ποτό/cocktails, ψητά, σουβλάκια/γύρο. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 1.374 κριτικές.",
+   "description": "Ψητοπωλείο γύρου στο κέντρο της Θεσσαλονίκης. Barbecue restaurant, όλα τα σάντουιτς από 3, 80€. Θα βρεις: ποτό/cocktails, ψητά, σουβλάκια/γύρο. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 1.374 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [],
    "google_rating": "4,8 (1.374)",
    "google_category": "Ψητοπωλείο γύρου",
    "lat": 40.640062,
@@ -1031,19 +1394,54 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6335793,22.9545797",
-   "description": "Εστιατόριο χάμπουργκερ στην περιοχή Κέντρο. Ψαγμένα burgers. Βαθμολογία Google ★ 5,0 από 123 κριτικές.",
+   "description": "Εστιατόριο χάμπουργκερ στο κέντρο της Θεσσαλονίκης. Ψαγμένα burgers. Βαθμολογία Google ★ 5,0 από 123 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeJ7edHtL0e"
+   ],
    "google_rating": "5,0 (123)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "website": "http://www.vivalasvegas.gr/",
    "lat": 40.6335793,
    "lng": 22.9545797,
    "note": "ψαγμένα burgers"
+  },
+  {
+   "id": "athinaiko-soyvlaki",
+   "name": "Αθηναϊκό Σουβλάκι",
+   "category": "street",
+   "address": "Καρόλου Ντηλ 23, Θεσσαλονίκη",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 027 9764",
+   "instagram": "athinaikosouvlaki",
+   "delivery": [],
+   "tags": [
+    "souvlaki"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6330065,22.9435034",
+   "description": "Εστιατόριο φαστ φουντ στη Θεσσαλονίκη. Αθηναϊκό σουβλάκι στη Θεσσαλονίκη. Θα βρεις: σουβλάκια/γύρο. Βαθμολογία Google ★ 4,8 από 1.153 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DZKASe_MYVp"
+   ],
+   "google_rating": "4,8 (1.153)",
+   "google_category": "Εστιατόριο φαστ φουντ",
+   "website": "https://athinaiko.com/",
+   "lat": 40.6330065,
+   "lng": 22.9435034,
+   "note": "αθηναϊκό σουβλάκι στη Θεσσαλονίκη"
   },
   {
    "id": "alatorigani",
@@ -1058,13 +1456,14 @@
    "tags": [],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6001453,22.954432",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. «Αυτό θα το βρεις μόνο στο Αλατοριγανη!». Βαθμολογία Google ★ 4,1 από 1.821 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. «Αυτό θα το βρεις μόνο στο Αλατοριγανη!». Βαθμολογία Google ★ 4,1 από 1.821 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [],
    "google_rating": "4,1 (1.821)",
    "google_category": "Εστιατόριο",
    "website": "https://alatorigani.gr/",
@@ -1095,6 +1494,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DOT0yyEjcC7"
+   ],
    "google_rating": "4,6 (767)",
    "google_category": "Ψητοπωλείο-μπριζολάδικο",
    "website": "https://diaxeirosaretou.com/",
@@ -1126,6 +1528,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdXBl4AOxbZ"
+   ],
    "google_rating": "4,7 (272)",
    "google_category": "Bar & Grill",
    "lat": 40.6302388,
@@ -1155,12 +1560,47 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DQkEm8hjUcz"
+   ],
    "google_rating": "4,2 (1.109)",
    "google_category": "Εστιατόριο με κοτόπουλα",
    "website": "https://www.kotopoulathanasis.gr/",
    "lat": 40.6037962,
    "lng": 22.9690503,
    "note": "κοτόπουλα, burgers"
+  },
+  {
+   "id": "liga-kai-kala",
+   "name": "Λίγα και Καλά",
+   "category": "street",
+   "address": "Κασσάνδρου 132, Θεσσαλονίκη",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 300 0830",
+   "instagram": "ligakaikala",
+   "delivery": [],
+   "tags": [
+    "grill",
+    "souvlaki"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6362781,22.9541791",
+   "description": "Ψητοπωλείο γύρου στη Θεσσαλονίκη. Φοιτητικό στέκι. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,8 από 1.226 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DYWcJeKMYS5"
+   ],
+   "google_rating": "4,8 (1.226)",
+   "google_category": "Ψητοπωλείο γύρου",
+   "lat": 40.6362781,
+   "lng": 22.9541791,
+   "note": "φοιτητικό στέκι"
   },
   {
    "id": "mimis-soyvlakia",
@@ -1186,6 +1626,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdXBl4AOxbZ"
+   ],
    "google_rating": "3,7 (509)",
    "google_category": "Εστιατόριο ψησταριά",
    "lat": 40.6185736,
@@ -1208,13 +1651,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6318237,22.9465588",
-   "description": "Κεμπαπτζίδικο στην περιοχή Κέντρο. Greek style ελασσονίτικο burger. Θα βρεις: burgers, ψητά. Βαθμολογία Google ★ 4,4 από 190 κριτικές.",
+   "description": "Κεμπαπτζίδικο στο κέντρο της Θεσσαλονίκης. Greek style ελασσονίτικο burger. Θα βρεις: burgers, ψητά. Βαθμολογία Google ★ 4,4 από 190 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DOwMHVDjZm6"
+   ],
    "google_rating": "4,4 (190)",
    "google_category": "Κεμπαπτζίδικο",
    "lat": 40.6318237,
@@ -1238,13 +1684,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6067937,22.952302",
-   "description": "Φαγητά στη σχάρα στη Θεσσαλονίκη. Ψητοπωλείο, σάντουιτς · XL σουβλάκι. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,2 από 119 κριτικές.",
+   "description": "Φαγητά στη σχάρα στη Θεσσαλονίκη. Ψητοπωλείο, σάντουιτς, XL σουβλάκι. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,2 από 119 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZ2tdNVtzQI",
+    "DeMaw3QgZ2U"
+   ],
    "google_rating": "4,2 (119)",
    "google_category": "Φαγητά στη σχάρα",
    "lat": 40.6067937,
@@ -1273,6 +1723,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DYNDcNRt8Ei"
+   ],
    "google_rating": "4,9 (195)",
    "google_category": "Φαγητά στη σχάρα",
    "lat": 40.6320237,
@@ -1295,17 +1748,21 @@
    ],
    "tags": [
     "burger",
-    "chicken"
+    "chicken",
+    "live-music"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6371379,22.9375976",
-   "description": "Εστιατόριο χάμπουργκερ στην περιοχή Κέντρο. Burgers, κοτόπουλο · πρόβειο παϊδάκι σε κουβά (bucket). Ξεχωρίζει για delivery (efood, wolt, box). Βαθμολογία Google ★ 4,6 από 416 κριτικές.",
+   "description": "Εστιατόριο χάμπουργκερ στο κέντρο της Θεσσαλονίκης. Burgers, κοτόπουλο, πρόβειο παϊδάκι σε κουβά (bucket). Ξεχωρίζει για ζωντανή μουσική, delivery (efood, wolt, box). Βαθμολογία Google ★ 4,6 από 416 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DY7MliTtWMF"
+   ],
    "google_rating": "4,6 (416)",
    "google_category": "Εστιατόριο χάμπουργκερ",
    "lat": 40.6371379,
@@ -1328,18 +1785,46 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.634775,22.9375781",
-   "description": "Street Food στην περιοχή Κέντρο. Burgers, σάντουιτς. Βαθμολογία Google ★ 4,7 από 122 κριτικές.",
+   "description": "Street Food στο κέντρο της Θεσσαλονίκης. Burgers, σάντουιτς. Βαθμολογία Google ★ 4,7 από 122 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DQSBKb7jRpu"
+   ],
    "google_rating": "4,7 (122)",
    "website": "https://linktr.ee/sesoula",
    "lat": 40.634775,
    "lng": 22.9375781,
    "note": "burgers, σάντουιτς"
+  },
+  {
+   "id": "soy-soy",
+   "name": "Σου Σου",
+   "category": "street",
+   "address": "",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "kane_sousouro",
+   "delivery": [],
+   "tags": [],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%A3%CE%BF%CF%85%20%CE%A3%CE%BF%CF%85%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
+   "description": "Street Food στη Θεσσαλονίκη. Καρόλου Ντηλ 18.",
+   "photos": [],
+   "status": {
+    "address": false,
+    "phone": false,
+    "verified": false
+   },
+   "media": [
+    "DdlR1J0xegh"
+   ],
+   "note": "Καρόλου Ντηλ 18"
   },
   {
    "id": "soyvlatzidiko-toy-kyr-giorgi",
@@ -1357,13 +1842,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6376807,22.9426761",
-   "description": "Ψητοπωλείο-μπριζολάδικο στην περιοχή Κέντρο. Σουβλάκια, προβατίνα. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,4 από 1.374 κριτικές.",
+   "description": "Ψητοπωλείο-μπριζολάδικο στο κέντρο της Θεσσαλονίκης. Σουβλάκια, προβατίνα. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,4 από 1.374 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSSuuuVjban"
+   ],
    "google_rating": "4,4 (1.374)",
    "google_category": "Ψητοπωλείο-μπριζολάδικο",
    "lat": 40.6376807,
@@ -1386,18 +1874,22 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6666241,22.9117704",
-   "description": "Εστιατόριο ψησταριά στην περιοχή Εύοσμος. XXL πιτόγυρο, χειροποίητος γύρος στα κάρβουνα. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,0 από 855 κριτικές.",
+   "description": "Εστιατόριο ψησταριά στην περιοχή Εύοσμος. XXL πιτόγυρο, χειροποίητος γύρος στα κάρβουνα, μπιφτέκι. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,0 από 855 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeuMwlpuZT_",
+    "DeBnoXvxoCa"
+   ],
    "google_rating": "4,0 (855)",
    "google_category": "Εστιατόριο ψησταριά",
    "lat": 40.6666241,
    "lng": 22.9117704,
-   "note": "XXL πιτόγυρο, χειροποίητος γύρος στα κάρβουνα"
+   "note": "XXL πιτόγυρο, χειροποίητος γύρος στα κάρβουνα · μπιφτέκι"
   },
   {
    "id": "ta-koymparia",
@@ -1423,6 +1915,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfccrIuuCD9"
+   ],
    "google_rating": "4,3 (772)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "website": "http://www.takoumparia.gr/",
@@ -1452,6 +1947,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfFqhf7NslT"
+   ],
    "google_rating": "4,6 (237)",
    "google_category": "Εστιατόριο φαγητού σε πακέτο",
    "lat": 40.6311947,
@@ -1482,6 +1980,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSX97kmDc6M"
+   ],
    "google_rating": "4,9 (1.141)",
    "google_category": "Εστιατόριο ψησταριά",
    "website": "http://facebook.com/tsitsisouvlabar",
@@ -1504,18 +2005,54 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6303339,22.947428",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. Κοτόπουλο, flambé. Βαθμολογία Google ★ 5,0 από 154 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. Κοτόπουλο, flambé. Βαθμολογία Google ★ 5,0 από 154 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbTldlMtSgZ"
+   ],
    "google_rating": "5,0 (154)",
    "google_category": "Εστιατόριο",
    "lat": 40.6303339,
    "lng": 22.947428,
    "note": "κοτόπουλο, flambé"
+  },
+  {
+   "id": "freskia-zymi",
+   "name": "Φρέσκια Ζύμη",
+   "category": "street",
+   "address": "Π. Τσαλδάρη 29, Νεάπολη",
+   "area": "Νεάπολη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 311 0378",
+   "instagram": "freskia_zymi_pizza_pastafresca",
+   "delivery": [],
+   "tags": [
+    "italian",
+    "pasta",
+    "pizza"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6544248,22.9391371",
+   "description": "Ιταλικό εστιατόριο στην περιοχή Νεάπολη. Πίτσα & φρέσκα ζυμαρικά, Π. Τσαλδάρη 29 Νεάπολη. Θα βρεις: ιταλική κουζίνα. Βαθμολογία Google ★ 4,8 από 1.105 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DZE0LnpMBcQ"
+   ],
+   "google_rating": "4,8 (1.105)",
+   "google_category": "Ιταλικό εστιατόριο",
+   "lat": 40.6544248,
+   "lng": 22.9391371,
+   "note": "πίτσα & φρέσκα ζυμαρικά, Π. Τσαλδάρη 29 Νεάπολη"
   },
   {
    "id": "psitopoleio-toy-mpampi",
@@ -1534,13 +2071,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6376341,22.9496686",
-   "description": "Ψητοπωλείο γύρου στην περιοχή Κέντρο. Ψητοπωλείο, κοτόπουλο. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,6 από 204 κριτικές.",
+   "description": "Ψητοπωλείο γύρου στο κέντρο της Θεσσαλονίκης. Ψητοπωλείο, κοτόπουλο. Θα βρεις: ψητά, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,6 από 204 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRNIjBsDcwv"
+   ],
    "google_rating": "4,6 (204)",
    "google_category": "Ψητοπωλείο γύρου",
    "lat": 40.6376341,
@@ -1569,6 +2109,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (2.913)",
    "google_category": "Εστιατόριο",
    "website": "http://anamathessaloniki.gr/",
@@ -1599,6 +2142,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,5 (167)",
    "google_category": "Μπαρ με κρασί",
    "lat": 40.6324951,
@@ -1628,6 +2174,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZ779PVws2v"
+   ],
    "google_rating": "4,5 (263)",
    "google_category": "Εστιατόριο μεσογειακής κουζίνας",
    "lat": 39.9936795,
@@ -1657,6 +2206,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DaBI91yNWRM"
+   ],
    "google_rating": "4,9 (512)",
    "google_category": "Πιτσαρία",
    "lat": 40.0170529,
@@ -1688,6 +2240,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgIOwESOho_"
+   ],
    "google_rating": "4,7 (410)",
    "google_category": "Ιταλικό εστιατόριο",
    "lat": 40.602097,
@@ -1716,6 +2271,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,6 (563)",
    "website": "https://classicobistro.gr/",
    "lat": 40.5949531,
@@ -1744,6 +2302,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZiD_vXNkpO"
+   ],
    "google_rating": "4,7 (456)",
    "google_category": "Εστιατόριο",
    "lat": 40.6682062,
@@ -1772,6 +2333,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,4 (7.096)",
    "google_category": "Ελληνικό εστιατόριο",
    "website": "https://www.ergonfoods.com/ergon-agora",
@@ -1799,6 +2363,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DTvlZuKDXPn"
+   ],
    "google_rating": "4,8 (196)",
    "google_category": "Εστιατόριο",
    "website": "http://www.gobo.gr/",
@@ -1828,6 +2395,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (1.867)",
    "google_category": "Εστιατόριο εκλεκτής κουζίνας",
    "website": "http://gradanuevo.gr/",
@@ -1846,17 +2416,21 @@
    "instagram": "hyattregencythessaloniki",
    "delivery": [],
    "tags": [
+    "cheap",
     "greek"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5224616,23.000011",
-   "description": "Ξενοδοχείο στην περιοχή Πυλαία. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,7 από 3.705 κριτικές.",
+   "description": "Ξενοδοχείο στην περιοχή Πυλαία. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 3.705 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (3.705)",
    "google_category": "Ξενοδοχείο",
    "website": "https://www.hyatt.com/hyatt-regency/thess-hyatt-regency-thessaloniki",
@@ -1886,6 +2460,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (1.696)",
    "google_category": "Εστιατόριο μεσογειακής κουζίνας",
    "website": "https://ibericoskg.gr/",
@@ -1916,6 +2493,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,4 (2.196)",
    "google_category": "Εστιατόριο με θαλασσινά",
    "website": "http://www.maiamirestaurant.gr/",
@@ -1946,6 +2526,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,6 (2.074)",
    "google_category": "Εστιατόριο με θαλασσινά",
    "website": "http://www.mareaseaspirit.gr/",
@@ -1969,13 +2552,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6315733,22.9424005",
-   "description": "Εστιατόριο σούσι στην περιοχή Κέντρο. Sushi rolls, cocktails. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,7 από 57 κριτικές.",
+   "description": "Εστιατόριο σούσι στο κέντρο της Θεσσαλονίκης. Sushi rolls, cocktails. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,7 από 57 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Df2NiOdO6J0"
+   ],
    "google_rating": "4,7 (57)",
    "google_category": "Εστιατόριο σούσι",
    "website": "https://mr-lin.gr/",
@@ -2003,6 +2589,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DXZvNS3DeOq"
+   ],
    "google_rating": "4,7 (174)",
    "website": "http://noemabistronomy.com/",
    "lat": 40.6024195,
@@ -2033,6 +2622,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdHXnczNt-5"
+   ],
    "google_rating": "5,0 (208)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.656102,
@@ -2061,6 +2653,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRh61-OjSDI"
+   ],
    "google_rating": "4,9 (411)",
    "google_category": "Εστιατόριο",
    "lat": 40.6001785,
@@ -2089,6 +2684,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,4 (141)",
    "google_category": "Πολυτελές εστιατόριο",
    "website": "https://salonikarestaurant.com/",
@@ -2111,13 +2709,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6317634,22.9420909",
-   "description": "Εστιατόριο σούσι στην περιοχή Κέντρο. Pop sushi. Βαθμολογία Google ★ 4,6 από 438 κριτικές.",
+   "description": "Εστιατόριο σούσι στο κέντρο της Θεσσαλονίκης. Pop sushi. Βαθμολογία Google ★ 4,6 από 438 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeuV2AJtP3t"
+   ],
    "google_rating": "4,6 (438)",
    "google_category": "Εστιατόριο σούσι",
    "lat": 40.6317634,
@@ -2126,7 +2727,7 @@
   },
   {
    "id": "sushaki",
-   "name": "Sushaki",
+   "name": "Sushaki (Κομνηνών)",
    "category": "restaurant",
    "address": "Κομνηνών 3, Θεσσαλονίκη",
    "area": "Κέντρο",
@@ -2140,13 +2741,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6330906,22.9391529",
-   "description": "Εστιατόριο Asian Fusion στην περιοχή Κέντρο. Sushi. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,6 από 280 κριτικές.",
+   "description": "Εστιατόριο Asian Fusion στο κέντρο της Θεσσαλονίκης. Sushi. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,6 από 280 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU8rAwajY4J"
+   ],
    "google_rating": "4,6 (280)",
    "google_category": "Εστιατόριο Asian Fusion",
    "lat": 40.6330906,
@@ -2169,13 +2773,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6042814,22.9540611",
-   "description": "Εστιατόριο σούσι στην περιοχή Κέντρο. Secret sushi spot κοντά στην παραλία. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,6 από 414 κριτικές.",
+   "description": "Εστιατόριο σούσι στο κέντρο της Θεσσαλονίκης. Secret sushi spot κοντά στην παραλία. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,6 από 414 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DNyQjC2WsCH"
+   ],
    "google_rating": "4,6 (414)",
    "google_category": "Εστιατόριο σούσι",
    "website": "http://www.sushaki.gr/",
@@ -2205,6 +2812,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DMs0VGRochP"
+   ],
    "note": "sushi"
   },
   {
@@ -2222,13 +2832,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6334793,22.9393511",
-   "description": "Εστιατόριο σούσι στην περιοχή Κέντρο. Sushi, omakase (με κράτηση). Βαθμολογία Google ★ 4,7 από 186 κριτικές.",
+   "description": "Εστιατόριο σούσι στο κέντρο της Θεσσαλονίκης. Sushi, omakase (με κράτηση). Βαθμολογία Google ★ 4,7 από 186 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRP4I7NjSWN"
+   ],
    "google_rating": "4,7 (186)",
    "google_category": "Εστιατόριο σούσι",
    "website": "https://sushicity.gr/",
@@ -2247,17 +2860,21 @@
    "instagram": "sushi_and_sip",
    "delivery": [],
    "tags": [
+    "cheap",
     "sushi"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6358589,22.9546868",
-   "description": "Εστιατόριο σούσι στη Θεσσαλονίκη. Sushi, sushi τούρτες. Βαθμολογία Google ★ 4,7 από 396 κριτικές.",
+   "description": "Εστιατόριο σούσι στη Θεσσαλονίκη. Sushi, sushi τούρτες. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 396 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdZik5zuz9i"
+   ],
    "google_rating": "4,7 (396)",
    "google_category": "Εστιατόριο σούσι",
    "website": "https://sushi-n-sip.com/",
@@ -2289,6 +2906,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbqqWqtt5i7"
+   ],
    "google_rating": "4,7 (244)",
    "google_category": "Ιταλικό εστιατόριο",
    "lat": 40.2158267,
@@ -2319,6 +2939,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeXKEIiuBEg"
+   ],
    "google_rating": "4,3 (4.335)",
    "google_category": "Καφετέρια",
    "website": "https://www.tribeca.gr/",
@@ -2350,6 +2973,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dfwq-Fbs99c"
+   ],
    "google_rating": "4,6 (1.381)",
    "google_category": "Ιταλικό εστιατόριο",
    "lat": 37.9475028,
@@ -2379,6 +3005,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (1.935)",
    "google_category": "Μεζεδοπωλείο",
    "website": "http://www.zeme.gr/",
@@ -2398,19 +3027,23 @@
    "delivery": [],
    "tags": [
     "burger",
+    "cheap",
     "drinks",
     "pasta",
     "sushi"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6020363,22.9801779",
-   "description": "Μπαρ στην περιοχή Καλαμαριά. Αυλή, sushi, ζυμαρικά, burgers. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,5 από 3.769 κριτικές.",
+   "description": "Μπαρ στην περιοχή Καλαμαριά. Αυλή, sushi, ζυμαρικά, burgers. Θα βρεις: ποτό/cocktails. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,5 από 3.769 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DMa4D63IEAj"
+   ],
    "google_rating": "4,5 (3.769)",
    "google_category": "Μπαρ",
    "lat": 40.6020363,
@@ -2440,6 +3073,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfkgK1QtJLH"
+   ],
    "google_rating": "4,8 (522)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.5472372,
@@ -2468,6 +3104,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (855)",
    "google_category": "Εστιατόριο",
    "website": "https://www.olymposnaoussa.gr/",
@@ -2497,6 +3136,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DVtrNI9Dd7z"
+   ],
    "google_rating": "4,6 (89)",
    "google_category": "Εστιατόριο",
    "website": "https://giannikos.gr/skgmenu/",
@@ -2526,6 +3168,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DMLRQoAIkg2"
+   ],
    "google_rating": "4,5 (27)",
    "google_category": "Εστιατόριο",
    "website": "https://mageireio.diaxeirosaretou.com/",
@@ -2555,6 +3200,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DR2fHA8Dav6"
+   ],
    "google_rating": "4,8 (212)",
    "google_category": "Εστιατόριο μεσογειακής κουζίνας",
    "lat": 40.5982816,
@@ -2583,6 +3231,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DaQemUJNUjn"
+   ],
    "google_rating": "4,4 (5.285)",
    "google_category": "Εστιατόριο",
    "website": "https://loupino.gr/",
@@ -2594,24 +3245,33 @@
    "id": "manitari",
    "name": "Μανιτάρι",
    "category": "restaurant",
-   "address": "",
-   "area": "Θεσσαλονίκη",
+   "address": "Sofouli Center (2ος όροφος), Θεμ. Σοφούλη 57, Καλαμαριά",
+   "area": "Καλαμαριά",
    "city": "Θεσσαλονίκη",
-   "phone": "",
+   "phone": "231 041 5289",
    "instagram": "manitari_rst",
    "delivery": [],
    "tags": [
+    "cheap",
     "greek"
    ],
    "region": "Θεσσαλονίκη",
-   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B1%CE%BD%CE%B9%CF%84%CE%AC%CF%81%CE%B9%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Εστιατόρια στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα.",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5922596,22.949548",
+   "description": "Εστιατόριο στην περιοχή Καλαμαριά. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 3.722 κριτικές.",
    "photos": [],
    "status": {
-    "address": false,
-    "phone": false,
-    "verified": false
+    "address": true,
+    "phone": true,
+    "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
+   "google_rating": "4,8 (3.722)",
+   "google_category": "Εστιατόριο",
+   "website": "http://to-manitari.gr/",
+   "lat": 40.5922596,
+   "lng": 22.949548,
    "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
   },
   {
@@ -2637,6 +3297,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
   },
   {
@@ -2664,6 +3327,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZIMw7TN_iv"
+   ],
    "google_rating": "4,6 (492)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.618716,
@@ -2685,18 +3351,23 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6592941,22.9433367",
-   "description": "Εστιατόριο στην περιοχή Πολίχνη. Όμορφο εστιατόριο, carbonara · κρεατικά, ~30€/άτομο. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 279 κριτικές.",
+   "description": "Εστιατόριο στην περιοχή Πολίχνη. Όμορφο εστιατόριο, carbonara, κρεατικά, ~30€/άτομο, γαστρονομικό διαμάντι στα δυτικά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 279 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfZ7ToKtNfw",
+    "Del--xJOnIS",
+    "DfHM9GtxupS"
+   ],
    "google_rating": "4,7 (279)",
    "google_category": "Εστιατόριο",
    "lat": 40.6592941,
    "lng": 22.9433367,
-   "note": "όμορφο εστιατόριο, carbonara · κρεατικά, ~30€/άτομο"
+   "note": "όμορφο εστιατόριο, carbonara · κρεατικά, ~30€/άτομο · γαστρονομικό διαμάντι στα δυτικά"
   },
   {
    "id": "tis-manas-soy",
@@ -2713,13 +3384,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6371397,22.9480992",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. Εστιατόριο, θαλασσινά. Βαθμολογία Google ★ 4,6 από 118 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. Εστιατόριο, θαλασσινά. Βαθμολογία Google ★ 4,6 από 118 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Ddo44WFNfad"
+   ],
    "google_rating": "4,6 (118)",
    "google_category": "Εστιατόριο",
    "lat": 40.6371397,
@@ -2748,6 +3422,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdCL2JhNAMj"
+   ],
    "google_rating": "4,7 (775)",
    "google_category": "Εστιατόριο",
    "lat": 40.6093336,
@@ -2776,6 +3453,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DP4QlszjR99"
+   ],
    "google_rating": "4,3 (827)",
    "google_category": "Εστιατόριο με θαλασσινά",
    "lat": 40.6177514,
@@ -2807,6 +3487,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DVgukrtjY76"
+   ],
    "google_rating": "4,5 (2.429)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.6419372,
@@ -2835,6 +3518,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DavYI8StkmF"
+   ],
    "google_rating": "4,6 (464)",
    "google_category": "Εστιατόριο ψησταριά",
    "lat": 36.9332442,
@@ -2856,13 +3542,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6654888,22.9067734",
-   "description": "Νυκτερινό κέντρο στην περιοχή Εύοσμος. Μουσικό εδεσματοπωλείο, ζωντανή μουσική, μεζέδες · μπουζούκια/live, ποντιακό σασλίκ. Ξεχωρίζει για ζωντανή μουσική. Βαθμολογία Google ★ 4,1 από 220 κριτικές.",
+   "description": "Νυκτερινό κέντρο στην περιοχή Εύοσμος. Μουσικό εδεσματοπωλείο, ζωντανή μουσική, μεζέδες, μπουζούκια/live, ποντιακό σασλίκ. Ξεχωρίζει για ζωντανή μουσική. Βαθμολογία Google ★ 4,1 από 220 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DezjUumt7-t",
+    "De4eI9CufGn"
+   ],
    "google_rating": "4,1 (220)",
    "google_category": "Νυκτερινό κέντρο",
    "lat": 40.6654888,
@@ -2880,17 +3570,21 @@
    "instagram": "",
    "delivery": [],
    "tags": [
+    "meze",
     "seafood"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Summer%20spot%20%28chefs%20Evaggelou%20%26%20Tziovaras%29%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Ταβέρνες & Μεζεδοπωλεία στη Θεσσαλονίκη. Τσίπουρο, ψάρι, γαρίδες. Θα βρεις: θαλασσινά.",
+   "description": "Ταβέρνες & Μεζεδοπωλεία στη Θεσσαλονίκη. Τσίπουρο, ψάρι, γαρίδες. Θα βρεις: μεζέδες, θαλασσινά.",
    "photos": [],
    "status": {
     "address": false,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DbD1WDrt18m"
+   ],
    "note": "τσίπουρο, ψάρι, γαρίδες"
   },
   {
@@ -2916,6 +3610,10 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeXJwfCtWcq",
+    "DbVAYQpMMT1"
+   ],
    "google_rating": "4,5 (2.040)",
    "google_category": "Εστιατόριο",
    "lat": 40.6534976,
@@ -2945,6 +3643,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DYSUijytaCk"
+   ],
    "google_rating": "4,5 (224)",
    "website": "https://entexnon.art/",
    "lat": 40.6108062,
@@ -2974,6 +3675,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbbRgBYN1qn"
+   ],
    "google_rating": "4,2 (1.864)",
    "google_category": "Ελληνικό εστιατόριο",
    "lat": 40.2131432,
@@ -3002,6 +3706,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DL0PPynoGPz"
+   ],
    "google_rating": "4,6 (971)",
    "google_category": "Εστιατόριο με θαλασσινά",
    "lat": 40.719985,
@@ -3018,16 +3725,21 @@
    "phone": "2283 041934",
    "instagram": "apodrasi_all_day",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "meze"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=37.5756343,25.1962833",
-   "description": "Ταβέρνες & Μεζεδοπωλεία στην περιοχή Στενή Τήνου. Ταβερνάκι, γαστρονομικός προορισμός. Βαθμολογία Google ★ 4,8 από 759 κριτικές.",
+   "description": "Ταβέρνες & Μεζεδοπωλεία στην περιοχή Στενή Τήνου. Ταβερνάκι, γαστρονομικός προορισμός. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,8 από 759 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DcZCcHat3vN"
+   ],
    "google_rating": "4,8 (759)",
    "website": "https://apodrasitinos.com/",
    "lat": 37.5756343,
@@ -3056,6 +3768,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,8 (1.364)",
    "google_category": "Εστιατόριο",
    "website": "https://voukakrato.gr/",
@@ -3087,6 +3802,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,7 (4.641)",
    "google_category": "Εστιατόριο με θαλασσινά",
    "website": "http://www.glikanisos.gr/",
@@ -3105,18 +3823,23 @@
    "instagram": "diagonios_",
    "delivery": [],
    "tags": [
+    "cheap",
     "greek",
     "grill"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6284123,22.9477764",
-   "description": "Εστιατόριο ψησταριά στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα, ψητά. Βαθμολογία Google ★ 4,5 από 3.572 κριτικές.",
+   "description": "Εστιατόριο ψησταριά στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα, ψητά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,5 από 3.572 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ",
+    "DYeTJlfMVXN"
+   ],
    "google_rating": "4,5 (3.572)",
    "google_category": "Εστιατόριο ψησταριά",
    "lat": 40.6284123,
@@ -3139,13 +3862,18 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.64454,22.9540296",
-   "description": "Μεζεδοπωλείο στην περιοχή Συκιές. Γαρίδες, θαλασσινά · προβατίνα, χοιρινό. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,6 από 2.084 κριτικές.",
+   "description": "Μεζεδοπωλείο στην περιοχή Συκιές. Γαρίδες, θαλασσινά, προβατίνα, χοιρινό. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,6 από 2.084 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DYrmu2HNN7w",
+    "DQHtTAWDO41",
+    "DbfTdUisXGs"
+   ],
    "google_rating": "4,6 (2.084)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.64454,
@@ -3168,18 +3896,23 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6675478,22.9116353",
-   "description": "Εστιατόριο στην περιοχή Εύοσμος. Μεζεδοπωλείο, κοτόπουλο, μοσχάρι. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,3 από 711 κριτικές.",
+   "description": "Εστιατόριο στην περιοχή Εύοσμος. Μεζεδοπωλείο, κοτόπουλο, μοσχάρι, καλοκαιρινό spot. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,3 από 711 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DY2jLltNimM",
+    "DfPGgKExXH-",
+    "DacfxYHMdsi"
+   ],
    "google_rating": "4,3 (711)",
    "google_category": "Εστιατόριο",
    "lat": 40.6675478,
    "lng": 22.9116353,
-   "note": "μεζεδοπωλείο, κοτόπουλο, μοσχάρι"
+   "note": "μεζεδοπωλείο, κοτόπουλο, μοσχάρι · καλοκαιρινό spot"
   },
   {
    "id": "elliniki-koyzina-lazaridi",
@@ -3204,6 +3937,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,8 (766)",
    "google_category": "Εστιατόριο ψαριών",
    "lat": 40.5715001,
@@ -3233,6 +3969,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,1 (1.755)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.580423,
@@ -3256,13 +3995,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.638035,22.9414751",
-   "description": "Ελληνικό εστιατόριο στην περιοχή Κέντρο. Ταβέρνα με brunch, μοσχαρίσια μάγουλα · μεζέδες, ζωντανή μουσική. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για ζωντανή μουσική. Βαθμολογία Google ★ 4,5 από 895 κριτικές.",
+   "description": "Ελληνικό εστιατόριο στο κέντρο της Θεσσαλονίκης. Ταβέρνα με brunch, μοσχαρίσια μάγουλα, μεζέδες, ζωντανή μουσική. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για ζωντανή μουσική. Βαθμολογία Google ★ 4,5 από 895 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DXe4Y8SjOLP",
+    "DQZ36d7jZBm"
+   ],
    "google_rating": "4,5 (895)",
    "google_category": "Ελληνικό εστιατόριο",
    "website": "http://hvouka.gr/",
@@ -3286,13 +4029,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6422649,22.9368057",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. Καφενείο, μεζέδες, ζωντανή μουσική. Ξεχωρίζει για ζωντανή μουσική. Βαθμολογία Google ★ 4,3 από 646 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. Καφενείο, μεζέδες, ζωντανή μουσική. Ξεχωρίζει για ζωντανή μουσική. Βαθμολογία Google ★ 4,3 από 646 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DP_4ybsDLK-",
+    "DXd6hYuDOVd"
+   ],
    "google_rating": "4,3 (646)",
    "google_category": "Εστιατόριο",
    "lat": 40.6422649,
@@ -3321,6 +4068,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dd6xy5OtL4i"
+   ],
    "google_rating": "4,4 (1.897)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.6357975,
@@ -3350,6 +4100,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,8 (2.705)",
    "google_category": "Ελληνικό εστιατόριο",
    "lat": 40.6140931,
@@ -3378,6 +4131,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DPJ3-84DBO3"
+   ],
    "google_rating": "4,2 (269)",
    "google_category": "Εστιατόριο",
    "lat": 40.6313112,
@@ -3407,6 +4163,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DUTk1EkDXMv"
+   ],
    "google_rating": "4,6 (257)",
    "google_category": "Φαγητά στη σχάρα",
    "lat": 40.6585014,
@@ -3424,17 +4183,21 @@
    "instagram": "mantemi.skg",
    "delivery": [],
    "tags": [
+    "cheap",
     "greek"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6740923,22.9058937",
-   "description": "Εστιατόριο στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,8 από 3.497 κριτικές.",
+   "description": "Εστιατόριο στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 3.497 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,8 (3.497)",
    "google_category": "Εστιατόριο",
    "website": "https://www.mantemiskg.gr/",
@@ -3465,6 +4228,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRxZ3KJjdUV"
+   ],
    "google_rating": "4,7 (261)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.6634921,
@@ -3481,16 +4247,21 @@
    "phone": "",
    "instagram": "mikres_cyclades",
    "delivery": [],
-   "tags": [],
+   "tags": [
+    "meze"
+   ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B9%CE%BA%CF%81%CE%AD%CF%82%20%CE%9A%CF%85%CE%BA%CE%BB%CE%AC%CE%B4%CE%B5%CF%82%2C%20%CE%9A%CE%BF%CF%85%CF%86%CE%BF%CE%BD%CE%AE%CF%83%CE%B9%CE%B1",
-   "description": "Ταβέρνες & Μεζεδοπωλεία στην περιοχή Κουφονήσια. Ψάρι.",
+   "description": "Ταβέρνες & Μεζεδοπωλεία στην περιοχή Κουφονήσια. Ψάρι. Θα βρεις: μεζέδες.",
    "photos": [],
    "status": {
     "address": false,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "Db3aIPqtJdb"
+   ],
    "note": "ψάρι"
   },
   {
@@ -3515,6 +4286,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,3 (2.806)",
    "google_category": "Εστιατόριο",
    "lat": 40.6354047,
@@ -3536,13 +4310,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6344976,22.9419735",
-   "description": "Εστιατόριο μεσογειακής κουζίνας στην περιοχή Κέντρο. Θαλασσινά, γαρίδες. Βαθμολογία Google ★ 4,4 από 1.304 κριτικές.",
+   "description": "Εστιατόριο μεσογειακής κουζίνας στο κέντρο της Θεσσαλονίκης. Θαλασσινά, γαρίδες. Βαθμολογία Google ★ 4,4 από 1.304 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DWo3gm0DVKl"
+   ],
    "google_rating": "4,4 (1.304)",
    "google_category": "Εστιατόριο μεσογειακής κουζίνας",
    "lat": 40.6344976,
@@ -3560,17 +4337,21 @@
    "instagram": "mykoniatikataverna",
    "delivery": [],
    "tags": [
+    "cheap",
     "seafood"
    ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.2998824,23.0989474",
-   "description": "Εστιατόριο στην περιοχή Νέα Καλλικράτεια. Ψαροταβέρνα, γαρίδες. Θα βρεις: θαλασσινά. Βαθμολογία Google ★ 4,4 από 351 κριτικές.",
+   "description": "Εστιατόριο στην περιοχή Νέα Καλλικράτεια. Ψαροταβέρνα, γαρίδες. Θα βρεις: θαλασσινά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,4 από 351 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZaklAKNp9E"
+   ],
    "google_rating": "4,4 (351)",
    "google_category": "Εστιατόριο",
    "lat": 40.2998824,
@@ -3601,11 +4382,44 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeeQinYuCCJ"
+   ],
    "google_rating": "4,6 (2.553)",
    "google_category": "Ελληνικό εστιατόριο",
    "lat": 40.6348876,
    "lng": 22.9527939,
    "note": "μεζεδοπωλείο, μοσχαρομακαρονάδα 9€"
+  },
+  {
+   "id": "o-daskalos-tis-kallas",
+   "name": "Ο Δάσκαλος της Κάλλας",
+   "category": "taverna",
+   "address": "Μαρίας Κάλλας, Θεσσαλονίκη",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 088 8005",
+   "instagram": "o_daskalos_ths_kallas",
+   "delivery": [],
+   "tags": [],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5993026,22.9498941",
+   "description": "Εστιατόριο στη Θεσσαλονίκη. Μαύρος χοίρος. Βαθμολογία Google ★ 4,3 από 846 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "Da7SYkQsbOg"
+   ],
+   "google_rating": "4,3 (846)",
+   "google_category": "Εστιατόριο",
+   "website": "http://tiskallas.odaskalos.gr/",
+   "lat": 40.5993026,
+   "lng": 22.9498941,
+   "note": "μαύρος χοίρος"
   },
   {
    "id": "o-psaras-tis-oikogeneias",
@@ -3618,17 +4432,22 @@
    "instagram": "psarasfamily",
    "delivery": [],
    "tags": [
+    "cheap",
     "seafood"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6666699,22.91235",
-   "description": "Ιχθυοπωλείο στην περιοχή Εύοσμος. Ψάρι, μπακαλιάρος σκορδαλιά · γαρίδες, θαλασσινά. Βαθμολογία Google ★ 4,4 από 364 κριτικές.",
+   "description": "Ιχθυοπωλείο στην περιοχή Εύοσμος. Ψάρι, μπακαλιάρος σκορδαλιά, γαρίδες, θαλασσινά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,4 από 364 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "De857Zzu7TN",
+    "DQccykBDfNt"
+   ],
    "google_rating": "4,4 (364)",
    "google_category": "Ιχθυοπωλείο",
    "website": "https://opsarastisoikogeneias.gr/",
@@ -3656,6 +4475,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Df7u4kkDRGa"
+   ],
    "google_rating": "4,8 (1.800)",
    "google_category": "Εστιατόριο",
    "website": "http://www.marigoula.gr/",
@@ -3687,6 +4509,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DVMMXRUDX2k"
+   ],
    "google_rating": "4,7 (773)",
    "google_category": "Εστιατόριο",
    "lat": 40.6144939,
@@ -3704,17 +4529,21 @@
    "instagram": "pentozali.skg",
    "delivery": [],
    "tags": [
+    "cheap",
     "meze"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6172754,22.9775692",
-   "description": "Εστιατόριο στην περιοχή Τούμπα. Κρητικό μεζεδοπωλείο, ρακή. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,4 από 371 κριτικές.",
+   "description": "Εστιατόριο στην περιοχή Τούμπα. Κρητικό μεζεδοπωλείο, ρακή. Θα βρεις: μεζέδες. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,4 από 371 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Ddt7lgwtY-U"
+   ],
    "google_rating": "4,4 (371)",
    "google_category": "Εστιατόριο",
    "lat": 40.6172754,
@@ -3743,11 +4572,46 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdWuJqptcdO"
+   ],
    "google_rating": "4,5 (1.153)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.730306,
    "lng": 22.9168174,
    "note": "ρακή, προβατίνα"
+  },
+  {
+   "id": "stoy-manoli-toy-strati",
+   "name": "Στου Μανώλη του Στρατή",
+   "category": "taverna",
+   "address": "Βορίτσιο, Βορός Κρήτης",
+   "area": "Βορός Κρήτης",
+   "city": "Θεσσαλονίκη",
+   "phone": "694 690 5910",
+   "instagram": "stou_manoli_tou_strati",
+   "delivery": [],
+   "tags": [
+    "meze"
+   ],
+   "region": "Εκτός πόλης",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=35.2842897,25.2993262",
+   "description": "Μεζεδοπωλείο στην περιοχή Βορός Κρήτης. Αγαπημένο στέκι. Θα βρεις: μεζέδες. Βαθμολογία Google ★ 4,8 από 271 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DcvJTjcxSne",
+    "DapRrhsspmP"
+   ],
+   "google_rating": "4,8 (271)",
+   "google_category": "Μεζεδοπωλείο",
+   "lat": 35.2842897,
+   "lng": 25.2993262,
+   "note": "αγαπημένο στέκι"
   },
   {
    "id": "tama",
@@ -3771,11 +4635,46 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dcd_nJBtBQJ"
+   ],
    "google_rating": "4,9 (799)",
    "google_category": "Ελληνικό εστιατόριο",
    "lat": 37.6516674,
    "lng": 25.0515996,
    "note": "παραθαλάσσιο spot στον Πάνορμο Τήνου"
+  },
+  {
+   "id": "ta-thalassopoylia",
+   "name": "Τα Θαλασσοπούλια",
+   "category": "taverna",
+   "address": "Π. Κουντουριώτου 51, Περαία",
+   "area": "Περαία",
+   "city": "Θεσσαλονίκη",
+   "phone": "2392 075510",
+   "instagram": "ta_thalassopoulia",
+   "delivery": [],
+   "tags": [
+    "greek",
+    "seafood"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5098582,22.9274607",
+   "description": "Ελληνικό εστιατόριο στην περιοχή Περαία. Θαλασσινά. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,4 από 5.800 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DbnDdGxMmGz"
+   ],
+   "google_rating": "4,4 (5.800)",
+   "google_category": "Ελληνικό εστιατόριο",
+   "lat": 40.5098582,
+   "lng": 22.9274607,
+   "note": "θαλασσινά"
   },
   {
    "id": "ta-tria-goyroynakia",
@@ -3788,17 +4687,21 @@
    "instagram": "ta_tria.gourounakia",
    "delivery": [],
    "tags": [
+    "cheap",
     "greek"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.637102,22.939976",
-   "description": "Εστιατόριο στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,6 από 3.153 κριτικές.",
+   "description": "Εστιατόριο στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,6 από 3.153 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,6 (3.153)",
    "google_category": "Εστιατόριο",
    "website": "https://www.tatriagourounakia.gr/el/",
@@ -3828,6 +4731,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "De2DFHAO6pr"
+   ],
    "google_rating": "4,6 (281)",
    "google_category": "Εστιατόριο χωριάτικης κουζίνας",
    "lat": 40.5488918,
@@ -3856,6 +4762,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DaTPelJNXGy"
+   ],
    "google_rating": "4,3 (1.467)",
    "google_category": "Εστιατόριο",
    "lat": 39.9417461,
@@ -3879,13 +4788,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6172915,22.97743",
-   "description": "Μεζεδοπωλείο στην περιοχή Τούμπα. Σουβλάκια, ψησταριά · οικογενειακό ταβερνάκι (2η διεύθυνση στο post). Θα βρεις: ψητά, μεζέδες, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,8 από 775 κριτικές.",
+   "description": "Μεζεδοπωλείο στην περιοχή Τούμπα. Σουβλάκια, ψησταριά, οικογενειακό ταβερνάκι (2η διεύθυνση στο post). Θα βρεις: ψητά, μεζέδες, σουβλάκια/γύρο. Βαθμολογία Google ★ 4,8 από 775 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dd_ngoiNySa",
+    "DWW0lt3DeMS"
+   ],
    "google_rating": "4,8 (775)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.6172915,
@@ -3914,6 +4827,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZsV-tstXr_"
+   ],
    "google_rating": "4,4 (2.825)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.677026,
@@ -3936,13 +4852,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6737067,22.9155312",
-   "description": "Μεζεδοπωλείο στην περιοχή Εύοσμος. Μεζεδοπωλείο, οικονομικό · ~19€/άτομο. Θα βρεις: μεζέδες. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 1.693 κριτικές.",
+   "description": "Μεζεδοπωλείο στην περιοχή Εύοσμος. Μεζεδοπωλείο, οικονομικό, ~19€/άτομο. Θα βρεις: μεζέδες. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,7 από 1.693 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dfxb9KwNQjX",
+    "DeG7x30Ot1Z"
+   ],
    "google_rating": "4,7 (1.693)",
    "google_category": "Μεζεδοπωλείο",
    "lat": 40.6737067,
@@ -3960,17 +4880,21 @@
    "instagram": "tsarouchas_thessaloniki",
    "delivery": [],
    "tags": [
+    "cheap",
     "greek"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6386414,22.9451327",
-   "description": "Ελληνικό εστιατόριο στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,4 από 3.907 κριτικές.",
+   "description": "Ελληνικό εστιατόριο στη Θεσσαλονίκη. Συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,4 από 3.907 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,4 (3.907)",
    "google_category": "Ελληνικό εστιατόριο",
    "lat": 40.6386414,
@@ -4000,6 +4924,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgNKLUfupmo"
+   ],
    "google_rating": "4,4 (2.494)",
    "google_category": "Εστιατόριο",
    "lat": 40.6349761,
@@ -4029,6 +4956,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DU_I0YDDIYQ"
+   ],
    "google_rating": "4,2 (1.038)",
    "google_category": "Ιχθυοπωλείο",
    "website": "http://www.epsaras.gr/",
@@ -4060,6 +4990,10 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DecOqx7NRQg",
+    "DgPZahXxl61"
+   ],
    "google_rating": "4,7 (1.138)",
    "google_category": "Εστιατόριο με θαλασσινά",
    "lat": 40.6123431,
@@ -4070,24 +5004,31 @@
    "id": "psarotaverna-aigli",
    "name": "Ψαροταβέρνα Αίγλη",
    "category": "taverna",
-   "address": "παραλία Περαίας",
+   "address": "Π. Κουντουριώτου 63, Περαία",
    "area": "Περαία",
    "city": "Θεσσαλονίκη",
-   "phone": "",
+   "phone": "2392 022344",
    "instagram": "aigli_fish_restaurant",
    "delivery": [],
    "tags": [
     "seafood"
    ],
    "region": "Θεσσαλονίκη",
-   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%A8%CE%B1%CF%81%CE%BF%CF%84%CE%B1%CE%B2%CE%AD%CF%81%CE%BD%CE%B1%20%CE%91%CE%AF%CE%B3%CE%BB%CE%B7%2C%20%CF%80%CE%B1%CF%81%CE%B1%CE%BB%CE%AF%CE%B1%20%CE%A0%CE%B5%CF%81%CE%B1%CE%AF%CE%B1%CF%82%2C%20%CE%A0%CE%B5%CF%81%CE%B1%CE%AF%CE%B1%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Ταβέρνες & Μεζεδοπωλεία στην περιοχή Περαία. Ψαροταβέρνα. Θα βρεις: θαλασσινά.",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5089783,22.9244476",
+   "description": "Εστιατόριο με θαλασσινά στην περιοχή Περαία. Ψαροταβέρνα. Θα βρεις: θαλασσινά. Βαθμολογία Google ★ 4,2 από 107 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
-    "phone": false,
-    "verified": false
+    "phone": true,
+    "verified": true
    },
+   "media": [
+    "DM8MabqIbRo"
+   ],
+   "google_rating": "4,2 (107)",
+   "google_category": "Εστιατόριο με θαλασσινά",
+   "lat": 40.5089783,
+   "lng": 22.9244476,
    "note": "ψαροταβέρνα"
   },
   {
@@ -4113,12 +5054,44 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZdFfM3tStw"
+   ],
    "google_rating": "4,7 (1.031)",
    "google_category": "Εστιατόριο ψησταριά",
    "website": "http://www.souvlakidiogenis-agiosprodromos.gr/",
    "lat": 40.4651899,
    "lng": 23.3763561,
    "note": "ψησταριά χωριού, σουβλάκια"
+  },
+  {
+   "id": "joe-s-ice-cream",
+   "name": "Joe's Ice Cream",
+   "category": "sweets",
+   "address": "",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "joesicecream.skg",
+   "delivery": [],
+   "tags": [
+    "crepes",
+    "ice-cream",
+    "pastry"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Joe%27s%20Ice%20Cream%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
+   "description": "Ζαχαροπλαστεία · Γλυκά · Κρέπες στη Θεσσαλονίκη. Παγωτό. Θα βρεις: κρέπες, γλυκά.",
+   "photos": [],
+   "status": {
+    "address": false,
+    "phone": false,
+    "verified": false
+   },
+   "media": [
+    "DaH0A2SMRur"
+   ],
+   "note": "παγωτό"
   },
   {
    "id": "master-crepe",
@@ -4136,13 +5109,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.63369,22.9540109",
-   "description": "Εστιατόριο φαστ φουντ στην περιοχή Κέντρο. Κρέπες, αλμυρές με pulled pork & ιαπωνικές. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,7 από 29 κριτικές.",
+   "description": "Εστιατόριο φαστ φουντ στο κέντρο της Θεσσαλονίκης. Κρέπες, αλμυρές με pulled pork & ιαπωνικές. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,7 από 29 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgIpRw-NLgG"
+   ],
    "google_rating": "4,7 (29)",
    "google_category": "Εστιατόριο φαστ φουντ",
    "lat": 40.63369,
@@ -4172,6 +5148,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSDekIdDVK_"
+   ],
    "google_rating": "4,8 (49)",
    "google_category": "Καφετέρια",
    "lat": 40.6008135,
@@ -4200,6 +5179,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdPGTbxuB3e"
+   ],
    "google_rating": "4,6 (267)",
    "google_category": "Κρεπερί",
    "lat": 40.6212875,
@@ -4218,17 +5200,21 @@
    "delivery": [],
    "tags": [
     "asian",
+    "crepes",
     "pastry"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6306112,22.9512261",
-   "description": "Ζαχαροπλαστεία · Γλυκά · Κρέπες στην περιοχή Κέντρο. Ιαπωνικά γλυκά, crème brûlée. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,4 από 268 κριτικές.",
+   "description": "Ζαχαροπλαστεία · Γλυκά · Κρέπες στο κέντρο της Θεσσαλονίκης. Ιαπωνικά γλυκά, crème brûlée. Θα βρεις: ασιατική κουζίνα, κρέπες. Βαθμολογία Google ★ 4,4 από 268 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSQNjicjSCm"
+   ],
    "google_rating": "4,4 (268)",
    "lat": 40.6306112,
    "lng": 22.9512261,
@@ -4250,13 +5236,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6301215,22.9516442",
-   "description": "Ιαπωνικό εστιατόριο στην περιοχή Κέντρο. Ιαπωνικό cheesecake, fluffy pancakes · ιαπωνικά fluffy pancakes. Θα βρεις: ασιατική κουζίνα, brunch. Βαθμολογία Google ★ 4,0 από 216 κριτικές.",
+   "description": "Ιαπωνικό εστιατόριο στο κέντρο της Θεσσαλονίκης. Ιαπωνικό cheesecake, fluffy pancakes, ιαπωνικά fluffy pancakes. Θα βρεις: ασιατική κουζίνα, brunch. Βαθμολογία Google ★ 4,0 από 216 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dey6QK6uzsh",
+    "DYZ0ZXntQIm"
+   ],
    "google_rating": "4,0 (216)",
    "google_category": "Ιαπωνικό εστιατόριο",
    "lat": 40.6301215,
@@ -4278,13 +5268,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6345497,22.9389374",
-   "description": "Ζαχαροπλαστείο στην περιοχή Κέντρο. Σουφλέ, pastry. Θα βρεις: γλυκά. Βαθμολογία Google ★ 4,5 από 585 κριτικές.",
+   "description": "Ζαχαροπλαστείο στο κέντρο της Θεσσαλονίκης. Σουφλέ, pastry. Θα βρεις: γλυκά. Βαθμολογία Google ★ 4,5 από 585 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DTa5u4xjROU"
+   ],
    "google_rating": "4,5 (585)",
    "google_category": "Ζαχαροπλαστείο",
    "lat": 40.6345497,
@@ -4302,17 +5295,21 @@
    "instagram": "sugarela",
    "delivery": [],
    "tags": [
+    "cheap",
     "pastry"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6282873,22.9491942",
-   "description": "Πατισερί στη Θεσσαλονίκη. Cookies, brookie, carrot cake. Θα βρεις: γλυκά. Βαθμολογία Google ★ 4,8 από 3.266 κριτικές.",
+   "description": "Πατισερί στη Θεσσαλονίκη. Cookies, brookie, carrot cake. Θα βρεις: γλυκά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 3.266 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "De1WhiPu_tq"
+   ],
    "google_rating": "4,8 (3.266)",
    "google_category": "Πατισερί",
    "website": "http://www.sugarela.gr/",
@@ -4343,11 +5340,45 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfpTKSmukfB"
+   ],
    "google_rating": "4,6 (94)",
    "google_category": "Κατάστημα μπισκότων",
    "lat": 40.6017646,
    "lng": 22.9659475,
    "note": "ροζ καφέ-εργαστήριο ζαχαροπλαστικής, cookie pies"
+  },
+  {
+   "id": "zannas-glyka",
+   "name": "Ζάννας Γλυκά",
+   "category": "sweets",
+   "address": "Καρόλου Ντηλ 29, Θεσσαλονίκη",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 405 4727",
+   "instagram": "zannasglyka",
+   "delivery": [],
+   "tags": [
+    "pastry"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6331269,22.9437734",
+   "description": "Ζαχαροπλαστείο στη Θεσσαλονίκη. Γλυκά. Βαθμολογία Google ★ 4,7 από 273 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DXZThbVjCYx"
+   ],
+   "google_rating": "4,7 (273)",
+   "google_category": "Ζαχαροπλαστείο",
+   "lat": 40.6331269,
+   "lng": 22.9437734,
+   "note": "γλυκά"
   },
   {
    "id": "krepes-toy-valanti",
@@ -4373,6 +5404,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DMnqJ3EI79I"
+   ],
    "google_rating": "4,5 (487)",
    "google_category": "Ολοήμερο εστιατόριο",
    "lat": 40.5690021,
@@ -4381,7 +5415,7 @@
   },
   {
    "id": "miltos-patisserie",
-   "name": "Μίλτος Patisserie",
+   "name": "Μίλτος Patisserie (Τσιμισκή)",
    "category": "sweets",
    "address": "Τσιμισκή 82, Θεσσαλονίκη",
    "area": "Κέντρο",
@@ -4395,13 +5429,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6306923,22.94601",
-   "description": "Αρτοποιείο - Ζαχαροπλαστείο στην περιοχή Κέντρο. Ζαχαροπλαστείο, σοκολατίνα. Θα βρεις: γλυκά, πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,4 από 672 κριτικές.",
+   "description": "Αρτοποιείο - Ζαχαροπλαστείο στο κέντρο της Θεσσαλονίκης. Ζαχαροπλαστείο, σοκολατίνα. Θα βρεις: γλυκά, πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,4 από 672 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "De7Z0d5N01f"
+   ],
    "google_rating": "4,4 (672)",
    "google_category": "Αρτοποιείο - Ζαχαροπλαστείο",
    "website": "https://miltos.gr/",
@@ -4432,6 +5469,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeHUkVft6eY"
+   ],
    "google_rating": "4,4 (582)",
    "google_category": "Αρτοποιείο - Ζαχαροπλαστείο",
    "website": "https://miltos.gr/",
@@ -4461,6 +5501,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeJgBlfuEwG"
+   ],
    "google_rating": "4,9 (129)",
    "google_category": "Κατάστημα ξηρών καρπών",
    "website": "http://www.nettos.gr/",
@@ -4479,17 +5522,21 @@
    "instagram": "",
    "delivery": [],
    "tags": [
+    "cheap",
     "ice-cream"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6316705,22.951101",
-   "description": "Παγωτά στην περιοχή Ναυαρίνου. Παγωτό μηχανής, τρίγωνα Πανοράματος, Yogo frozen yogurt. Βαθμολογία Google ★ 4,8 από 387 κριτικές.",
+   "description": "Παγωτά στην περιοχή Ναυαρίνου. Παγωτό μηχανής, τρίγωνα Πανοράματος, Yogo frozen yogurt. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,8 από 387 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbljlZgNJkd"
+   ],
    "google_rating": "4,8 (387)",
    "google_category": "Παγωτά",
    "lat": 40.6316705,
@@ -4511,19 +5558,24 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6281199,22.948335",
-   "description": "Πατισερί στη Θεσσαλονίκη. Ζαχαροπλαστείο, καραμελωμένη σφολιάτα, προφιτερόλ. Θα βρεις: γλυκά. Βαθμολογία Google ★ 4,2 από 747 κριτικές.",
+   "description": "Πατισερί στη Θεσσαλονίκη. Ζαχαροπλαστείο, καραμελωμένη σφολιάτα, προφιτερόλ, παριζιάνα προφιτερόλ, γαλλικά γλυκά. Βαθμολογία Google ★ 4,2 από 747 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfCQTGMuged",
+    "Dd_C5xQRyFc",
+    "DaPfDJPsExe"
+   ],
    "google_rating": "4,2 (747)",
    "google_category": "Πατισερί",
    "website": "http://www.papasotiriou.com.gr/",
    "lat": 40.6281199,
    "lng": 22.948335,
-   "note": "ζαχαροπλαστείο, καραμελωμένη σφολιάτα, προφιτερόλ"
+   "note": "ζαχαροπλαστείο, καραμελωμένη σφολιάτα, προφιτερόλ · παριζιάνα προφιτερόλ · γαλλικά γλυκά"
   },
   {
    "id": "stin-platsa",
@@ -4547,6 +5599,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DNkmF7jIh2g"
+   ],
    "google_rating": "4,3 (182)",
    "google_category": "Ψητοπωλείο-μπριζολάδικο",
    "lat": 37.0712213,
@@ -4569,13 +5624,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.639478,22.9395357",
-   "description": "Ζαχαροπλαστείο στην περιοχή Κέντρο. Γαλακτομπούρεκο, καζάν ντιπί, παραδοσιακά γλυκά. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,7 από 523 κριτικές.",
+   "description": "Ζαχαροπλαστείο στο κέντρο της Θεσσαλονίκης. Γαλακτομπούρεκο, καζάν ντιπί, παραδοσιακά γλυκά. Θα βρεις: ελληνική κουζίνα. Βαθμολογία Google ★ 4,7 από 523 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRuqsUYDSK7"
+   ],
    "google_rating": "4,7 (523)",
    "google_category": "Ζαχαροπλαστείο",
    "website": "https://stratistrigona.gr/",
@@ -4598,13 +5656,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6341638,22.936158",
-   "description": "Νυκτερινό κέντρο στην περιοχή Κέντρο. Brunch, street food. Βαθμολογία Google ★ 3,9 από 260 κριτικές.",
+   "description": "Νυκτερινό κέντρο στο κέντρο της Θεσσαλονίκης. Brunch, street food. Βαθμολογία Google ★ 3,9 από 260 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": true
    },
+   "media": [
+    "DT0tjIGDf1F"
+   ],
    "google_rating": "3,9 (260)",
    "google_category": "Νυκτερινό κέντρο",
    "lat": 40.6341638,
@@ -4628,13 +5689,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6302533,22.9450639",
-   "description": "Μπαρ στην περιοχή Κέντρο. Coffee & brunch. Θα βρεις: καφέ, ποτό/cocktails. Βαθμολογία Google ★ 4,7 από 108 κριτικές.",
+   "description": "Μπαρ στο κέντρο της Θεσσαλονίκης. Coffee & brunch. Θα βρεις: καφέ, ποτό/cocktails. Βαθμολογία Google ★ 4,7 από 108 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DXpNLbaDWsc"
+   ],
    "google_rating": "4,7 (108)",
    "google_category": "Μπαρ",
    "lat": 40.6302533,
@@ -4664,6 +5728,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DeTqWqFulLK"
+   ],
    "google_rating": "3,7 (848)",
    "google_category": "Εστιατόριο",
    "website": "https://aristotel.gr/",
@@ -4694,6 +5761,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbvpIQJNEPN"
+   ],
    "google_rating": "4,9 (45)",
    "google_category": "Μπαρ",
    "lat": 40.6720821,
@@ -4712,18 +5782,22 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "cheap",
     "chicken",
     "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6582885,22.9325481",
-   "description": "Μπαρ στη Θεσσαλονίκη. Brunch, breakfast, κοτόπουλο. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,6 από 3.321 κριτικές.",
+   "description": "Μπαρ στη Θεσσαλονίκη. Brunch, breakfast, κοτόπουλο. Θα βρεις: ποτό/cocktails. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,6 από 3.321 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSAywj7jUX6"
+   ],
    "google_rating": "4,6 (3.321)",
    "google_category": "Μπαρ",
    "lat": 40.6582885,
@@ -4741,22 +5815,27 @@
    "instagram": "bannie.popup",
    "delivery": [],
    "tags": [
-    "coffee"
+    "coffee",
+    "pastry"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6393658,22.9437819",
-   "description": "Καφετέρια στην περιοχή Κέντρο. Καφέ, study, after work. Βαθμολογία Google ★ 4,7 από 84 κριτικές.",
+   "description": "Καφετέρια στο κέντρο της Θεσσαλονίκης. Καφέ, study, after work, cookies. Θα βρεις: γλυκά. Βαθμολογία Google ★ 4,7 από 84 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": true
    },
+   "media": [
+    "Dd1xapyNpuC",
+    "DYy2cdnsfTa"
+   ],
    "google_rating": "4,7 (84)",
    "google_category": "Καφετέρια",
    "lat": 40.6393658,
    "lng": 22.9437819,
-   "note": "καφέ, study, after work"
+   "note": "καφέ, study, after work · cookies"
   },
   {
    "id": "bel-mondo-cafe-bistro",
@@ -4781,6 +5860,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DQ7PgyxjbbC"
+   ],
    "google_rating": "4,6 (299)",
    "google_category": "Bar & Grill",
    "lat": 40.7306262,
@@ -4804,13 +5886,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6351978,22.9451282",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. Ταράτσα, ζυμαρικά, κοτόπουλο. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,2 από 17 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. Ταράτσα, ζυμαρικά, κοτόπουλο. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,2 από 17 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": true
    },
+   "media": [
+    "DMf-tPuIBFL"
+   ],
    "google_rating": "4,2 (17)",
    "google_category": "Εστιατόριο",
    "lat": 40.6351978,
@@ -4832,13 +5917,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6314233,22.9482401",
-   "description": "Ολοήμερο εστιατόριο στην περιοχή Κέντρο. Brunch, αυγά. Βαθμολογία Google ★ 4,7 από 4.911 κριτικές.",
+   "description": "Ολοήμερο εστιατόριο στο κέντρο της Θεσσαλονίκης. Brunch, αυγά. Βαθμολογία Google ★ 4,7 από 4.911 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DQmcrALjfDN"
+   ],
    "google_rating": "4,7 (4.911)",
    "google_category": "Ολοήμερο εστιατόριο",
    "website": "https://www.brunchsin.gr/",
@@ -4862,13 +5950,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6324554,22.9477307",
-   "description": "Παμπ στην περιοχή Κέντρο. Brunch, αυγά, pancakes. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,6 από 2.537 κριτικές.",
+   "description": "Παμπ στο κέντρο της Θεσσαλονίκης. Brunch, αυγά, pancakes. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,6 από 2.537 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DOGzZBRjAHy"
+   ],
    "google_rating": "4,6 (2.537)",
    "google_category": "Παμπ",
    "lat": 40.6324554,
@@ -4890,13 +5981,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6326322,22.9476876",
-   "description": "Εστιατόριο στην περιοχή Κέντρο. Brunch, breakfast, αυγά. Βαθμολογία Google ★ 4,6 από 467 κριτικές.",
+   "description": "Εστιατόριο στο κέντρο της Θεσσαλονίκης. Brunch, breakfast, αυγά. Βαθμολογία Google ★ 4,6 από 467 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdRowZeNE7Q"
+   ],
    "google_rating": "4,6 (467)",
    "google_category": "Εστιατόριο",
    "website": "http://www.bunnytail.gr/",
@@ -4926,6 +6020,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZNRbiONJHN"
+   ],
    "google_rating": "4,0 (634)",
    "google_category": "Ανοικτή πισίνα",
    "lat": 40.7338668,
@@ -4955,6 +6052,10 @@
     "phone": false,
     "verified": true
    },
+   "media": [
+    "DZnaJp1tm9E",
+    "DQFI5bljasv"
+   ],
    "google_rating": "4,3 (193)",
    "google_category": "Καφετέρια",
    "lat": 40.6328873,
@@ -4973,17 +6074,21 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "cheap",
     "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.554466,22.978834",
-   "description": "Κλαμπ στην περιοχή Πυλαία. Brunch, pancakes. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,4 από 379 κριτικές.",
+   "description": "Κλαμπ στην περιοχή Πυλαία. Brunch, pancakes. Θα βρεις: ποτό/cocktails. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,4 από 379 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZxhGKVtkgK"
+   ],
    "google_rating": "4,4 (379)",
    "google_category": "Κλαμπ",
    "lat": 40.554466,
@@ -5002,17 +6107,21 @@
    "delivery": [],
    "tags": [
     "asian",
-    "brunch"
+    "brunch",
+    "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6103434,22.9499516",
-   "description": "Πολυτελές εστιατόριο στην περιοχή Νέα Παραλία. Brunch, bao bun, pancakes. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,3 από 7.463 κριτικές.",
+   "description": "Πολυτελές εστιατόριο στην περιοχή Νέα Παραλία. Brunch, bao bun, pancakes. Θα βρεις: ασιατική κουζίνα. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,3 από 7.463 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DRz8tSJDZix"
+   ],
    "google_rating": "4,3 (7.463)",
    "google_category": "Πολυτελές εστιατόριο",
    "website": "http://www.cielbar.gr/",
@@ -5031,17 +6140,21 @@
    "instagram": "doragon_cafe",
    "delivery": [],
    "tags": [
+    "cheap",
     "coffee"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6874785,22.9526469",
-   "description": "Καφετέρια με σοκολάτα στην περιοχή Ευκαρπία. Θεματικό καφέ (Stranger Things κ.ά.). Βαθμολογία Google ★ 4,6 από 3.264 κριτικές.",
+   "description": "Καφετέρια με σοκολάτα στην περιοχή Ευκαρπία. Θεματικό καφέ (Stranger Things κ.ά.). Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 4,6 από 3.264 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dd3nFDPuHcx"
+   ],
    "google_rating": "4,6 (3.264)",
    "google_category": "Καφετέρια με σοκολάτα",
    "lat": 40.6874785,
@@ -5064,18 +6177,22 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6308563,22.9480985",
-   "description": "Ολοήμερο εστιατόριο στην περιοχή Ναυαρίνου. Brunch, ιαπωνικά fluffy pancakes. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,3 από 782 κριτικές.",
+   "description": "Ολοήμερο εστιατόριο στην περιοχή Ναυαρίνου. Brunch, ιαπωνικά fluffy pancakes, ιαπωνικά pancakes. Θα βρεις: ασιατική κουζίνα. Βαθμολογία Google ★ 4,3 από 782 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DYxAn_1NXHU",
+    "Ded67s_Rsi8"
+   ],
    "google_rating": "4,3 (782)",
    "google_category": "Ολοήμερο εστιατόριο",
    "lat": 40.6308563,
    "lng": 22.9480985,
-   "note": "brunch, ιαπωνικά fluffy pancakes"
+   "note": "brunch, ιαπωνικά fluffy pancakes · ιαπωνικά pancakes"
   },
   {
    "id": "harry-s",
@@ -5099,6 +6216,9 @@
     "phone": false,
     "verified": true
    },
+   "media": [
+    "DPmPRGADfPB"
+   ],
    "google_rating": "4,5 (95)",
    "google_category": "Ολοήμερο εστιατόριο",
    "lat": 40.630984,
@@ -5127,6 +6247,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfE7kpPOjHb"
+   ],
    "google_rating": "4,5 (1.263)",
    "google_category": "Ξενοδοχείο",
    "website": "http://www.hotel-lingos.gr/",
@@ -5156,6 +6279,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dc57vZ4O7ph"
+   ],
    "google_rating": "4,7 (84)",
    "google_category": "Καφετέρια",
    "website": "https://hugcafe.gr/",
@@ -5187,6 +6313,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dft6fBYOFOS"
+   ],
    "google_rating": "4,6 (76)",
    "google_category": "Καφετέρια",
    "lat": 40.6327392,
@@ -5217,6 +6346,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgCzJDcOWKf"
+   ],
    "google_rating": "4,7 (2.563)",
    "google_category": "Καφετέρια",
    "website": "https://judahclub.com/",
@@ -5248,6 +6380,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Da0mqBqti7J"
+   ],
    "google_rating": "4,5 (209)",
    "google_category": "Μπαρ με ναργιλέ",
    "lat": 40.6125967,
@@ -5277,6 +6412,10 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dc1co_DN5Xk",
+    "DeJXIIaxDEg"
+   ],
    "google_rating": "4,6 (492)",
    "google_category": "Καφετέρια",
    "lat": 40.6034387,
@@ -5306,6 +6445,10 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZXoyP5tydZ",
+    "DdVxcAVRi7D"
+   ],
    "google_rating": "3,2 (453)",
    "google_category": "Κοκτέιλ μπαρ",
    "lat": 40.635718,
@@ -5336,12 +6479,47 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DMN2zjsoMFs"
+   ],
    "google_rating": "4,7 (115)",
    "google_category": "Καφετέρια",
    "website": "https://www.mazisu.gr/",
    "lat": 40.5574907,
    "lng": 23.0116531,
    "note": "αλυσίδα boutique cafe, πίτσα, παγωτό"
+  },
+  {
+   "id": "milk-street-coffee",
+   "name": "Milk Street Coffee",
+   "category": "cafe",
+   "address": "Κύπρου 81, Λαμία",
+   "area": "Λαμία",
+   "city": "Θεσσαλονίκη",
+   "phone": "2231 020026",
+   "instagram": "milk_streetcoffee",
+   "delivery": [],
+   "tags": [
+    "coffee"
+   ],
+   "region": "Εκτός πόλης",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=38.8938592,22.4298073",
+   "description": "Καφετέρια στην περιοχή Λαμία. Street coffee (Λαμία). Θα βρεις: καφέ. Βαθμολογία Google ★ 4,6 από 170 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "Dfji1c5xTck"
+   ],
+   "google_rating": "4,6 (170)",
+   "google_category": "Καφετέρια",
+   "website": "http://www.milkstreetcoffee.gr/",
+   "lat": 38.8938592,
+   "lng": 22.4298073,
+   "note": "street coffee (Λαμία)"
   },
   {
    "id": "oskars-cafe",
@@ -5360,13 +6538,17 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6411877,22.9417155",
-   "description": "Καφετέρια στην περιοχή Κέντρο. Πρωινό 1,5€–3€, σπιτικά · μπουγάτσα, brioche, ανοιχτά από 6:00. Θα βρεις: brunch, καφέ, πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,9 από 256 κριτικές.",
+   "description": "Καφετέρια στο κέντρο της Θεσσαλονίκης. Πρωινό 1, 5€–3€, σπιτικά, μπουγάτσα, brioche, ανοιχτά από 6:00. Θα βρεις: brunch, καφέ, πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,9 από 256 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfsGtPxOpEp",
+    "DO32e__DZHx"
+   ],
    "google_rating": "4,9 (256)",
    "google_category": "Καφετέρια",
    "lat": 40.6411877,
@@ -5385,18 +6567,22 @@
    "delivery": [],
    "tags": [
     "brunch",
+    "cheap",
     "italian",
     "view"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.627226,22.9477827",
-   "description": "Ιταλικό εστιατόριο στην περιοχή Παραλία. Brunch 10€ μπροστά στη θάλασσα, 7/7. Θα βρεις: ιταλική κουζίνα. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,3 από 3.194 κριτικές.",
+   "description": "Ιταλικό εστιατόριο στην περιοχή Παραλία. Brunch 10€ μπροστά στη θάλασσα, 7/7. Θα βρεις: ιταλική κουζίνα. Ξεχωρίζει για ωραία θέα, καλές τιμές. Βαθμολογία Google ★ 4,3 από 3.194 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DewT3doutuD"
+   ],
    "google_rating": "4,3 (3.194)",
    "google_category": "Ιταλικό εστιατόριο",
    "website": "https://www.padrino.gr/",
@@ -5419,13 +6605,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6383367,22.9384448",
-   "description": "Παμπ στην περιοχή Κέντρο. Pub, quiz nights. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,8 από 624 κριτικές.",
+   "description": "Παμπ στο κέντρο της Θεσσαλονίκης. Pub, quiz nights. Θα βρεις: ποτό/cocktails. Βαθμολογία Google ★ 4,8 από 624 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DdjvVPvNj5N"
+   ],
    "google_rating": "4,8 (624)",
    "google_category": "Παμπ",
    "lat": 40.6383367,
@@ -5454,6 +6643,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Db_IXYNtVze"
+   ],
    "google_rating": "4,9 (227)",
    "google_category": "Εστιατόριο",
    "lat": 37.1821298,
@@ -5475,13 +6667,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6307022,22.9510974",
-   "description": "Καφετέρια στην περιοχή Κέντρο. Coffee & workspace, study. Θα βρεις: καφέ. Βαθμολογία Google ★ 4,0 από 87 κριτικές.",
+   "description": "Καφετέρια στο κέντρο της Θεσσαλονίκης. Coffee & workspace, study. Θα βρεις: καφέ. Βαθμολογία Google ★ 4,0 από 87 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DQ92W7vjese"
+   ],
    "google_rating": "4,0 (87)",
    "google_category": "Καφετέρια",
    "lat": 40.6307022,
@@ -5499,6 +6694,7 @@
    "instagram": "tarde.bar",
    "delivery": [],
    "tags": [
+    "cheap",
     "drinks",
     "pizza",
     "seafood",
@@ -5506,13 +6702,16 @@
    ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.4084459,22.8933689",
-   "description": "Μπαρ στην περιοχή Επανομή. Αυλή δίπλα στη θάλασσα, γαρίδες, πίτσα. Θα βρεις: ποτό/cocktails, θαλασσινά. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,8 από 334 κριτικές.",
+   "description": "Μπαρ στην περιοχή Επανομή. Αυλή δίπλα στη θάλασσα, γαρίδες, πίτσα. Θα βρεις: ποτό/cocktails, θαλασσινά. Ξεχωρίζει για ωραία θέα, καλές τιμές. Βαθμολογία Google ★ 4,8 από 334 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DNBYIFXonbR"
+   ],
    "google_rating": "4,8 (334)",
    "google_category": "Μπαρ",
    "lat": 40.4084459,
@@ -5543,11 +6742,43 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DM-zd6roXrj"
+   ],
    "google_rating": "4,5 (1.118)",
    "google_category": "Καφετέρια",
    "lat": 40.5046219,
    "lng": 22.9080334,
    "note": "ταράτσα με θέα θάλασσα, γαρίδες"
+  },
+  {
+   "id": "vibe",
+   "name": "Vibe",
+   "category": "cafe",
+   "address": "",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "vibe.skg",
+   "delivery": [],
+   "tags": [
+    "brunch",
+    "coffee",
+    "drinks"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Vibe%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
+   "description": "Καφέ · Brunch · Bar στη Θεσσαλονίκη. Healthy spot στη Ροτόντα. Θα βρεις: brunch, καφέ, ποτό/cocktails.",
+   "photos": [],
+   "status": {
+    "address": false,
+    "phone": false,
+    "verified": false
+   },
+   "media": [
+    "DetVcA-xUe_"
+   ],
+   "note": "healthy spot στη Ροτόντα"
   },
   {
    "id": "anasa-the-spot",
@@ -5572,6 +6803,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Daib7egtZa7"
+   ],
    "google_rating": "4,6 (134)",
    "google_category": "Μπαρ",
    "lat": 40.6601539,
@@ -5601,6 +6835,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Dcnj1SjtSX1"
+   ],
    "google_rating": "4,4 (5.705)",
    "google_category": "Μπαρ",
    "lat": 40.6567126,
@@ -5620,18 +6857,22 @@
    "tags": [
     "brunch",
     "coffee",
+    "drinks",
     "pasta",
     "pizza"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9B%CE%B9%CE%BC%CE%AC%CE%BD%CE%B9%2C%20%CE%BC%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%AC%20%CF%83%CF%84%CE%BF%20%CE%BB%CE%B9%CE%BC%CE%AC%CE%BD%CE%B9%2C%20%CE%9B%CE%B9%CE%BC%CE%AC%CE%BD%CE%B9%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Καφέ · Brunch · Bar στην περιοχή Λιμάνι. Brunch, καφές, ποτό, πίτσα, ζυμαρικά.",
+   "description": "Καφέ · Brunch · Bar στην περιοχή Λιμάνι. Brunch, καφές, ποτό, πίτσα, ζυμαρικά. Θα βρεις: ποτό/cocktails.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "Dctk--0tjkA"
+   ],
    "note": "brunch, καφές, ποτό, πίτσα, ζυμαρικά"
   },
   {
@@ -5659,6 +6900,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Df7pIS3oUYV"
+   ],
    "google_rating": "4,4 (1.266)",
    "google_category": "Ολοήμερο εστιατόριο",
    "website": "https://lofosmenu.gr/",
@@ -5677,17 +6921,22 @@
    "instagram": "mazi_bar.skg",
    "delivery": [],
    "tags": [
+    "brunch",
+    "coffee",
     "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9C%CE%B1%CE%B6%CE%AF%20Bar%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Καφέ · Brunch · Bar στη Θεσσαλονίκη. Bar/club από τις 21:00. Θα βρεις: ποτό/cocktails.",
+   "description": "Καφέ · Brunch · Bar στη Θεσσαλονίκη. Bar/club από τις 21:00. Θα βρεις: brunch, καφέ, ποτό/cocktails.",
    "photos": [],
    "status": {
     "address": false,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DehgbDgObbd"
+   ],
    "note": "bar/club από τις 21:00"
   },
   {
@@ -5701,18 +6950,50 @@
    "instagram": "plateiatheatrou",
    "delivery": [],
    "tags": [
-    "brunch"
+    "brunch",
+    "coffee",
+    "drinks"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1%20%CE%98%CE%B5%CE%AC%CF%84%CF%81%CE%BF%CF%85%2C%20%CE%BC%CF%80%CF%81%CE%BF%CF%83%CF%84%CE%AC%20%CF%83%CF%84%CE%BF%CE%BD%20%CE%9B%CE%B5%CF%85%CE%BA%CF%8C%20%CE%A0%CF%8D%CF%81%CE%B3%CE%BF%2C%20%CE%9B%CE%B5%CF%85%CE%BA%CF%8C%CF%82%20%CE%A0%CF%8D%CF%81%CE%B3%CE%BF%CF%82%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Καφέ · Brunch · Bar στην περιοχή Λευκός Πύργος. Brunch 8,5€.",
+   "description": "Καφέ · Brunch · Bar στην περιοχή Λευκός Πύργος. Brunch 8, 5€. Θα βρεις: καφέ, ποτό/cocktails.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DdG-etHsHqS"
+   ],
    "note": "brunch 8,5€"
+  },
+  {
+   "id": "boogatsa",
+   "name": "Boogatsa",
+   "category": "bakery",
+   "address": "",
+   "area": "Θεσσαλονίκη",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "boogatsa_skg",
+   "delivery": [],
+   "tags": [
+    "pie"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Boogatsa%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
+   "description": "Φούρνοι · Πίτες · Μπουγάτσα στη Θεσσαλονίκη. Μπουγάτσα με θεσσαλονικιώτικη πινελιά. Θα βρεις: πίτες/μπουγάτσα.",
+   "photos": [],
+   "status": {
+    "address": false,
+    "phone": false,
+    "verified": false
+   },
+   "media": [
+    "Dd555zORMc9"
+   ],
+   "note": "μπουγάτσα με θεσσαλονικιώτικη πινελιά"
   },
   {
    "id": "senol",
@@ -5731,13 +7012,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6316551,22.9479841",
-   "description": "Αρτοποιείο - Ζαχαροπλαστείο στην περιοχή Κέντρο. Croissant, παγωτό, focaccia. Θα βρεις: γλυκά, πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,6 από 1.621 κριτικές.",
+   "description": "Αρτοποιείο - Ζαχαροπλαστείο στο κέντρο της Θεσσαλονίκης. Croissant, παγωτό, focaccia. Θα βρεις: γλυκά, πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,6 από 1.621 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DLxmdNvIxUk"
+   ],
    "google_rating": "4,6 (1.621)",
    "google_category": "Αρτοποιείο - Ζαχαροπλαστείο",
    "lat": 40.6316551,
@@ -5766,11 +7050,45 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfVKpmQtlQu"
+   ],
    "google_rating": "4,9 (133)",
    "google_category": "Τυρόπιτες - είδη σφολιάτας",
    "lat": 40.6323868,
    "lng": 22.950582,
    "note": "25 είδη χειροποίητης πίτας"
+  },
+  {
+   "id": "foyrnos-thermi-1953",
+   "name": "Φούρνος Θέρμη 1953",
+   "category": "bakery",
+   "address": "Ετεοκλέους 21, Θεσσαλονίκη",
+   "area": "Χαριλάου",
+   "city": "Θεσσαλονίκη",
+   "phone": "231 030 1647",
+   "instagram": "fournos.thermi.",
+   "delivery": [],
+   "tags": [
+    "pie"
+   ],
+   "region": "Θεσσαλονίκη",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.5992919,22.9737608",
+   "description": "Αρτοποιείο στην περιοχή Χαριλάου. 73 χρόνια ιστορίας, Ετεοκλέους 21 Χαριλάου. Θα βρεις: πίτες/μπουγάτσα. Βαθμολογία Google ★ 4,7 από 92 κριτικές.",
+   "photos": [],
+   "status": {
+    "address": true,
+    "phone": true,
+    "verified": true
+   },
+   "media": [
+    "DZuCkwlMCns"
+   ],
+   "google_rating": "4,7 (92)",
+   "google_category": "Αρτοποιείο",
+   "lat": 40.5992919,
+   "lng": 22.9737608,
+   "note": "73 χρόνια ιστορίας, Ετεοκλέους 21 Χαριλάου"
   },
   {
    "id": "amar",
@@ -5794,6 +7112,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbJL7v9tidl"
+   ],
    "google_rating": "4,3 (230)",
    "google_category": "Μπαρ",
    "website": "https://amarbar.gr/",
@@ -5823,6 +7144,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DeZ1fmJudGo"
+   ],
    "note": "κόκκινο design bar, cocktails"
   },
   {
@@ -5847,6 +7171,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DbGjsSlseW8"
+   ],
    "google_rating": "4,5 (2.206)",
    "google_category": "Ξενοδοχείο / πισίνα",
    "website": "http://www.perinthoshotel.gr/",
@@ -5874,6 +7201,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DaDlbVFNzOR"
+   ],
    "google_rating": "4,5 (1.153)",
    "google_category": "Ξενοδοχείο",
    "website": "https://www.heavenhotel.gr/",
@@ -5897,13 +7227,19 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6428291,22.9111793",
-   "description": "Ξενοδοχείο / πισίνα στην περιοχή Λιμάνι. Πισίνα, είσοδος 5€ καθημερινές · ταράτσα 9ου ορόφου · ξενοδοχείο, πρωινό, rooftop. Θα βρεις: brunch. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,8 από 2.326 κριτικές.",
+   "description": "Ξενοδοχείο / πισίνα στην περιοχή Λιμάνι. Πισίνα, είσοδος 5€ καθημερινές, ταράτσα 9ου ορόφου, ξενοδοχείο, πρωινό, rooftop. Θα βρεις: brunch. Ξεχωρίζει για ωραία θέα. Βαθμολογία Google ★ 4,8 από 2.326 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DYe8vMzt0iR",
+    "DX7MGw5t13U",
+    "DOJVvrKDL5C",
+    "DZRsGyJMvxu"
+   ],
    "google_rating": "4,8 (2.326)",
    "google_category": "Ξενοδοχείο / πισίνα",
    "website": "https://imperialhospitality.gr/",
@@ -5933,6 +7269,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DZfn3gztxPS"
+   ],
    "google_rating": "4,1 (1.945)",
    "lat": 40.6555221,
    "lng": 22.9434533,
@@ -5958,6 +7297,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DaLV_uVtdFh"
+   ],
    "google_rating": "4,5 (416)",
    "google_category": "Κινηματογράφος",
    "lat": 40.599824,
@@ -5977,13 +7319,16 @@
    "tags": [],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.635179,22.942023",
-   "description": "Αγορά στην περιοχή Κέντρο. Ιστορική αγορά, φαγητό & ποτό. Βαθμολογία Google ★ 4,3 από 14.584 κριτικές.",
+   "description": "Αγορά στο κέντρο της Θεσσαλονίκης. Ιστορική αγορά, φαγητό & ποτό. Βαθμολογία Google ★ 4,3 από 14.584 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfiPka0OYO-"
+   ],
    "google_rating": "4,3 (14.584)",
    "google_category": "Αγορά",
    "website": "https://agoramodiano.com/",
@@ -6002,17 +7347,21 @@
    "instagram": "",
    "delivery": [],
    "tags": [
-    "greek"
+    "greek",
+    "view"
    ],
    "region": "Εκτός πόλης",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=%CE%9B%CE%BF%CF%85%CF%84%CF%81%CE%AC%20%CE%A0%CF%8C%CE%B6%CE%B1%CF%81%2C%20%CE%9B%CE%BF%CF%85%CF%84%CF%81%CE%AC%20%CE%A0%CF%8C%CE%B6%CE%B1%CF%81",
-   "description": "Διασκέδαση & Αξιοθέατα στην περιοχή Λουτρά Πόζαρ. Ιαματικά λουτρά, παραδοσιακό φαγητό. Θα βρεις: ελληνική κουζίνα.",
+   "description": "Διασκέδαση & Αξιοθέατα στην περιοχή Λουτρά Πόζαρ. Ιαματικά λουτρά, παραδοσιακό φαγητό. Θα βρεις: ελληνική κουζίνα. Ξεχωρίζει για ωραία θέα.",
    "photos": [],
    "status": {
     "address": false,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "Dfxhlmpg51c"
+   ],
    "note": "ιαματικά λουτρά, παραδοσιακό φαγητό"
   },
   {
@@ -6035,6 +7384,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "Df_95X7u_yA"
+   ],
    "google_rating": "4,7 (1.139)",
    "google_category": "Πάρκο αναψυχής",
    "website": "https://pozarpark.gr/",
@@ -6057,13 +7409,16 @@
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Barilla%20Basil%20Bar%20%28%CE%94%CE%95%CE%98%29%2C%20%CE%94%CE%95%CE%98%2C%20%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF%2C%20%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7",
-   "description": "Καταστήματα & Προϊόντα στην περιοχή Κέντρο. Pesto, event έως 13/9. Θα βρεις: ποτό/cocktails.",
+   "description": "Καταστήματα & Προϊόντα στο κέντρο της Θεσσαλονίκης. Pesto, event έως 13/9. Θα βρεις: ποτό/cocktails.",
    "photos": [],
    "status": {
     "address": true,
     "phone": false,
     "verified": false
    },
+   "media": [
+    "Dc_FAaxNDTN"
+   ],
    "note": "pesto, event έως 13/9"
   },
   {
@@ -6086,6 +7441,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DeZuTrMNxEP"
+   ],
    "note": "γαλλικά μοσχάρια (κρεατικά)"
   },
   {
@@ -6108,12 +7466,40 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgKZmRQur1n"
+   ],
    "google_rating": "4,8 (116)",
    "google_category": "Χώρος στάθμευσης",
    "website": "https://www.cosmoparking.gr/",
    "lat": 40.5293077,
    "lng": 22.9967831,
    "note": "parking & ενοικιάσεις αυτοκινήτων κοντά στο αεροδρόμιο"
+  },
+  {
+   "id": "egg-pro",
+   "name": "Egg Pro",
+   "category": "shop",
+   "address": "",
+   "area": "-",
+   "city": "Θεσσαλονίκη",
+   "phone": "",
+   "instagram": "eggpro.gr",
+   "delivery": [],
+   "tags": [],
+   "region": "Online / Προϊόν",
+   "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Egg%20Pro%2C%20-",
+   "description": "Καταστήματα & Προϊόντα. Αυγά (προϊόν).",
+   "photos": [],
+   "status": {
+    "address": false,
+    "phone": false,
+    "verified": false
+   },
+   "media": [
+    "DeWOf8MRz9c"
+   ],
+   "note": "αυγά (προϊόν)"
   },
   {
    "id": "elixir-makeup-proion",
@@ -6135,6 +7521,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "Df91WnYoBcG"
+   ],
    "note": "skincare"
   },
   {
@@ -6157,6 +7546,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DfrPWd1u5ib"
+   ],
    "note": "ION Break, Σοκοφρέτα protein"
   },
   {
@@ -6172,14 +7564,18 @@
    "tags": [],
    "region": "Online / Προϊόν",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=Kesidis%20Dumplings%2C%20-",
-   "description": "Καταστήματα & Προϊόντα. Πελμένι & βαρένικι.",
+   "description": "Καταστήματα & Προϊόντα. Πελμένι & βαρένικι, ποντιακά βαρένικα & πελμένι.",
    "photos": [],
    "status": {
     "address": false,
     "phone": false,
     "verified": false
    },
-   "note": "πελμένι & βαρένικι"
+   "media": [
+    "De6RMU0uJf0",
+    "DfJ9CZ1x1Vq"
+   ],
+   "note": "πελμένι & βαρένικι · ποντιακά βαρένικα & πελμένι"
   },
   {
    "id": "mcvitie-s-proion",
@@ -6203,6 +7599,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DgN3iU0OU7h"
+   ],
    "note": "μπισκότα digestive, σοκολάτα"
   },
   {
@@ -6225,6 +7624,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DSahYgXCtWL"
+   ],
    "google_rating": "4,6 (56)",
    "google_category": "Σούπερ μάρκετ",
    "website": "http://www.mixmarkt.gr/",
@@ -6252,6 +7654,9 @@
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DfPC7ufuACz"
+   ],
    "google_rating": "4,8 (89)",
    "google_category": "Κατάστημα ανδρικών ενδυμάτων",
    "website": "http://www.stefanfashion.com/",
@@ -6270,17 +7675,21 @@
    "instagram": "yesstoresgr",
    "delivery": [],
    "tags": [
+    "cheap",
     "pastry"
    ],
    "region": "Θεσσαλονίκη",
    "maps_url": "https://www.google.com/maps/dir/?api=1&destination=40.6020143,22.9632188",
-   "description": "Παντοπωλείο στη Θεσσαλονίκη. Viral snacks, cookies, ramen, σοκολάτες. Θα βρεις: γλυκά. Βαθμολογία Google ★ 5,0 από 39 κριτικές.",
+   "description": "Παντοπωλείο στη Θεσσαλονίκη. Viral snacks, cookies, ramen, σοκολάτες. Θα βρεις: γλυκά. Ξεχωρίζει για καλές τιμές. Βαθμολογία Google ★ 5,0 από 39 κριτικές.",
    "photos": [],
    "status": {
     "address": true,
     "phone": true,
     "verified": true
    },
+   "media": [
+    "DgLRRRpOsbC"
+   ],
    "google_rating": "5,0 (39)",
    "google_category": "Παντοπωλείο",
    "lat": 40.6020143,
@@ -6307,6 +7716,9 @@
     "phone": false,
     "verified": false
    },
+   "media": [
+    "DeOgI2lOui9"
+   ],
    "note": "viral φρούτα"
   }
  ]

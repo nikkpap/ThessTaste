@@ -28,10 +28,19 @@ def describe(s, cats):
     where = s.get('area') or ''
     parts = []
     first = kind[:1].upper() + kind[1:] if kind else 'Μαγαζί'
-    if where and where not in ('-', 'Θεσσαλονίκη'): first += f' στην περιοχή {where}'
+    if where == 'Κέντρο': first += ' στο κέντρο της Θεσσαλονίκης'
+    elif where and where not in ('-', 'Θεσσαλονίκη'): first += f' στην περιοχή {where}'
     elif s.get('region') == 'Θεσσαλονίκη': first += ' στη Θεσσαλονίκη'
     parts.append(first + '.')
-    if note: parts.append(note[:1].upper() + note[1:].rstrip('.') + '.')
+    if note:
+        import re as _re
+        seen, frags = set(), []
+        for f in _re.split(r'\s*[·,]\s*', note):
+            k = f.strip().lower()
+            if k and k not in seen:
+                seen.add(k); frags.append(f.strip())
+        note = ', '.join(frags)
+        parts.append(note[:1].upper() + note[1:].rstrip('.') + '.')
     offer = [TAGTXT[t] for t in s.get('tags', []) if t in TAGTXT and TAGTXT[t].lower() not in note.lower()][:4]
     if offer: parts.append('Θα βρεις: ' + ', '.join(offer) + '.')
     extra = []
