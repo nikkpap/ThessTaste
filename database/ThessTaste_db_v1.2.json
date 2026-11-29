@@ -3168,7 +3168,8 @@
    "website": "https://giannikos.gr/skgmenu/",
    "lat": 40.6324717,
    "lng": 22.9514309,
-   "note": "θαλασσινά"
+   "note": "θαλασσινά",
+   "photo_url": "https://giannikos.gr/wp-content/uploads/2014/07/hotel-main-800x550.jpg"
   },
   {
    "id": "dia-cheiros-aretoy-mageireio",
@@ -3200,7 +3201,8 @@
    "website": "https://mageireio.diaxeirosaretou.com/",
    "lat": 40.6486604,
    "lng": 22.9199303,
-   "note": "μαγειρείο, μουσακάς, ζυμαρικά"
+   "note": "μαγειρείο, μουσακάς, ζυμαρικά",
+   "photo_url": "https://mageireio.diaxeirosaretou.com/wp-content/uploads/2021/11/kotopoulo-giouvetsi-320x213.png"
   },
   {
    "id": "lama-koyzina",
@@ -3263,7 +3265,8 @@
    "website": "https://loupino.gr/",
    "lat": 40.6342074,
    "lng": 22.9370154,
-   "note": "steak, carpaccio, οικογενειακό μπιφτέκι"
+   "note": "steak, carpaccio, οικογενειακό μπιφτέκι",
+   "photo_url": "https://www.loupino.gr/wp-content/uploads/2018/07/meat-logo-fb.jpg"
   },
   {
    "id": "manitari",
@@ -3296,7 +3299,8 @@
    "website": "http://to-manitari.gr/",
    "lat": 40.5922596,
    "lng": 22.949548,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://to-manitari.gr/sys/timthumb.php?src=uploads/82_1779108363_f3ccdd27d2000e3f9255a7e3e2c48800_1.jpg&w=1920&h=800&q=90"
   },
   {
    "id": "mia-feta-feta-bar",
@@ -3768,7 +3772,8 @@
    "website": "https://apodrasitinos.com/",
    "lat": 37.5756343,
    "lng": 25.1962833,
-   "note": "ταβερνάκι, γαστρονομικός προορισμός"
+   "note": "ταβερνάκι, γαστρονομικός προορισμός",
+   "photo_url": "https://content.4ty.gr/merchants/photos/2025/04/25530-TABERNES-TABERNA-TINOS---ENOIKIAZOMENA-DOMATIA-TINOS---ESTIATORIO-TINOS---APODRASI---ALBERTIS-KONSTANTINOS-apodrasitinos-tave57.jpg"
   },
   {
    "id": "voyka-krato",
@@ -3800,7 +3805,8 @@
    "website": "https://voukakrato.gr/",
    "lat": 40.6334963,
    "lng": 22.9389895,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://voukakrato.gr/images/preloader/preloader-image-1.jpg"
   },
   {
    "id": "glykanisos",
@@ -3834,7 +3840,8 @@
    "website": "http://www.glikanisos.gr/",
    "lat": 40.5978194,
    "lng": 22.9849805,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://www.glikanisos.gr/wp-content/uploads/2024/02/Rectangle-9.jpg"
   },
   {
    "id": "diagonios-1977",
@@ -4035,7 +4042,8 @@
    "website": "http://hvouka.gr/",
    "lat": 40.638035,
    "lng": 22.9414751,
-   "note": "ταβέρνα με brunch, μοσχαρίσια μάγουλα · μεζέδες, ζωντανή μουσική"
+   "note": "ταβέρνα με brunch, μοσχαρίσια μάγουλα · μεζέδες, ζωντανή μουσική",
+   "photo_url": "https://static.wixstatic.com/media/84770f_68df86c5dc154741a10447bcfc69a7c2~mv2.png/v1/fill/w_889,h_697,al_c,q_90,enc_avif,quality_auto/84770f_68df86c5dc154741a10447bcfc69a7c2~mv2.png"
   },
   {
    "id": "kafeneio-foinix",
@@ -4227,7 +4235,8 @@
    "website": "https://www.mantemiskg.gr/",
    "lat": 40.6740923,
    "lng": 22.9058937,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://www.mantemiskg.gr/images/2026/06/04/mantemi-exwterikos-xwros.jpg"
   },
   {
    "id": "meraki",
@@ -4731,7 +4740,8 @@
    "website": "https://www.tatriagourounakia.gr/el/",
    "lat": 40.637102,
    "lng": 22.939976,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://tatriagourounakia.gr/wp-content/uploads/2023/03/chad-montano-iSDSIrV9zEo-unsplash-3-1.jpg"
   },
   {
    "id": "taverna-stoy-mparmpa-thanasi",
@@ -4988,7 +4998,8 @@
    "website": "http://www.epsaras.gr/",
    "lat": 40.6348814,
    "lng": 22.9448645,
-   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα"
+   "note": "συμμετέχει στη δράση «Θεσσαλονίκη στο πιάτο» by UNESCO, παραδοσιακή κουζίνα",
+   "photo_url": "https://www.epsaras.gr/wp-content/uploads/2019/05/30167637_2016129215380743_711030391118608148_o-1.jpg"
   },
   {
    "id": "psarokatastasi",
@@ -5086,7 +5097,8 @@
    "website": "http://www.souvlakidiogenis-agiosprodromos.gr/",
    "lat": 40.4651899,
    "lng": 23.3763561,
-   "note": "ψησταριά χωριού, σουβλάκια"
+   "note": "ψησταριά χωριού, σουβλάκια",
+   "photo_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQd-KrBxDxyiku8NxfieErBMvdybtUtl2SGmQsaj6lX-oT4ihpbIlT6hiCbeXcU2XEE0ROb_5CgOxavBvU1pI4dY_4Sd_Me_kkeoWzi8Diu9Brtu_H_K656ARLRcwr2heOtUYWTusDsOgl5BCRaLFWcJ9iURz8Ssd5pNTwiD383mtsHvNfq8Tpmz_ueP=w1200"
   },
   {
    "id": "joe-s-ice-cream",
@@ -5468,7 +5480,8 @@
    "website": "https://miltos.gr/",
    "lat": 40.6306923,
    "lng": 22.94601,
-   "note": "ζαχαροπλαστείο, σοκολατίνα"
+   "note": "ζαχαροπλαστείο, σοκολατίνα",
+   "photo_url": "https://miltos.gr/wp-content/uploads/2026/06/og-miltos-1.png"
   },
   {
    "id": "miltos-patisserie-kalamaria",
@@ -5533,7 +5546,8 @@
    "website": "http://www.nettos.gr/",
    "lat": 40.6020494,
    "lng": 22.9668832,
-   "note": "καφές & ξηροί καρποί ~70 χρόνια, τιραμισού"
+   "note": "καφές & ξηροί καρποί ~70 χρόνια, τιραμισού",
+   "photo_url": "https://nettos.gr/wp-content/uploads/2020/02/3.jpg"
   },
   {
    "id": "pagotara",
@@ -6020,7 +6034,8 @@
    "website": "http://www.bunnytail.gr/",
    "lat": 40.6326322,
    "lng": 22.9476876,
-   "note": "brunch, breakfast, αυγά"
+   "note": "brunch, breakfast, αυγά",
+   "photo_url": "https://d4e8ff39a3.clvaw-cdnwnd.com/74acc2d737ac09df5d8dd089758fd217/200000046-4111a4111d/700/1692652199157.png?ph=d4e8ff39a3"
   },
   {
    "id": "calma",
