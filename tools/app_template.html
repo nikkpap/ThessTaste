@@ -484,6 +484,10 @@ function drawShop(){
      ${deliv.length?`<div class="info"><i>🛵</i><div>${deliv.map(d=>`<a class="tag" style="text-decoration:none" href="${d[1]+encodeURIComponent(s.name)}" target="_blank" rel="noopener">${d[0]}</a>`).join(" ")}</div></div>`:""}
      <div class="info"><i>🗺️</i><a href="${esc(s.lat?`https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`:navUrl(s))}" target="_blank" rel="noopener">Άνοιγμα στο Google Maps (φωτογραφίες, ωράριο, κριτικές)</a></div>
    </div>
+   ${(s.media||[]).length||s.instagram?`<div class="box"><h4>📸 Βίντεο & φωτογραφίες</h4>
+     <div class="tags">${(s.media||[]).map((m,i)=>`<a class="tchip" style="text-decoration:none" href="https://www.instagram.com/p/${esc(m)}/" target="_blank" rel="noopener">▶️ Βίντεο ${(s.media.length>1)?i+1:""}</a>`).join("")}
+     ${s.instagram?`<a class="tchip" style="text-decoration:none" href="${esc(igUrl(s.instagram))}" target="_blank" rel="noopener">📷 Instagram του μαγαζιού</a>`:""}
+     ${s.lat?`<a class="tchip" style="text-decoration:none" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.name+' '+(s.address||''))}" target="_blank" rel="noopener">🖼️ Φωτογραφίες στο Google</a>`:""}</div></div>`:""}
    <div class="box"><h4>Φωτογραφίες μου</h4>
      <div class="photos">${ph.map((p,i)=>`<div class="ph" style="background-image:url(${p})" onclick="phIdx=${i};drawShop();$('#sheet').scrollTop=0"><button onclick="event.stopPropagation();delPhoto(${i})">✕</button></div>`).join("")}<div class="addph" onclick="$('#filePhoto').click()">📷</div></div>
    </div>

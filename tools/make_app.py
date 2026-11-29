@@ -8,7 +8,7 @@ import json, os, glob, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from export_db import export
-APP_VERSION = "1.0.1"
+APP_VERSION = "1.0.2"
 
 def latest_db():
     files = glob.glob(os.path.join(ROOT, 'database', 'ThessTaste_db_v*.json'))
@@ -16,11 +16,42 @@ def latest_db():
     key = lambda f: [int(x) for x in os.path.basename(f)[15:-5].split('.')]
     return max(files, key=key)
 
+TAGTXT = {'burger':'burgers','pizza':'πίτσα','souvlaki':'σουβλάκια/γύρο','grill':'ψητά','chicken':'κοτόπουλο','sandwich':'σάντουιτς',
+          'hot-dog':'hot dogs/λουκάνικα','pasta':'ζυμαρικά','sushi':'sushi','asian':'ασιατική κουζίνα','mexican':'μεξικάνικα',
+          'seafood':'θαλασσινά','meze':'μεζέδες','bbq':'BBQ','brunch':'brunch','coffee':'καφέ','drinks':'ποτό/cocktails','crepes':'κρέπες',
+          'ice-cream':'παγωτό','pastry':'γλυκά','pie':'πίτες/μπουγάτσα','italian':'ιταλική κουζίνα','greek':'ελληνική κουζίνα'}
+
+def describe(s, cats):
+    """Builds a short, original Greek description from the shop's data."""
+    note = (s.get('note') or '').strip()
+    kind = s.get('google_category') or cats.get(s['category'], '')
+    where = s.get('area') or ''
+    parts = []
+    first = kind[:1].upper() + kind[1:] if kind else 'Μαγαζί'
+    if where and where not in ('-', 'Θεσσαλονίκη'): first += f' στην περιοχή {where}'
+    elif s.get('region') == 'Θεσσαλονίκη': first += ' στη Θεσσαλονίκη'
+    parts.append(first + '.')
+    if note: parts.append(note[:1].upper() + note[1:].rstrip('.') + '.')
+    offer = [TAGTXT[t] for t in s.get('tags', []) if t in TAGTXT and TAGTXT[t].lower() not in note.lower()][:4]
+    if offer: parts.append('Θα βρεις: ' + ', '.join(offer) + '.')
+    extra = []
+    if 'live-music' in s.get('tags', []): extra.append('ζωντανή μουσική')
+    if 'view' in s.get('tags', []): extra.append('ωραία θέα')
+    if 'cheap' in s.get('tags', []): extra.append('καλές τιμές')
+    if s.get('delivery'): extra.append('delivery (' + ', '.join(s['delivery']) + ')')
+    if extra: parts.append('Ξεχωρίζει για ' + ', '.join(extra) + '.')
+    gr = s.get('google_rating')
+    if gr:
+        p = gr.split(' ')
+        parts.append(f'Βαθμολογία Google ★ {p[0]}' + (f' από {p[1].strip("()")} κριτικές.' if len(p) > 1 else '.'))
+    return ' '.join(parts)
+
 def main():
     src = latest_db()
     db = json.load(open(src, encoding='utf-8'))
+    cats = {c['id']: c['name'] for c in db['categories']}
     keep = ['id','name','category','address','area','phone','instagram','delivery','tags','region','maps_url',
-            'description','website','google_rating','google_category','lat','lng']
+            'description','website','google_rating','google_category','lat','lng','media']
     RULES = [  # (tag, keywords in google_category / description / name)
         ('burger', ['χάμπουργκερ','burger','smash']), ('pizza', ['πιτσαρ','pizza','πίτσα']),
         ('souvlaki', ['σουβλ','γύρο','γυράδ','πιτόγυρ']), ('grill', ['ψητοπωλ','ψησταρ','σχάρα','μπριζολ','κεμπαπ','steak']),
@@ -39,6 +70,8 @@ def main():
         for t, kws in RULES:
             if any(k in txt for k in kws): tags.add(t)
         s['tags'] = sorted(tags)
+        if 'note' not in s: s['note'] = s.get('description', '')
+        s['description'] = describe(s, cats)
     seed = {"version": db['version'], "updated": db['updated'], "categories": db['categories'],
             "shops": [{k: s[k] for k in keep if s.get(k) not in (None, '', [])} for s in db['shops']]}
     tpl = open(os.path.join(ROOT, 'tools', 'app_template.html'), encoding='utf-8').read()
@@ -48,6 +81,9 @@ def main():
     out = os.path.join(ROOT, 'web', f'ThessTaste_v{APP_VERSION}.html')
     open(out, 'w', encoding='utf-8').write(html)
     shutil.copy(out, os.path.join(ROOT, 'web', 'index.html'))
+    os.makedirs(os.path.join(ROOT, 'docs'), exist_ok=True)          # GitHub Pages (main /docs)
+    shutil.copy(out, os.path.join(ROOT, 'docs', 'index.html'))
+    open(os.path.join(ROOT, 'docs', '.nojekyll'), 'w').close()
     assets = os.path.join(ROOT, 'android', 'app', 'src', 'main', 'assets')
     os.makedirs(assets, exist_ok=True)
     shutil.copy(out, os.path.join(assets, 'index.html'))
