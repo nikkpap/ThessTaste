@@ -4,21 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f1115">
+<meta name="color-scheme" content="light dark">
 <title>ThessTaste</title>
 <style>
 :root{
-  --bg:#0f1115;--bg2:#171a21;--card:#1d212a;--card2:#252a35;--line:#2d3340;
-  --tx:#eef1f6;--tx2:#a3abba;--tx3:#6f7889;
-  --acc:#ff7a45;--acc2:#ffb347;--ok:#2ecc8f;--star:#ffc531;--err:#ff5d6c;
-  --r:18px;--sh:0 8px 30px rgba(0,0,0,.35);
+  color-scheme:dark;
+  --bg:#0f1115;--bg2:#161920;--card:#1c2029;--card2:#262b36;--line:#323947;
+  --tx:#f2f4f8;--tx2:#b4bccb;--tx3:#8e97a9;
+  --acc:#ff7a45;--acc2:#ffb347;--acctx:#1b1206;--ok:#3ddc9b;--star:#ffc531;--staroff:#454d5e;--err:#ff6b78;
+  --badge:rgba(0,0,0,.62);--r:18px;--sh:0 8px 30px rgba(0,0,0,.35);
   --safe-b:env(safe-area-inset-bottom,0px);
 }
 [data-theme=light]{
-  --bg:#f5f6fa;--bg2:#ffffff;--card:#ffffff;--card2:#f0f2f7;--line:#e3e6ee;
-  --tx:#141821;--tx2:#5a6375;--tx3:#8a93a5;--sh:0 6px 24px rgba(20,24,33,.08);
+  color-scheme:light;
+  --bg:#f4f5f9;--bg2:#ffffff;--card:#ffffff;--card2:#eef0f5;--line:#dde1ea;
+  --tx:#11151c;--tx2:#4a5366;--tx3:#646d80;
+  --acc:#ff7a45;--acc2:#ffb347;--acctx:#1b1206;--ok:#0f8a5f;--star:#f5a400;--staroff:#cfd5e0;--err:#d92d3f;
+  --badge:rgba(17,21,28,.72);--sh:0 4px 18px rgba(17,21,28,.07);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;transition:background .25s,color .25s}
+h1,h2,h3,h4,b{letter-spacing:-.01em}
 button,input,select,textarea{font:inherit;color:inherit}
 a{color:inherit}
 .app{max-width:1280px;margin:0 auto;padding:0 16px calc(90px + var(--safe-b))}
@@ -39,8 +45,8 @@ header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg)
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;cursor:pointer;white-space:nowrap;font-size:14px}
 .chip b{font-weight:600;color:var(--tx3);margin-left:4px;font-size:12px}
-.chip.on{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:#1b1206}
-.chip.on b{color:#3b2410}
+.chip.on{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:var(--acctx);font-weight:600}
+.chip.on b{color:var(--acctx);opacity:.8}
 .sub{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--tx2);font-size:13px;padding:6px 0 2px}
 .seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
 .seg button{border:0;background:transparent;padding:6px 10px;border-radius:9px;cursor:pointer;color:var(--tx2);font-size:13px}
@@ -49,7 +55,7 @@ header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg)
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;box-shadow:var(--sh);transition:transform .15s}
 .card:active{transform:scale(.985)}
 .thumb{height:130px;position:relative;display:grid;place-items:center;font-size:54px;background-size:cover;background-position:center}
-.thumb .badge{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:4px 9px;font-size:12px;backdrop-filter:blur(6px)}
+.thumb .badge{position:absolute;top:10px;left:10px;background:var(--badge);font-weight:600;color:#fff;border-radius:999px;padding:4px 9px;font-size:12px;backdrop-filter:blur(6px)}
 .thumb .fav{position:absolute;top:8px;right:10px;font-size:22px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
 .cbody{padding:12px 14px 14px}
 .cbody h3{margin:0 0 3px;font-size:16.5px;line-height:1.25}
@@ -61,8 +67,8 @@ header.top{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg)
 .gstar{font-size:12.5px;color:var(--tx2)}
 .stars{display:inline-flex;gap:1px;font-size:15px;color:var(--star);letter-spacing:0}
 .gps{border:1px solid var(--line);background:var(--card);border-radius:14px;height:46px;padding:0 12px;cursor:pointer;white-space:nowrap;font-weight:600}
-.gps.on{background:linear-gradient(135deg,#2ecc8f,#1aa3a3);color:#04140e;border-color:transparent}
-.dist{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600;backdrop-filter:blur(6px)}
+.gps.on{background:linear-gradient(135deg,#1fbf86,#139b9b);color:#fff;border-color:transparent}
+.dist{position:absolute;bottom:10px;right:10px;background:var(--badge);color:#fff;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600;backdrop-filter:blur(6px)}
 .nearbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:color-mix(in srgb,var(--ok) 12%,transparent);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);border-radius:14px;padding:9px 12px;margin-top:10px;font-size:13.5px}
 .nearbar select{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px 8px}
 .empty{text-align:center;color:var(--tx3);padding:60px 10px}
@@ -70,8 +76,8 @@ nav.bottom{position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mi
 nav.bottom .in{display:flex;max-width:560px;width:100%}
 nav.bottom button{flex:1;border:0;background:transparent;padding:9px 0 10px;cursor:pointer;color:var(--tx3);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px}
 nav.bottom button span{font-size:21px}
-nav.bottom button.on{color:var(--acc)}
-.fab{position:fixed;right:18px;bottom:calc(78px + var(--safe-b));z-index:31;width:56px;height:56px;border-radius:18px;border:0;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1b1206;font-size:28px;box-shadow:0 10px 26px rgba(255,122,69,.45);cursor:pointer}
+nav.bottom button.on{color:var(--acc);font-weight:600}
+.fab{position:fixed;right:18px;bottom:calc(78px + var(--safe-b));z-index:31;width:56px;height:56px;border-radius:18px;border:0;background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--acctx);font-size:28px;box-shadow:0 10px 26px rgba(255,122,69,.45);cursor:pointer}
 /* sheet */
 .ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50;display:none;align-items:flex-end;justify-content:center}
 .ov.show{display:flex;animation:fade .2s}
@@ -91,7 +97,7 @@ nav.bottom button.on{color:var(--acc)}
 .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
 .act{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 4px;text-align:center;cursor:pointer;text-decoration:none;font-size:12.5px;display:flex;flex-direction:column;gap:3px;align-items:center}
 .act span{font-size:22px}
-.act.main{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1b1206;border-color:transparent;font-weight:600}
+.act.main{background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--acctx);border-color:transparent;font-weight:600}
 .act.dis{opacity:.35;pointer-events:none}
 .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:14px}
 .box h4{margin:0 0 10px;font-size:14px;color:var(--tx2);font-weight:600;text-transform:uppercase;letter-spacing:.5px}
@@ -99,7 +105,7 @@ nav.bottom button.on{color:var(--acc)}
 .info i{font-style:normal;width:22px;text-align:center}
 .rate{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .rstars{display:inline-flex;gap:4px;touch-action:none;user-select:none}
-.rs{position:relative;width:36px;height:36px;font-size:34px;line-height:36px;color:var(--line);cursor:pointer}
+.rs{position:relative;width:36px;height:36px;font-size:34px;line-height:36px;color:var(--staroff);cursor:pointer}
 .rs .f{position:absolute;inset:0;overflow:hidden;color:var(--star);pointer-events:none}
 .rval{font-size:22px;font-weight:700;min-width:44px}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
@@ -112,7 +118,7 @@ nav.bottom button.on{color:var(--acc)}
 .visit .l small{color:var(--tx2);display:block}
 .del{border:0;background:transparent;color:var(--tx3);cursor:pointer;font-size:16px;padding:6px}
 .btn{border:0;border-radius:12px;padding:11px 16px;font-weight:600;cursor:pointer;background:var(--card2);color:var(--tx)}
-.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1b1206}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--acctx)}
 .btn.bad{background:color-mix(in srgb,var(--err) 18%,transparent);color:var(--err)}
 .btn.full{width:100%}
 .form{display:grid;gap:10px}
@@ -130,7 +136,7 @@ nav.bottom button.on{color:var(--acc)}
 .li .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .li .t small{color:var(--tx2)}
 .sec h2{font-size:20px;margin:18px 0 10px}
-.toast{position:fixed;left:50%;bottom:calc(150px + var(--safe-b));transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:99;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:calc(150px + var(--safe-b));transform:translateX(-50%);background:var(--tx);color:var(--bg);font-weight:600;box-shadow:var(--sh);padding:10px 16px;border-radius:12px;z-index:99;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
 .toast.show{opacity:1}
 .bar{height:8px;border-radius:6px;background:var(--card2);overflow:hidden;margin-top:4px}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
@@ -235,7 +241,7 @@ const today=()=>new Date().toISOString().slice(0,10);
 function fmtDate(d){if(!d)return"";const [y,m,dd]=d.split("-");return `${dd}/${m}/${y}`}
 function daysAgo(d){const n=Math.round((new Date(today())-new Date(d))/864e5);return n<=0?"σήμερα":n===1?"χθες":n<30?`πριν ${n} ημέρες`:n<365?`πριν ${Math.round(n/30)} μήνες`:`πριν ${(n/365).toFixed(1).replace(".",",")} χρόνια`}
 const money=v=>(Math.round((+v||0)*100)/100).toLocaleString("el-GR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
-function starsHTML(v){let h="";for(let i=1;i<=5;i++){h+=v>=i?"★":v>=i-.5?'<span style="position:relative;display:inline-block"><span style="color:var(--line)">★</span><span style="position:absolute;left:0;top:0;width:50%;overflow:hidden">★</span></span>':'<span style="color:var(--line)">★</span>'}return `<span class="stars">${h}</span>`}
+function starsHTML(v){let h="";for(let i=1;i<=5;i++){h+=v>=i?"★":v>=i-.5?'<span style="position:relative;display:inline-block"><span style="color:var(--staroff)">★</span><span style="position:absolute;left:0;top:0;width:50%;overflow:hidden">★</span></span>':'<span style="color:var(--staroff)">★</span>'}return `<span class="stars">${h}</span>`}
 function visitsOf(id){return (U.visits[id]||[]).slice().sort((a,b)=>b.date.localeCompare(a.date))}
 function vstats(id){const v=visitsOf(id);const tot=v.reduce((a,x)=>a+(+x.amount||0),0);const ppl=v.reduce((a,x)=>a+(+x.people||0),0);return{n:v.length,last:v[0]?.date,total:tot,people:ppl,perP:ppl?tot/ppl:0,avg:v.length?tot/v.length:0}}
 function gRating(s){if(!s.google_rating)return 0;return parseFloat(String(s.google_rating).replace(",","."))||0}
@@ -257,8 +263,8 @@ function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180;const h=Math.sin(t(c-a)
 let st={cat:"all",region:U.region||"Θεσσαλονίκη",flag:"all",q:"",sort:"az",view:"vHome",me:null,gps:false,radius:0,acc:null};
 
 /* ---------- theme ---------- */
-function applyTheme(){const t=U.theme==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):U.theme;document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="light"?"#f5f6fa":"#0f1115"}
-$("#themeBtn").onclick=()=>{U.theme=U.theme==="dark"?"light":U.theme==="light"?"auto":"dark";save();applyTheme();toast("Θέμα: "+({dark:"Σκούρο",light:"Φωτεινό",auto:"Αυτόματο"})[U.theme])};
+function applyTheme(){const t=U.theme==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):U.theme;document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="light"?"#f4f5f9":"#0f1115";const b=$("#themeBtn");if(b){b.textContent={auto:"🌓",light:"☀️",dark:"🌙"}[U.theme];b.title="Θέμα: "+({auto:"Αυτόματο",light:"Φωτεινό",dark:"Σκούρο"})[U.theme]}if(window.Android&&Android.setTheme)try{Android.setTheme(t)}catch(e){}}
+$("#themeBtn").onclick=()=>{U.theme=U.theme==="auto"?"light":U.theme==="light"?"dark":"auto";save();applyTheme();toast("Θέμα: "+({dark:"🌙 Σκούρο",light:"☀️ Φωτεινό",auto:"🌓 Αυτόματο (όπως η συσκευή)"})[U.theme])};
 
 /* ---------- filters ---------- */
 function filtered(){
@@ -366,7 +372,7 @@ function renderSettings(){
     ${U.custom.length?`<div class="list">${U.custom.map(s=>`<div class="li" onclick="openShop('${esc(s.id)}')"><div class="em">${catById[s.category]?.icon||"📍"}</div><div class="t"><b>${esc(s.name)}</b><small>${esc(s.area||"")}</small></div><span>✏️</span></div>`).join("")}</div>`:""}
   </div>
   <div class="box"><h4>Εμφάνιση</h4>
-    <div class="form"><label>Θέμα<select id="selTheme"><option value="auto">Αυτόματο (όπως η συσκευή)</option><option value="dark">Σκούρο</option><option value="light">Φωτεινό</option></select></label>
+    <div class="form"><label>Θέμα<select id="selTheme"><option value="auto">🌓 Αυτόματο (όπως η συσκευή)</option><option value="light">☀️ Φωτεινό</option><option value="dark">🌙 Σκούρο</option></select></label>
     <label>Προεπιλεγμένη περιοχή<select id="selRegion"><option>Θεσσαλονίκη</option><option>Εκτός πόλης</option><option value="all">Όλα</option></select></label></div>
   </div>
   <div class="box"><h4>Backup & Επαναφορά</h4>

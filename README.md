@@ -19,7 +19,7 @@ Developer: **Nikolaos K. Paridis (aka nikkpap)** · ALU DEV TEAM
 
 ## 🌐 Web app: χρήση σε 3 βήματα
 
-1. Κατέβασε το `web/ThessTaste_v1.0.0.html`.
+1. Κατέβασε το `web/ThessTaste_v1.0.1.html`.
 2. Άνοιξέ το με διπλό κλικ (Chrome, Edge, Firefox ή Safari). Δεν χρειάζεται εγκατάσταση ούτε internet για να δεις τα μαγαζιά.
 3. Αν θέλεις να το ανοίγεις και από το κινητό ως site: **Settings → Pages → Branch: main / folder: /web → Save**. Θα είναι διαθέσιμο στο `https://nikkpap.github.io/ThessTaste/`.
 
@@ -30,8 +30,8 @@ Developer: **Nikolaos K. Paridis (aka nikkpap)** · ALU DEV TEAM
 ### Α) Έτοιμο APK, ο εύκολος τρόπος
 1. Στο GitHub πήγαινε στην καρτέλα **Actions → Build APK**.
 2. Άνοιξε το τελευταίο πράσινο ✔ build και κατέβασε το **ThessTaste-apk** από τα *Artifacts*.
-3. Αποσυμπίεσε το zip και πέρασε το `ThessTaste_v1.0.0-release.apk` στο κινητό, μετά εγκατάστησέ το (επέτρεψε «Άγνωστες πηγές» αν σου ζητηθεί).
-4. Αν κάνεις tag `v1.0.0` (`git tag v1.0.0 && git push --tags`), το APK μπαίνει αυτόματα και στα **Releases**.
+3. Αποσυμπίεσε το zip και πέρασε το `ThessTaste_v1.0.1-release.apk` στο κινητό, μετά εγκατάστησέ το (επέτρεψε «Άγνωστες πηγές» αν σου ζητηθεί).
+4. Αν κάνεις tag `v1.0.1` (`git tag v1.0.1 && git push --tags`), το APK μπαίνει αυτόματα και στα **Releases**.
 
 ### Β) Από Android Studio
 1. **File → Open** και επίλεξε τον φάκελο `android/`.

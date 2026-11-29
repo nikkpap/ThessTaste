@@ -25,6 +25,7 @@ import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
+import androidx.core.view.WindowCompat
 import androidx.webkit.WebViewAssetLoader
 import java.io.File
 
@@ -206,6 +207,23 @@ class MainActivity : AppCompatActivity() {
                 "Σφάλμα αποθήκευσης: ${e.message}"
             }
             runOnUiThread { Toast.makeText(this@MainActivity, msg, Toast.LENGTH_LONG).show() }
+        }
+
+        /** Called by the web app whenever its theme changes ("light" / "dark") so the system bars match. */
+        @JavascriptInterface
+        fun setTheme(mode: String) {
+            runOnUiThread {
+                val light = mode == "light"
+                val color = if (light) 0xFFF4F5F9.toInt() else 0xFF0F1115.toInt()
+                @Suppress("DEPRECATION")
+                window.statusBarColor = color
+                @Suppress("DEPRECATION")
+                window.navigationBarColor = color
+                val ctl = WindowCompat.getInsetsController(window, window.decorView)
+                ctl.isAppearanceLightStatusBars = light
+                ctl.isAppearanceLightNavigationBars = light
+                web.setBackgroundColor(color)
+            }
         }
 
         @JavascriptInterface
